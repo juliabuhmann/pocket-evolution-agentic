@@ -1,0 +1,29 @@
+layer	n_accessions	pct_of_atlas	note
+UniProt ref-proteome FASTA	425003	93.76	fasta entries total 869653
+UniProt annot table rows	425003	93.76	reviewed=101149
+UniProt: EC number	88747	19.58	
+UniProt: Pfam	360901	79.62	
+UniProt: InterPro	381484	84.16	
+UniProt: Gene3D	302793	66.8	
+UniProt: SUPFAM	287895	63.52	
+UniProt: PANTHER	360716	79.58	
+UniProt: FunFam	179849	39.68	
+UniProt: PDB	21843	4.82	
+UniProt: Binding site	60884	13.43	
+UniProt: Active site	42850	9.45	
+UniProt: Cofactor	39904	8.8	
+UniProt: Gene Ontology IDs	330764	72.97	
+UniProt: OMA	221817	48.94	
+UniProt: OrthoDB	261997	57.8	
+UniProt: eggNOG	246215	54.32	
+UniProt: HOGENOM	230654	50.89	
+UniProt: binding site with ChEBI ligand	58399	12.88	
+SIFTS: has PDB entry	22703	5.01	
+BioLiP2: has ligand site (any ligand type)	12960	2.86	BioLiP rows 989058
+OMA: accession has OMA entry	304515	67.18	
+OMA: in an OMA group (strict orthologous group)	257759	56.87	
+OMA species matching atlas taxids (of 46)	37	0.01	
+AFDB clusters v6: accession assigned	385250	84.99	distinct clusters 91105
+TED: >=1 domain	403427	89.0	domains 794613
+TED: >=1 domain with CATH label	335251	73.96	
+M-CSA: accession in an M-CSA entry	436	0.1	M-CSA entries 1003

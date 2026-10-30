@@ -1,0 +1,5 @@
+8a0c2eed500fee8a9992a5abf86b9e5ed21176ad50df791ae4a2c2e7e7b1b46a  data/raw/ncbi_taxdump/SOURCE.tsv
+e41d7b10c1eb420e86e059d666017f9c7196962cbaac1dfff3510fad253c106e  data/raw/ncbi_taxdump/merged.dmp
+d8ffccba7322cc912c1c7df11c906e59a726253ed92e0d641922e16e6267afbf  data/raw/ncbi_taxdump/names.dmp
+49225689e0147641b1c564b867752307e85069a8dbc6694ce0041ffb0d93f5c6  data/raw/ncbi_taxdump/nodes.dmp
+d744af371c0b9fc7269d80b49546b6ac4c9ddc52a2fd97bcbfd02783edb5c9eb  data/raw/ncbi_taxdump/taxdmp.zip

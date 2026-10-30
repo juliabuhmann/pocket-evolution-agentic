@@ -1,0 +1,9 @@
+{
+ "n_proteins": 552810,
+ "n_ortholog_pairs": 6546851,
+ "n_top_groups": 36332,
+ "top_groups_spanning_>1_family": 0,
+ "proteins_in_any_hog": 447511,
+ "ancestra_pairs_tsv": 6546851,
+ "pair_set_equal_to_pairs_tsv": true
+}

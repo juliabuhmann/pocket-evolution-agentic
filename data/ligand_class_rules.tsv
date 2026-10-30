@@ -1,0 +1,67 @@
+# Curated ligand-class rules (hand-written; read by scripts/sites/03_ligand_classes.py).
+# A ChEBI entity gets the class of the FIRST rule (lowest priority number) whose anchor it reaches.
+# mode=descendants: anchor is the entity itself or any is_a ancestor (closure also follows conjugate acid/base and
+#   tautomer links, so ATP(4-) reaches ATP's ancestors).  mode=exact: only the anchor itself and its conjugate
+#   acid/base/tautomer forms (used for small generic species so that e.g. organic phosphates are not swallowed).
+# class=metal -> 'metal:<element>' from the ChEBI formula (single-element formula); iron-sulfur clusters -> metal:FeS.
+# A non-specific "metal cation" (no single element) becomes metal:unknown and is flagged generic by the script.
+# Within one priority, generic=1 rules are tried first (Na+/K+ -> metal:Na / metal:K but flagged generic: common
+# buffer/salt cations).  generic=1 marks species excluded from "same ligand" matches (DESIGN §2.3).  Anchor names are ChEBI ascii_name
+# values (ChEBI flat files, data/raw/chebi, release in FETCHED.txt); IDs are resolved by the script, not typed here.
+priority	class	mode	generic	anchor_ascii_name
+1	nucleic_acid	descendants	0	nucleic acid
+2	heme	descendants	0	heme
+2	heme	descendants	0	siroheme
+3	FAD/FMN	descendants	0	flavin adenine dinucleotide
+3	FAD/FMN	descendants	0	FAD
+3	FAD/FMN	descendants	0	FMN
+3	FAD/FMN	descendants	0	flavin
+4	NAD(P)	descendants	0	NAD
+4	NAD(P)	descendants	0	NADP
+4	NAD(P)	descendants	0	NAD(P)
+4	NAD(P)	descendants	0	NADH
+4	NAD(P)	descendants	0	NADPH
+4	NAD(P)	descendants	0	NAD(P)H
+5	CoA	descendants	0	coenzyme A
+5	CoA	descendants	0	acyl-CoA
+6	SAM/SAH	descendants	0	S-adenosyl-L-methionine
+6	SAM/SAH	descendants	0	S-adenosyl-L-homocysteine
+7	PLP	descendants	0	pyridoxal 5'-phosphate
+8	ThDP	descendants	0	thiamine(1+) diphosphate
+9	adenine_nucleotide	descendants	0	adenyl nucleotide
+9	adenine_nucleotide	descendants	0	adenosine 5'-phosphate
+10	other_nucleotide	descendants	0	nucleoside phosphate
+11	metal	exact	1	sodium(1+)
+11	metal	exact	1	potassium(1+)
+11	metal	descendants	0	iron-sulfur cluster
+11	metal	descendants	0	metal cation
+11	metal	descendants	0	metal atom
+12	generic_ion	exact	1	chloride
+12	generic_ion	exact	1	bromide
+12	generic_ion	exact	1	iodide
+12	generic_ion	exact	1	fluoride
+12	generic_ion	exact	1	sulfate
+12	generic_ion	exact	1	hydrogensulfate
+12	generic_ion	exact	1	phosphate
+12	generic_ion	exact	1	hydrogenphosphate
+12	generic_ion	exact	1	dihydrogenphosphate
+12	generic_ion	exact	1	phosphoric acid
+12	generic_ion	exact	1	nitrate
+12	generic_ion	exact	1	ammonium
+12	generic_ion	exact	1	water
+12	generic_ion	exact	1	glycerol
+12	generic_ion	exact	1	acetate
+12	generic_ion	exact	1	formate
+12	generic_ion	exact	1	hydrogencarbonate
+12	generic_ion	exact	1	carbon dioxide
+12	generic_ion	exact	1	thiocyanate
+13	carbohydrate	descendants	0	carbohydrate
+13	carbohydrate	descendants	0	carbohydrate phosphate
+13	carbohydrate	descendants	0	carbohydrate acid
+13	carbohydrate	descendants	0	amino sugar
+14	lipid	descendants	0	lipid
+14	lipid	descendants	0	fatty acid
+14	lipid	descendants	0	fatty acid anion
+14	lipid	descendants	0	steroid
+14	lipid	descendants	0	phospholipid
+14	lipid	descendants	0	glycerolipid

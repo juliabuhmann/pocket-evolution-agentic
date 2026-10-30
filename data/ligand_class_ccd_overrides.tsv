@@ -1,0 +1,8 @@
+# PDB CCD codes used by BioLiP2 that have no PDBeChem cross-reference in ChEBI; class assigned by hand from the
+# wwPDB Chemical Component Dictionary entry name (https://www.rcsb.org/ligand/<code>). Read by 03_ligand_classes.py.
+# 6S8 added 2026-10-29 (A4 deep-dive review, results/a4/REVIEW.md §5): wwPDB CCD name = N-oleoyl (C18:1) hexosyl-
+# (glucosyl) sphingosine (d18:1), i.e. a glucosylceramide, formula C42H79NO8 (files.rcsb.org/ligands/view/6S8.cif).
+# Not used by the frozen A3 labels (site_ligands/A3 not rerun).
+ccd	ligand_class	generic	ccd_name
+HEC	heme	0	HEME C
+6S8	lipid	0	N-oleoyl-glucosylceramide (CCD 6S8)
