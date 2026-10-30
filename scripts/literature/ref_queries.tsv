@@ -1,0 +1,137 @@
+# key<TAB>Crossref bibliographic query
+todd2001	Todd Orengo Thornton 2001 Evolution of function in protein superfamilies, from a structural perspective
+rost2002	Rost 2002 Enzyme function less conserved than anticipated
+tian2003	Tian Skolnick 2003 How well is enzyme function conserved as a function of pairwise sequence identity
+wilson2000	Wilson Kreychman Gerstein 2000 Assessing annotation transfer for genomics quantifying relations between protein sequence structure and function
+addou2009	Addou Rentzsch Lee Orengo 2009 Domain-based and family-specific sequence identity thresholds to increase the levels of reliable protein function transfer
+dessailly2010	Dessailly Redfern Cuff Orengo 2010 Detailed analysis of function divergence in a large and diverse domain superfamily
+furnham2016	Furnham 2016 Large-scale analysis exploring evolution of catalytic machineries and mechanisms in enzyme superfamilies
+bartlett2003	Bartlett Borkakoti Thornton 2003 Catalysing new reactions during evolution: economy of residues and mechanism
+capra2007	Capra Singh 2007 Predicting functionally important residues from sequence conservation
+panchenko2004	Panchenko Kondrashov Bryant 2004 Prediction of functional sites by analysis of sequence and structure conservation
+chothia1986	Chothia Lesk 1986 The relation between the divergence of sequence and structure in proteins
+illergard2009	Illergard Ardell Elofsson 2009 Structure is three to ten times more conserved than sequence
+tokuriki2009	Tokuriki Tawfik 2009 Protein dynamism and evolvability
+gherardini2007	Gherardini Wass Helmer-Citterich Sternberg 2007 Convergent evolution of enzyme active sites is not a rare phenomenon
+galperin1998	Galperin Walker Koonin 1998 Analogous enzymes: independent inventions in enzyme evolution
+omelchenko2010	Omelchenko Galperin Wolf Koonin 2010 Non-homologous isofunctional enzymes: a systematic analysis of alternative solutions in enzyme evolution
+russell1998	Russell 1998 Detection of protein three-dimensional side-chain patterns: new examples of convergent evolution
+stark2003	Stark Russell 2003 Annotation in three dimensions PINTS patterns in non-homologous tertiary structures
+almonacid2010	Almonacid Yera Mitchell Babbitt 2010 Quantitative comparison of catalytic mechanisms and overall reactions in convergently evolved enzymes
+dodson1998	Dodson Wlodawer 1998 Catalytic triads and their relatives
+buller2013	Buller Townsend 2013 Intrinsic evolutionary constraints on protease structure, enzyme acylation, and the identity of the catalytic triad
+hewett1996	Hewett-Emmett Tashian 1996 Functional diversity, conservation, and convergence in the evolution of the alpha beta gamma carbonic anhydrase gene families
+ribeiro2018	Ribeiro 2018 Mechanism and Catalytic Site Atlas (M-CSA): a database of enzyme reaction mechanisms and active sites
+ribeiro2020	Ribeiro Tyzack Borkakoti Holliday Thornton 2020 A global analysis of function and conservation of catalytic residues in enzymes
+gao2013survey	Gao Skolnick 2013 A comprehensive survey of small-molecule binding pockets in proteins
+skolnick2013	Skolnick Gao 2013 Interplay of physics and evolution in the likely origin of protein biochemical function
+skolnick2015	Skolnick Gao Roy Srinivasan Zhou 2015 Implications of the small number of distinct ligand binding pockets in proteins for drug discovery, evolution and biochemical function
+apoc2013	Gao Skolnick 2013 APoc: large-scale identification of similar protein pockets
+kahraman2007	Kahraman Morris Laskowski Thornton 2007 Shape variation in protein binding pockets and their ligands
+kahraman2010	Kahraman Morris Laskowski Favia Thornton 2010 On the diversity of physicochemical environments experienced by identical ligands in binding pockets of unrelated proteins
+najmanovich2008	Najmanovich Kurbatova Thornton 2008 Detection of 3D atomic similarities and their use in the discrimination of small molecule protein-binding sites
+probis2010	Konc Janezic 2010 ProBiS algorithm for detection of structurally similar protein binding sites by local structural alignment
+xie2008	Xie Bourne 2008 Detecting evolutionary relationships across existing fold space, using sequence order-independent profile-profile alignments
+kinnings2009	Kinnings Liu Buchmeier Tonge Xie Bourne 2009 Drug discovery using chemical systems biology: repositioning the safe medicine Comtan to treat multi-drug resistant tuberculosis
+barelier2015	Barelier Sterling O'Meara Shoichet 2015 The recognition of identical ligands by unrelated proteins
+denessiouk2001	Denessiouk Rantanen Johnson 2001 Adenine recognition: a motif present in ATP-, CoA-, NAD-, NADP-, and FAD-dependent proteins
+kinjo2009	Kinjo Nakamura 2009 Comprehensive structural classification of ligand-binding motifs in proteins
+smith2010heme	Smith Kahraman Thornton 2010 Heme proteins diversity in structural characteristics, function, and folding
+lupas2001	Lupas Ponting Russell 2001 On the evolution of protein folds: are similar motifs in different protein folds the result of convergence, insertion, or relics of an ancient peptide world
+cheng2008	Cheng Kim Grishin 2008 Discrimination between distant homologs and structural analogs: lessons from manually constructed, reliable data sets
+laurino2016	Laurino Toth-Petroczy Meana-Paneda Lin Truhlar Tawfik 2016 An ancient fingerprint indicates the common ancestry of Rossmann-fold enzymes utilizing different ribose-based cofactors
+durairaj2023	Durairaj 2023 Uncovering new families and folds in the natural protein universe
+varadi2024	Varadi 2024 AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences
+hekkelman2023	Hekkelman de Vries Joosten Perrakis 2023 AlphaFill: enriching AlphaFold models with ligands and cofactors
+prospeccts	Ehrt Brinkjost Koch 2018 A benchmark driven guide to binding site comparison: An exhaustive evaluation using tailor-made data sets ProSPECCTs
+ehrt2016	Ehrt Brinkjost Koch 2016 Impact of binding site comparisons on medicinal chemistry and rational molecular design
+sitealign	Schalon Surgand Kellenberger Rognan 2008 A simple and fuzzy method to align and compare druggable ligand-binding sites
+scpdb2015	Desaphy Bret Rognan Kellenberger 2015 sc-PDB: a 3D-database of ligandable binding sites 10 years on
+biolip2013	Yang Roy Zhang 2013 BioLiP: a semi-manually curated database for biologically relevant ligand-protein interactions
+biolip2_2024	Zhang Zhang Freddolino Zhang 2024 BioLiP2: an updated structure database for biologically relevant ligand-protein interactions
+pdbbind2017	Liu Su Han Li Liu Wang 2017 Forging the basis for developing protein-ligand interaction scoring functions
+hoffmann2010	Hoffmann Zaslavskiy Vert Stoven 2010 A new protein binding pocket similarity measure based on comparison of clouds of atoms in 3D: application to ligand prediction
+vertex2016	Chen Tolbert Aronov McGaughey Walters Meireles 2016 Prediction of protein pairs sharing common active ligands using protein sequence, structure, and ligand similarity
+p2rank2018	Krivak Hoksza 2018 P2Rank: machine learning based tool for rapid and effective prediction of ligand binding sites from protein structure
+ematchsite	Brylinski 2014 eMatchSite: sequence order-independent structure alignments of ligand binding pockets in protein models
+glosa	Lee Im 2017 G-LoSA for prediction of protein-ligand binding sites and structures
+ecod2014	Cheng Schaeffer Liao Kinch Pei Shi Kim Grishin 2014 ECOD: an evolutionary classification of protein domains
+cath2024	Waman 2024 CATH 2024: CATH-AlphaFlow doubles the number of structures in CATH
+scop2_2020	Andreeva Kulesha Gough Murzin 2020 The SCOP database in 2020: expanded classification of representative family and superfamily domains of known protein structures
+nehrt2011	Nehrt Clark Radivojac Hahn 2011 Testing the ortholog conjecture with comparative functional genomic data from mammals
+altenhoff2012	Altenhoff Studer Robinson-Rechavi Dessimoz 2012 Resolving the ortholog conjecture: orthologs tend to be weakly, but significantly, more similar in function than paralogs
+chen2012	Chen Zhang 2012 The ortholog conjecture is untestable by the current gene ontology but is supported by RNA sequencing data
+oma2024	Altenhoff 2024 OMA orthology in 2024: improved prokaryote coverage, ancestral and extant GO enrichment, a revamped synteny viewer and more in the OMA Ecosystem
+eggnog6	Hernandez-Plaza 2023 eggNOG 6.0: enabling comparative genomics across 12 535 organisms
+panther2022	Thomas Ebert Muruganujan Mushayahama Albou Mi 2022 PANTHER: Making genome-scale phylogenetics accessible to all
+qfo2016	Altenhoff 2016 Standardized benchmarking in the quest for orthologs
+qfo_refprot2020	Altenhoff 2020 The Quest for Orthologs benchmark service and consensus calls in 2020
+pellegrini1999	Pellegrini Marcotte Thompson Eisenberg Yeates 1999 Assigning protein functions by comparative genome analysis: protein phylogenetic profiles
+felsenstein1985	Felsenstein 1985 Phylogenies and the comparative method
+blomberg2003	Blomberg Garland Ives 2003 Testing for phylogenetic signal in comparative data: behavioral traits are more labile
+revell2008	Revell Harmon Collar 2008 Phylogenetic signal, adaptive radiation, and the tempo of morphological evolution
+stayton2015	Stayton 2015 The definition, recognition, and interpretation of convergent evolution, and two new measures for quantifying and assessing the significance of convergence
+mahler2013	Mahler Ingram Revell Losos 2013 Exceptional convergence on the macroevolutionary landscape in island lizard radiations
+storz2016	Storz 2016 Causes of molecular convergence and parallelism in protein evolution
+zou2015	Zou Zhang 2015 Are convergent and parallel amino acid substitutions in protein evolution more prevalent than neutral expectations
+doolittle1994	Doolittle 1994 Convergent evolution: the need to be explicit
+# journal versions of preprint hits / direct DOI checks
+guillot2013	doi:10.1111/2041-210x.12018
+khersonsky2010	doi:10.1146/annurev-biochem-030409-143718
+alva2015	doi:10.7554/eLife.09410
+longo2020	doi:10.7554/eLife.64415
+barrio2023	doi:10.1038/s41586-023-06510-w
+lau2024	doi:10.1126/science.adq4946
+akdel2022	doi:10.1038/s41594-022-00849-w
+foldseek2024	doi:10.1038/s41587-023-01773-0
+toughm1	doi:10.1186/s12859-018-2109-2
+deeplytough	doi:10.1021/acs.jcim.9b00554
+stamboulian2020	doi:10.1093/bioinformatics/btaa468
+qfo2022	doi:10.1093/nar/gkac330
+comajuncosa2024	doi:10.1038/s41467-024-52146-3
+ligysis2024	doi:10.1186/s13321-024-00923-z
+moi2025	doi:10.1038/s41594-025-01649-8
+wehrspan2022	doi:10.1016/j.jmb.2021.167377
+plinder2024	Durairaj PLINDER protein-ligand interactions dataset evaluation resource 2025
+# second-round additions
+riziotis2025	doi:10.1111/febs.17332
+zillmer2025	doi:10.1371/journal.pcbi.1013298
+medvedev2019	Medvedev Kinch Schaeffer Grishin 2019 Functional analysis of Rossmann-like domains reveals convergent evolution of topology and reaction pathways
+nepomnyachiy2017	Nepomnyachiy Ben-Tal Kolodny 2017 Complex evolutionary footprints revealed in an analysis of reused protein segments of diverse lengths
+cavityspace2022	Wang Pei Lai 2022 CavitySpace: a database of potential ligand binding sites in the human proteome Biomolecules
+pocketshape	doi:10.1002/prot.26176
+kellenberger2008	Kellenberger Schalon Rognan 2008 How to measure the similarity between protein ligand-binding sites
+sternberg_wass	Wass Sternberg 2008 ConFunc functional annotation in the twilight zone
+pagel1999	Pagel 1999 Inferring the historical patterns of biological evolution Nature
+jensen_ancestral	Hochberg Thornton 2017 Reconstructing ancient proteins to understand the causes of structure and function Annual Review Biophysics
+gene3d_funfam	doi:10.1093/bioinformatics/btv398
+afdb2022	doi:10.1093/nar/gkab1061
+pdbbind2004	Wang Fang Lu Wang 2004 The PDBbind database: collection of binding affinities for protein-ligand complexes with known three-dimensional structures
+ecod2017	Schaeffer Liao Cheng Grishin 2017 ECOD: new developments in the evolutionary classification of domains
+scope2022	Chandonia Guan Agarwal Brenner Fox 2022 SCOPe: improvements to the structural classification of proteins extended database to facilitate variant interpretation and machine learning
+karelina2023	doi:10.7554/eLife.89386
+ausiello2009	doi:10.1186/1471-2105-10-182
+# second round (found via web search, 2026-10-28)
+comajuncosa2024	doi:10.1038/s41467-024-52146-3
+zillmer2025	doi:10.1371/journal.pcbi.1013298
+riziotis2024	doi:10.1111/febs.17332
+moi2025	doi:10.1038/s41594-025-01649-8
+totrov2011	Totrov 2011 Ligand binding site superposition and comparison based on Atomic Property Fields: identification of distant homologues, convergent evolution and PDB-wide clustering of binding sites
+ausiello2009	Ausiello Gherardini Marcatili Tramontano Via Helmer-Citterich 2009 Structural motifs recurring in different folds recognize the same ligand fragments
+medvedev2019	Medvedev Kinch Schaeffer Grishin 2019 Functional analysis of Rossmann-like domains reveals convergent evolution of topology and reaction pathways
+nepomnyachiy2017	Nepomnyachiy Ben-Tal Kolodny 2017 Complex evolutionary footprints revealed in an analysis of reused protein segments of diverse lengths
+train2019	Train Pignatelli Altenhoff Dessimoz 2019 iHam and pyHam: visualizing and processing hierarchical orthologous groups
+altenhoff2013hog	Altenhoff Gil Gonnet Dessimoz 2013 Inferring hierarchical orthologous groups from orthologous gene pairs
+fastoma2025	Majidian Nevers Yazdizadeh Kiani Dessimoz 2025 Orthology inference at scale with FastOMA Nature Methods
+wehrspan2022	Wehrspan McDonnell Elcock 2022 Identification of Iron-Sulfur (Fe-S) Cluster and Zinc (Zn) Binding Sites Within Proteomes Predicted by DeepMind's AlphaFold2 Program Dramatically Expands the Metalloproteome J Mol Biol
+interpro2025	Blum 2025 InterPro: the protein sequence classification resource in 2025
+mcsa2024	Ribeiro 2024 Mechanism and Catalytic Site Atlas M-CSA update
+afdb2022	Varadi 2022 AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models
+kahraman_thornton_cofactor	Kahraman Thornton 2008 Protein pocket and ligand shape comparison and its application in virtual screening
+pagel1999	Pagel 1999 Inferring the historical patterns of biological evolution Nature
+goldstein2017	Goldstein Pollock 2017 Sequence entropy of folding and the absolute rate of amino acid substitutions
+koonin2005	Koonin 2005 Orthologs, paralogs, and evolutionary genomics Annual Review of Genetics
+fitch1970	Fitch 1970 Distinguishing homologous from analogous proteins Systematic Zoology
+afdb2022	doi:10.1093/nar/gkab1061
+interpro2025	doi:10.1093/nar/gkae1082
+wehrspan2022	doi:10.1016/j.jmb.2021.167377

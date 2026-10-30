@@ -1,0 +1,13 @@
+case	acc	site_id	role	ligand	n_copies	msa_source
+PLP	O15382	O15382_S1	shared	PLP	1	cache
+PLP	O15382	O15382_S1	decoy	VIB	1	cache
+PLP	P9WP53	P9WP53_S1	shared	PLP	1	colabfold
+PLP	P9WP53	P9WP53_S1	decoy	VIB	1	colabfold
+Zn	Q16775	Q16775_S1	shared	ZN	2	cache
+Zn	Q16775	Q16775_S1	decoy	MG	2	cache
+Zn	P9WQ13	P9WQ13_S1	shared	ZN	3	colabfold
+Zn	P9WQ13	P9WQ13_S1	decoy	MG	3	colabfold
+lipid	Q96JA3	Q96JA3_S1	shared	SQS	1	cache
+lipid	Q96JA3	Q96JA3_S1	decoy	GSH	1	cache
+lipid	Q9NYA1	Q9NYA1_S2	shared	SQS	1	cache
+lipid	Q9NYA1	Q9NYA1_S2	decoy	GSH	1	cache
