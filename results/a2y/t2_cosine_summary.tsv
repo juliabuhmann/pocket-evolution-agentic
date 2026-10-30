@@ -1,0 +1,11 @@
+stat	value
+median_orth_cos	0.70701
+median_top1_cos	0.8721
+median_cos_gap_top1_minus_orth	0.16305
+median_cos_gap_when_not_rank1	0.18479
+median_orth_cos_when_gt200	0.59042
+frac_top1_is_ortholog_site_by_b1	0.0896
+frac_first_list_entry_matches_a2_top1	1
+median_rank_when_in_top200	6
+median_xprot_sites_in_top200_list	200
+a1_rank_best_eq1_frac (ortholog site is the most similar site in the ortholog protein)	0.81785

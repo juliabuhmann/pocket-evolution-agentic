@@ -1,0 +1,5 @@
+relation	n	ortholog	paralog_same_species	paralog_between_species	remote_homolog	same_fold_unclear	unrelated	undetermined	homologous	strict_hom
+cross-domain	228559	0.03136	0	0.03638	0.04062	0.01562	0.741	0.135	0.124	0.1084
+cross-kingdom (same domain)	740102	0.03945	0	0.04375	0.05057	0.009387	0.6632	0.1937	0.1432	0.1338
+same kingdom, other species	632573	0.3822	0	0.1525	0.03383	0.004058	0.3255	0.1019	0.5726	0.5685
+same species	180166	0	0.6993	0	0.0267	0.003469	0.2029	0.06768	0.7294	0.726

@@ -1,0 +1,13 @@
+set	group	n	frac_of_set	hit_rate
+nn	both_single_domain	3321	0.1661	0.4460
+nn	multidomain	14650	0.7325	0.3058
+nn	no_ecod_domain_one_side	4276	0.2138	0.4224
+nn	multidomain_shared_ecodH_aln_on_shared=True	9772	0.4886	0.3424
+nn	multidomain_shared_ecodH_aln_on_shared=False	2033	0.1017	0.1038
+nn	single_domain_shared_ecodH	3156	0.1578	0.4585
+random	both_single_domain	2019	0.1009	0.1991
+random	multidomain	16553	0.8276	0.1089
+random	no_ecod_domain_one_side	3688	0.1844	0.1752
+random	multidomain_shared_ecodH_aln_on_shared=True	10478	0.5239	0.1282
+random	multidomain_shared_ecodH_aln_on_shared=False	2978	0.1489	0.0178
+random	single_domain_shared_ecodH	1884	0.0942	0.2107

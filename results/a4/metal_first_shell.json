@@ -1,0 +1,99 @@
+{
+ "plp_bcat2_cysm": {
+  "a": [],
+  "b": [],
+  "metal_distances_a": [],
+  "metal_distances_b": []
+ },
+ "zn_end_hagh": {
+  "a": [
+   {
+    "ion": "ZN304",
+    "ligands": [
+     "H96:NE2",
+     "H56:NE2",
+     "E129:OE1"
+    ]
+   },
+   {
+    "ion": "ZN305",
+    "ligands": [
+     "D162:OD2",
+     "E233:OE1",
+     "E129:OE2",
+     "H191:ND1"
+    ]
+   },
+   {
+    "ion": "ZN306",
+    "ligands": [
+     "D204:OD2",
+     "D204:OD1",
+     "H206:NE2",
+     "H165:NE2"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ion": "ZN261",
+    "ligands": [
+     "H104:ND1",
+     "H158:NE2",
+     "H102:NE2",
+     "D182:OD2"
+    ]
+   },
+   {
+    "ion": "ZN262",
+    "ligands": [
+     "H107:NE2",
+     "D182:OD2",
+     "D106:OD2",
+     "H221:NE2"
+    ]
+   }
+  ],
+  "metal_distances_a": [
+   3.33,
+   5.63,
+   4.63
+  ],
+  "metal_distances_b": [
+   3.35
+  ]
+ },
+ "fad_ckx7_daua": {
+  "a": [],
+  "b": [],
+  "metal_distances_a": [],
+  "metal_distances_b": []
+ },
+ "heme_ccpa_hbb": {
+  "a": [
+   {
+    "ion": "HEC402:FE",
+    "ligands": [
+     "H224:NE2",
+     "M298:SD"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "ion": "HEM347:FE",
+    "ligands": [
+     "H93:NE2"
+    ]
+   }
+  ],
+  "metal_distances_a": [],
+  "metal_distances_b": []
+ },
+ "lipid_plekha8_sphk1": {
+  "a": [],
+  "b": [],
+  "metal_distances_a": [],
+  "metal_distances_b": []
+ }
+}

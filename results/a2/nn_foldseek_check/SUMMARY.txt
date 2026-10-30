@@ -1,0 +1,40 @@
+NN-view Foldseek robustness check (A2 fallback mode, top-1 NN). Scripts: scripts/homology/nn_foldseek_check.py,
+remote_detection_diagnosis.py. Engine: scripts/homology/foldseek_pairs.py (3Di+AA, both directions, all fragments,
+whole chains, E < 1e-3, no TM columns). Not independently reviewed.
+
+Runtime: timing on 20k pairs = 9 s at 40 threads (timing.json), so ALL unrelated pairs were run (no 300k sample);
+~942k pairs in total took about 3 min. GPUs not used (pairwise alignment runs on the CPU).
+
+Hit rates per class (unique unordered protein pairs; rates.tsv):
+  class               checked     hits   rate      site-weighted
+  unrelated           814,600      414   0.051%    0.052%   (all pairs)
+  same_fold_unclear    12,381       41   0.33%     0.34%    (all)
+  remote_homolog       64,970   22,515   34.7%     35.3%    (all)
+  ortholog             50,000   49,946   99.9%     99.9%    (seed-0 sample of 151,299)
+Corrected top-1 unrelated share = 0.5067 x (1 - 0.000523) = 0.5064 (corrected_share.json).
+Agrees with the earlier 20k sample (h = 0.045 %).
+
+Caveat: a Foldseek miss is not evidence of no homology. Even among annotated remote homologs, only 35% (NN) /
+12% (random pairs) get a whole-chain hit, so h is a lower bound on hidden homology.
+
+Why are annotation-defined remote homologs rarely detected? (diagnosis_*.tsv; 20k NN + 20k random remote pairs
+from the A2 null sample, seed 0; random-pair hit rate 12.4%, in line with A3's 8% on 300 pairs)
+1. The call usually rests on one broad superfamily-level layer. Random pairs: 43% have exactly one shared layer
+   (hit 4%). ECOD H-group alone = 30% of pairs (hit 2.7%); Pfam clan alone = 11% (6.4%). 38% have no
+   family-level evidence (no PANTHER/COG/Pfam family-or-clan/AFDB cluster; only SUPFAM/Gene3D/ECOD-H/site CATH)
+   and hit 5.5%. Pairs that share PANTHER, COG or an AFDB cluster hit 62-94%. Hit rate rises with the number of
+   shared layers: 1 -> 4%, 2 -> 8%, 3 -> 21%, 4+ -> 30% (NN: 12/22/46/61%).
+2. Dominant shared ECOD H-groups (random pairs) are very old, very diverse ones: P-loop (2,910 pairs, hit 3.8%),
+   ARM repeat (2,497, 4.2%), Rossmann-related (1,539, 6.2%), HTH (1,288, 0.1%), Ig-related (875, 3.1%).
+   Kinase/ATP-grasp (49%) and beta-propeller (45%) are detected well. diagnosis_top_ecod_h.txt.
+3. Multi-domain proteins contribute, but are not the main cause. 83% of random remote pairs involve a
+   multi-domain protein (hit 10.9%) vs both single-domain (19.9%). Among multi-domain pairs with a shared ECOD
+   H-group, when the best alignment lies off the shared domain (15% of all pairs) the hit rate is 1.8%; when it
+   lies on the shared domain, 12.8%. Single-domain pairs with a shared H-group still only reach 21%.
+   So most misses come from deep divergence within broad H-groups/clans (small domains such as HTH, repeats,
+   P-loop), where whole-chain 3Di+AA does not reach E < 1e-3. Wrong-domain alignment is a secondary cause.
+4. NN pairs are easier (35%): fewer single-layer calls, more shared PANTHER/site CATH, longer alignment coverage
+   (median 0.84 vs 0.63 of the shorter chain).
+Implication: the 'remote homolog' class mixes family-level homologs (Foldseek-confirmable) with
+superfamily/H-group-level labels that pairwise structure search cannot confirm. Whole-chain Foldseek alone
+cannot be used to validate or refute that tier; a domain-level check (excised shared domains) would be needed.

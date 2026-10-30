@@ -1,0 +1,4 @@
+burrow_tertile	n	ortholog	paralog_same_species	paralog_between_species	remote_homolog	same_fold_unclear	unrelated	undetermined	homologous	strict_hom
+T1(low)	593800	0.09278	0.04859	0.04816	0.03654	0.008424	0.5858	0.1797	0.2345	0.2261
+T2	593800	0.1406	0.0699	0.06409	0.03913	0.007076	0.5309	0.1483	0.3208	0.3137
+T3(high)	593800	0.235	0.09367	0.1187	0.04713	0.007587	0.4034	0.09444	0.5021	0.4946

@@ -1,0 +1,56 @@
+V3b - full-scale geometry-only re-ranking of the fingerprint top-200 (PREREG.md Addendum D)
+STATUS: EXPLORATORY, first attempt, NOT independently verified. Post hoc relative to the original pre-registration.
+Script: scripts/v3b_geometry_rerank/run_v3b.py. Scorers: scripts/verification_independent/v1_check.similarity
+(unchanged): 'heavy-atom geo' = all lining heavy atoms, untyped; 'backbone+CB' = N, CA, C, O, CB, untyped
+(no residue identity apart from Gly lacking CB). CIs: 95 % cluster bootstrap over query Ancestra root family,
+1000 resamples, seed 0; changes are paired per query.
+QUERIES: 999 analysed of 999 valid V3 queries (ALL).
+
+TOP-1 CLASS COMPOSITION (share [CI]): fingerprint | heavy-atom geo | backbone+CB | V3 S_sup | V3 S_geo
+  ortholog                        0.161 [0.134, 0.188] | 0.202 [0.173, 0.231] | 0.216 [0.188, 0.247] | 0.234 [0.201, 0.266] | 0.158 [0.132, 0.184]
+  paralog_same_species            0.083 [0.062, 0.103] | 0.108 [0.085, 0.132] | 0.118 [0.095, 0.142] | 0.113 [0.089, 0.137] | 0.077 [0.059, 0.094]
+  paralog_between_species         0.081 [0.063, 0.098] | 0.121 [0.099, 0.141] | 0.131 [0.107, 0.153] | 0.127 [0.103, 0.152] | 0.119 [0.097, 0.140]
+  remote_homolog                  0.038 [0.027, 0.050] | 0.028 [0.018, 0.039] | 0.038 [0.026, 0.050] | 0.039 [0.027, 0.052] | 0.035 [0.025, 0.047]
+  same_fold_unclear               0.006 [0.002, 0.011] | 0.006 [0.001, 0.014] | 0.006 [0.002, 0.011] | 0.008 [0.003, 0.015] | 0.009 [0.003, 0.016]
+  unrelated                       0.489 [0.457, 0.522] | 0.416 [0.385, 0.450] | 0.373 [0.339, 0.408] | 0.380 [0.349, 0.414] | 0.483 [0.449, 0.518]
+  undetermined                    0.141 [0.122, 0.166] | 0.118 [0.097, 0.144] | 0.117 [0.097, 0.142] | 0.098 [0.081, 0.118] | 0.118 [0.098, 0.141]
+  ALL_HOMOLOG                     0.363 [0.325, 0.395] | 0.459 [0.420, 0.491] | 0.504 [0.462, 0.539] | 0.514 [0.473, 0.549] | 0.389 [0.353, 0.422]
+  HOMOLOG_incl_same_fold_unclear  0.369 [0.331, 0.400] | 0.465 [0.428, 0.498] | 0.510 [0.468, 0.546] | 0.522 [0.481, 0.557] | 0.398 [0.362, 0.433]
+
+KEY STATISTICS (value [CI], n)
+  heavy-atom geo  change in unrelated share vs fingerprint: -0.073 [-0.101, -0.043] (n 999)
+  heavy-atom geo  change in ALL_HOMOLOG share vs fingerprint: +0.096 [+0.073, +0.119] (n 999)
+  heavy-atom geo  change in HOMOLOG_incl_same_fold_unclear share vs fingerprint: +0.096 [+0.073, +0.119] (n 999)
+  heavy-atom geo  P(top-1 == fingerprint top-1): 0.119 [0.100, 0.137] (n 999)
+  heavy-atom geo  P(top-1 homologous | fingerprint top-1 unrelated): 0.256 [0.221, 0.292] (n 489)
+  heavy-atom geo  median fingerprint rank of top-1: 54.000 (n 999)
+  heavy-atom geo  median scored candidates: 200.000 (n 999)
+  backbone+CB     change in unrelated share vs fingerprint: -0.116 [-0.145, -0.087] (n 999)
+  backbone+CB     change in ALL_HOMOLOG share vs fingerprint: +0.140 [+0.113, +0.164] (n 999)
+  backbone+CB     change in HOMOLOG_incl_same_fold_unclear share vs fingerprint: +0.140 [+0.113, +0.164] (n 999)
+  backbone+CB     P(top-1 == fingerprint top-1): 0.115 [0.097, 0.134] (n 999)
+  backbone+CB     P(top-1 homologous | fingerprint top-1 unrelated): 0.301 [0.264, 0.341] (n 489)
+  backbone+CB     median fingerprint rank of top-1: 54.000 (n 999)
+  backbone+CB     median scored candidates: 200.000 (n 999)
+  V3 S_sup        change in unrelated share vs fingerprint: -0.109 [-0.139, -0.077] (n 999)
+  V3 S_sup        change in ALL_HOMOLOG share vs fingerprint: +0.150 [+0.124, +0.174] (n 999)
+  V3 S_sup        change in HOMOLOG_incl_same_fold_unclear share vs fingerprint: +0.152 [+0.127, +0.177] (n 999)
+  V3 S_sup        P(top-1 == fingerprint top-1): 0.116 [0.096, 0.137] (n 999)
+  V3 S_sup        P(top-1 homologous | fingerprint top-1 unrelated): 0.321 [0.286, 0.361] (n 489)
+  V3 S_geo        change in unrelated share vs fingerprint: -0.006 [-0.036, +0.027] (n 999)
+  V3 S_geo        change in ALL_HOMOLOG share vs fingerprint: +0.026 [-0.001, +0.051] (n 999)
+  V3 S_geo        change in HOMOLOG_incl_same_fold_unclear share vs fingerprint: +0.029 [+0.002, +0.055] (n 999)
+  V3 S_geo        P(top-1 == fingerprint top-1): 0.082 [0.068, 0.098] (n 999)
+  V3 S_geo        P(top-1 homologous | fingerprint top-1 unrelated): 0.200 [0.165, 0.240] (n 489)
+
+ADDENDUM D INTERPRETATION (rule fixed before this run, quoted verbatim):
+  "if the backbone + Cβ change has a 95 % CI excluding 0, "residue-type circularity" cannot explain the shift,
+  and the unrelated-majority NN share is attributed in part to descriptor resolution; if the CI includes 0,
+  V3's S_geo reading stands."
+  Backbone+CB change in ALL_HOMOLOG share: +0.140 [+0.113, +0.164] -> CI EXCLUDES 0.
+  => Applied: "residue-type circularity" cannot explain the shift, and the unrelated-majority NN share is attributed in part to descriptor resolution.
+
+CAVEATS
+  - Candidates are only the fingerprint top-200; sites outside it are not seen (lower bound on any change).
+  - Both scorers are heuristic optimisers (finite start rotations); pockets that fail to load are skipped.
+  - Classes from the frozen A2 fallback classifier; homolog = ortholog + paralogs + remote homolog.

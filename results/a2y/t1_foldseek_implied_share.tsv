@@ -1,0 +1,6 @@
+metric	implied_share_all_sites	lo	hi
+fs_aligned	0.34478	0.34478	0.34478
+nn_equiv_fs	0.27981	0.27292	0.28474
+shift_equiv_fs	0.00045489	0.00026577	0.00067367
+nn_equiv_nw_or_fs	0.28091	0.27444	0.28551
+nn_equiv_fs_or_cath	0.29386	0.28649	0.29888

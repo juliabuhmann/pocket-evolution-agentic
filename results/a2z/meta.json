@@ -1,0 +1,26 @@
+{
+ "n_sites": 1781400,
+ "n_undetermined_sites": 250873,
+ "n_unique_protein_pairs": 225881,
+ "n_aligned_new": 0,
+ "foldseek_seconds_new": 0.0,
+ "n_pairs_with_alignment": 225881,
+ "n_pair_hits": 1289,
+ "pair_hit_rate": 0.005706544596491073,
+ "site_hit_rate": 0.005827649846735201,
+ "breakdown": {
+  "query_missing_only": 0,
+  "neighbour_missing_only": 0,
+  "both_missing": 0,
+  "missing_protein_has_no_uniprot_row": 0,
+  "culprit_query_only": 118506,
+  "culprit_neighbour_only": 119628,
+  "culprit_both": 12739,
+  "undet_sites_query_family_singleton_site": 7517,
+  "all_sites_query_family_singleton_site": 11499,
+  "fw_share_of_undet_from_singleton": 0.3635515810333973
+ },
+ "threads": 40,
+ "evalue": 0.001,
+ "mode": "fallback"
+}

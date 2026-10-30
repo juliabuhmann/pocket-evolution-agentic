@@ -1,0 +1,38 @@
+A3Y independent verification (verifier agent, 2026-10-28; scripts/a3y NOT read or imported)
+Verifier code (scratch, not committed): v_a3y.py / v_a3y_extra.py in the session scratchpad; classifier via
+scripts/orthology/classify.py (loaded through scripts/a2/common_a2.load_classifier, A2_MODE=fallback).
+Method: 8,743 labelled sites = non-empty lig_classes_exp (no generic class present: generic_ion, metal:unknown/Na/K
+absent from the lists). fp32 cosine of fp16[rep_row], all-pairs 8,743 x 8,743 on CPU, same-protein pairs masked
+(assert: no same-protein NN). Expected: per query 1,500 seed-0 random labelled partners from the query's volume
+quintile (quintiles over all 1.78 M sites, log volume), cross-protein, classified, first 300 "unrelated" kept
+(ribosomal partners removed for the "without" variant); exp_i fixed in a 1,000x cluster bootstrap by Ancestra root
+family (seed 0). Small molecule = classes minus {nucleic_acid, peptide, other}; NN still searched among all 8,743.
+Ribosomal rule (own): UniProt primary protein name matches /ribosomal (subunit )?protein/ and not
+/kinase|transferase|methyl|acetyl|synth|hydrolase|ligase|factor|biogenesis|maturation|assembly|modif|isomerase|
+protease|peptidase|reductase|oxidase|binding protein|regulator|deacylase/ -> 5,858 proteins (A3Y 5,916), 1,121
+labelled sites (A3Y 1,121). "without" = drop queries where query or NN is ribosomal.
+
+Cross-checks: every NN pair is in A3 pairs_exp.npz; |cos - A3 cos| <= 5e-7; my NN = per-site max cos over the A3
+pair table (100%); classes = A3 original classes (100%), = A3 Foldseek-rechecked classes for 99.98% (2 pairs).
+41 queries with no unrelated partner: NN classes 7 ortholog, 7 paralog_between, 3 remote, 1 same-fold, 23
+undetermined, 0 unrelated -> claim confirmed.
+
+Labelled-only view (verifier point [95% CI] vs A3Y):
+ any/with/all     n 8,743  descent 0.438 [0.404,0.472] | supported 0.097 [0.084,0.112] | unexpl 0.434 | undet 0.031
+                  A3Y      0.438                         0.097                           0.433          0.031
+ any/with/tau     n 5,039  0.611 | 0.110 | 0.255 | 0.024        A3Y 0.611 | 0.111 | 0.255 | 0.024
+ any/without/all  n 7,259  0.465 | 0.049 | 0.450 | 0.035        A3Y 0.465 | 0.049 | 0.450 | 0.035
+ any/without/tau  n 4,029  0.664 | 0.047 | 0.262 | 0.027        A3Y 0.664 | 0.047 | 0.262 | 0.027
+ small/with/all   n 4,817  0.508 | 0.047 | 0.406 | 0.039        A3Y 0.508 | 0.047 | 0.406 | 0.039
+ small/without/all n 4,694 0.519 | 0.046 | 0.395 | 0.040        A3Y identical
+ small/without/tau n 2,848 0.685 | 0.049 | 0.236 | 0.029        A3Y 0.685 | 0.049 | 0.237 | 0.029
+ Conditional obs vs exp (unrelated NN): any/with 0.368 vs 0.185 (A3Y 0.37 vs 0.18); any/without 0.294 vs 0.196
+ (0.29 vs 0.20); small/with 0.162 vs 0.058 (0.16 vs 0.06); any/tau 0.489 vs 0.187 (0.49 vs 0.19).
+All-sites view (A2 nn_pairs, any/with/all): descent 0.693, supported 0.0012, unexplained 0.263, undet 0.043;
+ unrelated NN with labelled partner 0.99% of unrelated (A3Y "99% unlabelled"), obs 0.652 vs exp 0.177 -> matches.
+
+Verdict: CONFIRMED. All checked numbers within CI (mostly identical to 3 d.p.). No same-protein leakage, no generic
+classes, expected drawn from the correct population (unrelated, cross-protein, labelled, same volume quintile).
+Notes (not errors): NN classes use the un-rechecked fallback classifier (differs from A3 recheck on 2 pairs);
+volume quintile is the only matching for exp_i (stated caveat); "without" removes queries, NN not re-searched
+among non-ribosomal sites (consistent with A3Y wording "drops pairs").

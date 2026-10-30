@@ -1,0 +1,31 @@
+A2X independent verification (verifier agent, 2026-10-28; scripts/a2x NOT read or imported)
+Verifier code (scratch, not committed): v_a2x.py in the session scratchpad. Input data/large/a2/fallback/nn_pairs.npz
+(q1/b1/c1/cos1), sites.parquet taxid, NCBI taxdump data/raw/ncbi_taxdump (nodes.dmp + merged.dmp).
+Checks: 1,781,400 top-1 pairs; same-protein leakage 0 (accession) and class same_protein 0; cos1 re-derived in fp32
+from fp16[rep_row] on 20,000 random pairs: max |diff| 3e-7.
+
+1. Cosine-bin table (edges 0.70/0.75/tau=0.78259/0.85/0.90): all n and all class shares reproduced exactly
+   (e.g. strict_hom 0.107/0.086/0.097/0.155/0.357/0.628; unrelated at >=0.9 = 0.263). CONFIRMED.
+
+2. Taxonomic relation table: DISCREPANCY (method error).
+   Proteome PARBA (taxid 502779, Paracoccidioides) is a merged taxid in this taxdump (merged.dmp -> 1048829,
+   Paracoccidioides lutzii); A2X did not resolve merged.dmp, so species_taxonomy.tsv has empty name/domain/kingdom
+   for it and all 49,526 cross-species top-1 pairs touching it were counted as cross-domain (incl. fungus-fungus).
+   I reproduce A2X's numbers exactly when leaving 502779 unresolved (615,130 / 712,160 / 273,944; strict_hom
+   0.564 / 0.133 / 0.151), so the rest of the method agrees.
+   Corrected (502779 -> Fungi, Eukaryota):
+   relation                    n        ortholog  unrelated  strict_hom   (A2X)
+   same species              180,166    0.000     0.203      0.726        (0.726, identical)
+   same kingdom, other sp.   632,573    0.382     0.326      0.569        (615,130; 0.564)
+   cross-kingdom (same dom.) 740,102    0.039     0.663      0.134        (712,160; 0.133)
+   cross-domain              228,559    0.031     0.741      0.108        (273,944; 0.151)
+   Consequence: Finding 2 "cross-kingdom ~ cross-domain, no further drop" is wrong: strict_hom falls further,
+   0.134 -> 0.108, and cross-domain ortholog share is 0.031, not 0.070. Same-species vs same-kingdom vs
+   cross-kingdom conclusions are unchanged. Also affected (not recomputed): other-species-only relation tables,
+   fig 1c, the cos-bin x relation tables (a2x_2_*), and the species table row for 502779 (no name/domain/kingdom).
+   Protists without NCBI kingdom (Plasmodium, Dictyostelium, Leishmania, T. brucei, T. cruzi) grouped as one
+   "Eukaryota" kingdom (as A2X states). Sensitivity, treating them as never same-kingdom: same kingdom 615,458
+   strict_hom 0.571; cross-kingdom 757,217 strict_hom 0.142 - small effect.
+
+Verdict: table 1 CONFIRMED; table 2 DISCREPANCY (unresolved merged taxid 502779 -> cross-domain inflated by ~45k
+pairs, cross-domain strict_hom 0.151 vs corrected 0.108). Fix: map taxids through merged.dmp before lineage lookup.

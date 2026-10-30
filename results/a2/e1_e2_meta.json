@@ -1,0 +1,131 @@
+{
+  "mode": "fallback",
+  "banner": "PREREG A.6 fallback classification (annotation layers + Foldseek-DB membership; no all-vs-all hits); hidden homology via pairwise Foldseek on the A.7 sample",
+  "N_c": {
+    "ortholog": 132608357,
+    "paralog_same_species": 949555898,
+    "paralog_between_species": 12230073234,
+    "remote_homolog": 36789120658.75947,
+    "same_fold_unclear": 12411026653.300095,
+    "unrelated": 1219763978898.8901,
+    "undetermined": 304410976658.0505
+  },
+  "N_total": 1586687340358,
+  "ancestra_classes_N_implied_by_random_sample": {
+    "ortholog": 133400738.14059885,
+    "paralog_same_species": 955860121.0151681,
+    "paralog_between_species": 12237802118.713182
+  },
+  "f_remote_pfam_key_sharing_seed1": 0.6189944567531919,
+  "n_bootstrap_clusters": 44001,
+  "remote_split": {
+    "same_pocket_cath_sf": {
+      "share_of_remote": 0.08836650947869341,
+      "p": [
+        0.005780346820809248,
+        0.0410721689714885,
+        0.00058535157679081
+      ],
+      "term": [
+        0.008727274891033745,
+        0.005918270627396941,
+        0.008678488212648773
+      ]
+    },
+    "other": {
+      "share_of_remote": 0.9116334905213066,
+      "p": [
+        0.0011726128698990748,
+        0.011903439112785972,
+        0.0001347559144843695
+      ],
+      "term": [
+        0.0030667905888199522,
+        0.00371881034405201,
+        0.006593934223535081
+      ]
+    }
+  },
+  "a1_split": {
+    "max_abs_cos_diff_vs_a1": 7.265806198120117e-05,
+    "ortholog": {
+      "pair_set": "orth_all",
+      "protein_pairs": 120000,
+      "site_pairs": 2695656,
+      "share_equivalent": 0.06765625881047137,
+      "p_equivalent": [
+        0.3080305738630756,
+        0.59128842294575,
+        0.1521839256927919
+      ],
+      "p_nonequivalent": [
+        0.012514333869949922,
+        0.06222232478858288,
+        0.00255721810321023
+      ],
+      "phi": [
+        0.6594715157250838,
+        0.4468706562363519,
+        0.817829857862958
+      ]
+    },
+    "paralog_between_species": {
+      "pair_set": "para",
+      "protein_pairs": 175530,
+      "site_pairs": 3338890,
+      "share_equivalent": 0.026513302325024184,
+      "p_equivalent": [
+        0.170979949166902,
+        0.42586839875741317,
+        0.06662524710533747
+      ],
+      "p_nonequivalent": [
+        0.010290844259029371,
+        0.04977902481721284,
+        0.002079151110721411
+      ],
+      "phi": [
+        0.33279840205784555,
+        0.22167274291290906,
+        0.47780266148924055
+      ]
+    }
+  },
+  "size_adjusted_pu": {
+    "ortholog": [
+      0.001039991584788797,
+      0.0102575138388023,
+      0.00010387167669855309
+    ],
+    "paralog_same_species": [
+      0.0010381495793732405,
+      0.01019660043127675,
+      0.00010225821982899071
+    ],
+    "paralog_between_species": [
+      0.0009848709131336517,
+      0.009905567012044625,
+      9.634386254517226e-05
+    ],
+    "remote_homolog": [
+      0.0008697725257533991,
+      0.009346343711349164,
+      8.382777408554239e-05
+    ],
+    "same_fold_unclear": [
+      0.0009164495302545332,
+      0.009580873409359172,
+      8.867485838590818e-05
+    ],
+    "undetermined": [
+      0.0011694260052646202,
+      0.010793945493494932,
+      0.0001172719117572913
+    ]
+  },
+  "tau_names": [
+    "primary",
+    "sens_99",
+    "sens_99.99"
+  ]
+}

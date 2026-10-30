@@ -1,0 +1,29 @@
+case	side	group	n_contact_res	n_in_site
+plp_bcat2_cysm	a	C4' (Schiff base C)	3	3
+plp_bcat2_cysm	a	N1 (pyridine)	5	5
+plp_bcat2_cysm	a	O3 (phenolate)	4	4
+plp_bcat2_cysm	a	phosphate	10	10
+plp_bcat2_cysm	a	ring/methyl	11	10
+plp_bcat2_cysm	b	C4' (Schiff base C)	1	1
+plp_bcat2_cysm	b	N1 (pyridine)	3	0
+plp_bcat2_cysm	b	O3 (phenolate)	3	2
+plp_bcat2_cysm	b	phosphate	9	3
+plp_bcat2_cysm	b	ring/methyl	10	4
+zn_end_hagh	a	ligand	7	7
+zn_end_hagh	b	ligand	6	6
+fad_ckx7_daua	a	adenosine	19	13
+fad_ckx7_daua	a	diphosphate	11	11
+fad_ckx7_daua	a	isoalloxazine	11	3
+fad_ckx7_daua	a	ribityl	7	7
+fad_ckx7_daua	b	adenosine	18	1
+fad_ckx7_daua	b	diphosphate	11	6
+fad_ckx7_daua	b	isoalloxazine	17	8
+fad_ckx7_daua	b	ribityl	12	12
+heme_ccpa_hbb	a	Fe	2	2
+heme_ccpa_hbb	a	porphyrin	24	24
+heme_ccpa_hbb	a	propionates	11	11
+heme_ccpa_hbb	b	Fe	2	2
+heme_ccpa_hbb	b	porphyrin	20	20
+heme_ccpa_hbb	b	propionates	5	5
+lipid_plekha8_sphk1	a	ligand	31	30
+lipid_plekha8_sphk1	b	ligand	24	24

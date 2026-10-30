@@ -1,0 +1,13 @@
+trap_set	condition	foldseek_assumed_checked	n	frac_unrelated	n_same_protein	n_ortholog	n_paralog_same_species	n_paralog_between_species	n_remote_homolog	n_same_fold_unclear	n_unrelated	n_undetermined
+PKinase_vs_ATP-grasp	all_layers	False	20000	0.0	0	0	1	15	14947	0	0	5037
+PKinase_vs_ATP-grasp	hide_pfam_clan	False	20000	0.0	0	0	1	15	14942	0	0	5042
+Periplas_BP_vs_PBP	all_layers	False	20000	0.0	0	26	75	985	1954	0	0	16960
+Periplas_BP_vs_PBP	hide_pfam_clan	False	20000	0.0	0	26	75	985	1925	0	0	16989
+panther_shared	all_layers	False	13832	0.0	0	0	0	0	13832	0	0	0
+panther_shared	hide_panther	False	13832	0.0	0	0	0	0	10888	0	0	2944
+PKinase_vs_ATP-grasp	all_layers	True	20000	0.25185	0	0	1	15	14947	0	5037	0
+PKinase_vs_ATP-grasp	hide_pfam_clan	True	20000	0.2521	0	0	1	15	14942	0	5042	0
+Periplas_BP_vs_PBP	all_layers	True	20000	0.848	0	26	75	985	1954	0	16960	0
+Periplas_BP_vs_PBP	hide_pfam_clan	True	20000	0.84945	0	26	75	985	1925	0	16989	0
+panther_shared	all_layers	True	13832	0.0	0	0	0	0	13832	0	0	0
+panther_shared	hide_panther	True	13832	0.06296992481203008	0	0	0	0	10888	0	871	2073

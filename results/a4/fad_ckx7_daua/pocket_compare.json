@@ -1,0 +1,84 @@
+{
+ "case": "fad_ckx7_daua",
+ "side_a": {
+  "acc": "Q9FUJ1",
+  "site": "Q9FUJ1_S1",
+  "site_chem": {
+   "hydrophobic": 0.2608695652173913,
+   "aromatic": 0.0,
+   "polar": 0.34782608695652173,
+   "positive": 0.043478260869565216,
+   "negative": 0.0,
+   "His": 0.043478260869565216,
+   "Gly/Pro": 0.30434782608695654
+  },
+  "site_composition": "AAGGGGGGHILLLNNPQQRSSTT",
+  "contact_chem": {
+   "hydrophobic": 0.3055555555555556,
+   "aromatic": 0.1111111111111111,
+   "polar": 0.2777777777777778,
+   "positive": 0.027777777777777776,
+   "negative": 0.027777777777777776,
+   "His": 0.027777777777777776,
+   "Gly/Pro": 0.2222222222222222
+  },
+  "n_contacts": 36
+ },
+ "side_b": {
+  "acc": "Q9HXE3",
+  "site": "Q9HXE3_S1",
+  "site_chem": {
+   "hydrophobic": 0.4,
+   "aromatic": 0.05,
+   "polar": 0.25,
+   "positive": 0.05,
+   "negative": 0.0,
+   "His": 0.0,
+   "Gly/Pro": 0.25
+  },
+  "site_composition": "AAAAGGGGGIILLQRSSSTY",
+  "contact_chem": {
+   "hydrophobic": 0.3333333333333333,
+   "aromatic": 0.09523809523809523,
+   "polar": 0.11904761904761904,
+   "positive": 0.09523809523809523,
+   "negative": 0.07142857142857142,
+   "His": 0.07142857142857142,
+   "Gly/Pro": 0.21428571428571427
+  },
+  "n_contacts": 42
+ },
+ "metal_first_shell": [],
+ "ligand_superposition": {
+  "n_common_atoms": 18,
+  "rmsd": 0.13,
+  "atoms_used": "FAD core subset"
+ },
+ "superposition_pairs": [
+  {
+   "res_a": "I98",
+   "res_b": "L304",
+   "dist": 2.44
+  },
+  {
+   "res_a": "T171",
+   "res_b": "Y333",
+   "dist": 2.93
+  },
+  {
+   "res_a": "G176",
+   "res_b": "Q336",
+   "dist": 2.58
+  },
+  {
+   "res_a": "W382",
+   "res_b": "W301",
+   "dist": 1.79
+  },
+  {
+   "res_a": "Y479",
+   "res_b": "I335",
+   "dist": 1.29
+  }
+ ]
+}

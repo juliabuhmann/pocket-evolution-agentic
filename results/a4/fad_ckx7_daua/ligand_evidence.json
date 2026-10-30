@@ -1,0 +1,518 @@
+{
+ "case": "fad_ckx7_daua",
+ "ligand_class": "FAD/FMN",
+ "side_a": {
+  "acc": "Q9FUJ1",
+  "site": "Q9FUJ1_S1",
+  "n_site_res": 23,
+  "site_residues": [
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   101,
+   102,
+   165,
+   166,
+   167,
+   169,
+   170,
+   171,
+   173,
+   174,
+   222,
+   223,
+   480,
+   481,
+   517
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 91,
+     "end": 91,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 93,
+     "end": 93,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 94,
+     "end": 94,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 95,
+     "end": 95,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 97,
+     "end": 97,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 101,
+     "end": 101,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 162,
+     "end": 162,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 167,
+     "end": 167,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 173,
+     "end": 173,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000250|UniProtKB:Q9T0N8",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 177,
+     "end": 177,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 228,
+     "end": 228,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 479,
+     "end": 479,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 514,
+     "end": 514,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 517,
+     "end": 517,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:17886275, ECO:0007744|PDB:2EXR, ECO:0007744|PDB:2Q4W",
+     "n_in_site": 1
+    }
+   ],
+   "cofactor": "COFACTOR: Name=FAD; Xref=ChEBI:CHEBI:57692; Evidence={ECO:0000269|PubMed:17886275};",
+   "pdb": [
+    "2EXR",
+    "2Q4W"
+   ]
+  },
+  "sifts_pdb": [
+   "2q4w",
+   "2exr"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "57692",
+    "ligand_name": "FAD",
+    "ligand_class": "FAD/FMN",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 8,
+    "n_instances": 1
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "2q4w",
+    "chain": "A",
+    "ccd": "FAD",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "2exr",
+    "chain": "A",
+    "ccd": "FAD",
+    "resolution": 1.702
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "2exr",
+    "chain": "A",
+    "ccd": "FAD",
+    "ligand_class": "FAD/FMN",
+    "n_res": 25,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2q4w",
+    "chain": "A",
+    "ccd": "FAD",
+    "ligand_class": "FAD/FMN",
+    "n_res": 19,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "2q4w",
+   "chain": "A",
+   "ccd": "FAD",
+   "resolution": 1.7,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 701,
+   "chain_to_uniprot_identity": 1.0,
+   "n_contacts": 36,
+   "frac_contacts_in_site": 0.5833333333333334,
+   "frac_site_contacting": 0.9130434782608695
+  }
+ },
+ "side_b": {
+  "acc": "Q9HXE3",
+  "site": "Q9HXE3_S1",
+  "n_site_res": 20,
+  "site_residues": [
+   13,
+   14,
+   41,
+   42,
+   45,
+   200,
+   201,
+   217,
+   303,
+   304,
+   305,
+   306,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 14,
+     "end": 14,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:20809650, ECO:0000269|PubMed:21707047",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 32,
+     "end": 33,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:20809650, ECO:0000269|PubMed:21707047",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 41,
+     "end": 48,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:20809650, ECO:0000269|PubMed:21707047",
+     "n_in_site": 3
+    },
+    {
+     "type": "BINDING",
+     "start": 171,
+     "end": 171,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:20809650, ECO:0000269|PubMed:21707047",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 331,
+     "end": 336,
+     "ligand": "FAD",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:20809650, ECO:0000269|PubMed:21707047",
+     "n_in_site": 5
+    }
+   ],
+   "cofactor": "COFACTOR: Name=FAD; Xref=ChEBI:CHEBI:57692; Evidence={ECO:0000269|PubMed:20809650, ECO:0000269|PubMed:21707047};",
+   "pdb": [
+    "3NYC",
+    "3NYE",
+    "3NYF",
+    "3SM8",
+    "6P9D",
+    "6PLD",
+    "7RDF"
+   ]
+  },
+  "sifts_pdb": [
+   "7rdf",
+   "6pld",
+   "3nyf",
+   "3sm8",
+   "6p9d",
+   "3nyc",
+   "3nye"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "57692",
+    "ligand_name": "FAD",
+    "ligand_class": "FAD/FMN",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 9,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "FAD",
+    "ligand_name": "FAD",
+    "ligand_class": "FAD/FMN",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 3
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "FNK",
+    "ligand_name": "FNK",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "FDA",
+    "ligand_name": "FDA",
+    "ligand_class": "FAD/FMN",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "6FA",
+    "ligand_name": "6FA",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 2
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "4R2",
+    "ligand_name": "4R2",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 1
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "3nyc",
+    "chain": "A",
+    "ccd": "FAD",
+    "resolution": 1.06
+   },
+   {
+    "pdb": "3nye",
+    "chain": "A",
+    "ccd": "FAD",
+    "resolution": 1.3
+   },
+   {
+    "pdb": "3nyf",
+    "chain": "A",
+    "ccd": "FAD",
+    "resolution": 1.3
+   },
+   {
+    "pdb": "6p9d",
+    "chain": "A",
+    "ccd": "FDA",
+    "resolution": 1.329
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "3nyc",
+    "chain": "A",
+    "ccd": "FAD",
+    "ligand_class": "FAD/FMN",
+    "n_res": 30,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3nyc",
+    "chain": "A",
+    "ccd": "IAR",
+    "ligand_class": "other",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3nye",
+    "chain": "A",
+    "ccd": "FAD",
+    "ligand_class": "FAD/FMN",
+    "n_res": 31,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3nye",
+    "chain": "A",
+    "ccd": "IAR",
+    "ligand_class": "other",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3nyf",
+    "chain": "A",
+    "ccd": "FAD",
+    "ligand_class": "FAD/FMN",
+    "n_res": 30,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3nyf",
+    "chain": "A",
+    "ccd": "HHI",
+    "ligand_class": "other",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3sm8",
+    "chain": "A",
+    "ccd": "FNK",
+    "ligand_class": "other",
+    "n_res": 34,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "6p9d",
+    "chain": "A",
+    "ccd": "FDA",
+    "ligand_class": "FAD/FMN",
+    "n_res": 29,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "6pld",
+    "chain": "A",
+    "ccd": "6FA",
+    "ligand_class": "other",
+    "n_res": 29,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "7rdf",
+    "chain": "A",
+    "ccd": "4R2",
+    "ligand_class": "other",
+    "n_res": 33,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "7rdf",
+    "chain": "A",
+    "ccd": "6FA",
+    "ligand_class": "other",
+    "n_res": 28,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "3nyc",
+   "chain": "A",
+   "ccd": "FAD",
+   "resolution": 1.06,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 1500,
+   "chain_to_uniprot_identity": 0.997,
+   "n_contacts": 42,
+   "frac_contacts_in_site": 0.35714285714285715,
+   "frac_site_contacting": 0.75
+  }
+ }
+}

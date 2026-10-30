@@ -1,0 +1,21 @@
+{
+  "mode": "fallback",
+  "banner": "PREREG A.6 fallback classification (annotation layers + Foldseek-DB membership; no all-vs-all hits); hidden homology via pairwise Foldseek on the A.7 sample",
+  "source": "seed-0 random cross-protein site pairs, class unrelated",
+  "n_unrelated_seed0": 15375383,
+  "percentiles": {
+    "primary": 99.9,
+    "sens_99": 99.0,
+    "sens_99.99": 99.99
+  },
+  "tau_cosine": {
+    "primary": 0.7825921432972025,
+    "sens_99": 0.6324548280239104,
+    "sens_99.99": 0.8610262499569745
+  },
+  "tau_size_similarity_neg_abs_dlogvol": {
+    "primary": -0.0,
+    "sens_99": -0.008321823552250862,
+    "sens_99.99": 0.0
+  }
+}

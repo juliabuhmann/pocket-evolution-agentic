@@ -1,0 +1,447 @@
+{
+ "case": "zn_end_hagh",
+ "ligand_class": "metal:Zn",
+ "side_a": {
+  "acc": "P9WQ13",
+  "site": "P9WQ13_S1",
+  "n_site_res": 13,
+  "site_residues": [
+   6,
+   27,
+   56,
+   59,
+   96,
+   129,
+   162,
+   165,
+   191,
+   193,
+   204,
+   206,
+   233
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 56,
+     "end": 56,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 96,
+     "end": 96,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 129,
+     "end": 129,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 129,
+     "end": 129,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 162,
+     "end": 162,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 165,
+     "end": 165,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 191,
+     "end": 191,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 204,
+     "end": 204,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 206,
+     "end": 206,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 233,
+     "end": 233,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000255|HAMAP-Rule:MF_00152",
+     "n_in_site": 1
+    }
+   ],
+   "cofactor": "COFACTOR: Name=Zn(2+); Xref=ChEBI:CHEBI:29105; Evidence={ECO:0000255|HAMAP-Rule:MF_00152}; Note=Binds 3 Zn(2+) ions. {ECO:0000255|HAMAP-Rule:MF_00152};",
+   "pdb": [
+    "5ZHZ"
+   ]
+  },
+  "sifts_pdb": [
+   "5zhz"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "29105",
+    "ligand_name": "Zn(2+)",
+    "ligand_class": "metal:Zn",
+    "generic": 0,
+    "tier": "inferred",
+    "n_res_in_site": 4,
+    "n_instances": 3
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "ZN",
+    "ligand_name": "ZN",
+    "ligand_class": "metal:Zn",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 4,
+    "n_instances": 3
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "5zhz",
+    "chain": "A",
+    "ccd": "ZN",
+    "resolution": 1.18
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "5zhz",
+    "chain": "A",
+    "ccd": "ZN",
+    "ligand_class": "metal:Zn",
+    "n_res": 3,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "5zhz",
+   "chain": "A",
+   "ccd": "ZN",
+   "resolution": 1.18,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 304,
+   "chain_to_uniprot_identity": 1.0,
+   "n_contacts": 7,
+   "frac_contacts_in_site": 1.0,
+   "frac_site_contacting": 0.5384615384615384
+  }
+ },
+ "side_b": {
+  "acc": "Q16775",
+  "site": "Q16775_S1",
+  "n_site_res": 9,
+  "site_residues": [
+   102,
+   104,
+   106,
+   107,
+   158,
+   182,
+   193,
+   221,
+   223
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 102,
+     "end": 102,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 104,
+     "end": 104,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 106,
+     "end": 106,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 107,
+     "end": 107,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 158,
+     "end": 158,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 182,
+     "end": 182,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 182,
+     "end": 182,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 191,
+     "end": 193,
+     "ligand": "substrate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 221,
+     "end": 223,
+     "ligand": "substrate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 2
+    },
+    {
+     "type": "BINDING",
+     "start": 221,
+     "end": 221,
+     "ligand": "Zn(2+)",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 297,
+     "end": 300,
+     "ligand": "substrate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:10508780",
+     "n_in_site": 0
+    }
+   ],
+   "cofactor": "COFACTOR: Name=Zn(2+); Xref=ChEBI:CHEBI:29105; Evidence={ECO:0000269|PubMed:10508780}; Note=Binds 2 Zn(2+) ions per subunit. {ECO:0000269|PubMed:10508780};",
+   "pdb": [
+    "1QH3",
+    "1QH5"
+   ]
+  },
+  "sifts_pdb": [
+   "1qh3",
+   "1qh5"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "29105",
+    "ligand_name": "Zn(2+)",
+    "ligand_class": "metal:Zn",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 4,
+    "n_instances": 2
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "ZN",
+    "ligand_name": "ZN",
+    "ligand_class": "metal:Zn",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 4,
+    "n_instances": 8
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "GSH",
+    "ligand_name": "GSH",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 3,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "GBP",
+    "ligand_name": "GBP",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 5,
+    "n_instances": 1
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "1qh5",
+    "chain": "B",
+    "ccd": "ZN",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1qh5",
+    "chain": "A",
+    "ccd": "ZN",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1qh3",
+    "chain": "B",
+    "ccd": "ZN",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1qh3",
+    "chain": "A",
+    "ccd": "ZN",
+    "resolution": 1.9
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "1qh3",
+    "chain": "A",
+    "ccd": "ZN",
+    "ligand_class": "metal:Zn",
+    "n_res": 4,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1qh3",
+    "chain": "A",
+    "ccd": "CAC",
+    "ligand_class": "other",
+    "n_res": 5,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1qh3",
+    "chain": "A",
+    "ccd": "ACT",
+    "ligand_class": "generic_ion",
+    "n_res": 4,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1qh3",
+    "chain": "A",
+    "ccd": "MN",
+    "ligand_class": "metal:Mn",
+    "n_res": 3,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1qh5",
+    "chain": "A",
+    "ccd": "ZN",
+    "ligand_class": "metal:Zn",
+    "n_res": 4,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1qh5",
+    "chain": "A",
+    "ccd": "GSH",
+    "ligand_class": "other",
+    "n_res": 7,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1qh5",
+    "chain": "B",
+    "ccd": "GBP",
+    "ligand_class": "other",
+    "n_res": 9,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "1qh5",
+   "chain": "B",
+   "ccd": "ZN",
+   "resolution": 1.45,
+   "source": "own",
+   "lig_chain": "B",
+   "lig_resnum": 261,
+   "chain_to_uniprot_identity": 1.0,
+   "n_contacts": 6,
+   "frac_contacts_in_site": 1.0,
+   "frac_site_contacting": 0.6666666666666666
+  }
+ }
+}

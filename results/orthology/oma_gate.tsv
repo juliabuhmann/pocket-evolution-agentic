@@ -1,0 +1,31 @@
+metric	stratum_type	stratum	n	k	value
+precision	all	all	1450248	187024	0.1289600123565073
+precision	orth_type	1:1	217626	110055	0.5057070386810399
+precision	orth_type	1:m	433832	55913	0.1288816869202825
+precision	orth_type	m:m	798790	21056	0.026359869302319757
+precision	split_rank	class	38708	16728	0.4321587268781647
+precision	split_rank	domain	212969	13506	0.0634176805074917
+precision	split_rank	family	16648	6934	0.41650648726573763
+precision	split_rank	genus	34375	23162	0.6738036363636364
+precision	split_rank	kingdom	598916	46973	0.07843003025466008
+precision	split_rank	order	113721	20994	0.18460970269343394
+precision	split_rank	phylum	428834	55653	0.12977748965800287
+precision	split_rank	species	6077	3074	0.5058416982063518
+precision	1:1 x split_rank	class	22163	13785	0.6219825835852547
+precision	1:1 x split_rank	domain	18199	5833	0.3205121160503324
+precision	1:1 x split_rank	family	9921	5926	0.597318818667473
+precision	1:1 x split_rank	genus	25511	20243	0.7935008427737055
+precision	1:1 x split_rank	kingdom	45532	19653	0.4316305016252306
+precision	1:1 x split_rank	order	14257	11348	0.7959598793575086
+precision	1:1 x split_rank	phylum	80869	32221	0.39843450518740187
+precision	1:1 x split_rank	species	1174	1046	0.8909710391822828
+precision	1:1 x species pair	9606-10090	4990	4654	0.9326653306613226
+precision	1:1 x species pair	9606-7955	3415	2376	0.6957540263543192
+precision	1:1 x species pair	83333-99287	645	606	0.9395348837209302
+precision	1:1 x species pair	3702-3847	548	268	0.48905109489051096
+recall	all	all	230508	187024	0.8113557880854461
+oma_pairs_in_same_ancestra_root_family	all	all	230508	226996	0.9847640862790011
+share PANTHER family	pair_set	ancestra_orthologs	3685156	2137372	0.5799949852869186
+share PANTHER family	pair_set	oma_group_pairs	175331	165983	0.9466837011138931
+share eggNOG COG/KOG	pair_set	ancestra_orthologs	1226529	784302	0.6394483946160262
+share eggNOG COG/KOG	pair_set	oma_group_pairs	87910	78030	0.8876123307928563

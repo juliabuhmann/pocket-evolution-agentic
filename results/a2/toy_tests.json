@@ -1,0 +1,69 @@
+{
+  "exceed_counts_vs_bruteforce": {
+    "passed": true
+  },
+  "e2_planted_fractions": {
+    "passed": true,
+    "A_desc_true": 0.534028757152815,
+    "A_desc_est": 0.5307402031930334,
+    "A_unclear_true": 0.08709818606234498,
+    "A_unclear_est": 0.08456700532172229,
+    "B_true": 0.37887305678484007,
+    "B_est": 0.3846927914852443,
+    "N_high_direct": 20563.0,
+    "N_high_formula": 20563.0
+  },
+  "e2_planted_zero_ci_covers_0": {
+    "passed": true,
+    "A_desc": 0.00320638313632949,
+    "lo": -0.008349936734850447,
+    "hi": 0.01787519556390091
+  },
+  "cell_index_range": {
+    "passed": true
+  },
+  "size_adjusted_pu": {
+    "passed": true,
+    "padj_same": 0.02452,
+    "p_u": 0.02452,
+    "padj_conc": 0.05114063675106543
+  },
+  "nn_composition_planted_raw": {
+    "passed": true,
+    "est": [
+      0.5495495495495496,
+      0.2882882882882883,
+      0.16216216216216217
+    ],
+    "true": [
+      0.5495495495495496,
+      0.2882882882882883,
+      0.16216216216216217
+    ]
+  },
+  "nn_composition_planted_family_weighted": {
+    "passed": true,
+    "est": [
+      0.23333333333332462,
+      0.16666666666666832,
+      0.600000000000007
+    ],
+    "true": [
+      0.2333333333333333,
+      0.16666666666666666,
+      0.6
+    ]
+  },
+  "nn_composition_planted_zero_unrelated": {
+    "passed": true
+  },
+  "bootstrap_coverage_two_way_cluster": {
+    "passed": true,
+    "coverage": 0.94,
+    "within_cluster_share": 0.3,
+    "naive_iid_coverage": 0.30666666666666664,
+    "p_true": 0.08374150338352562,
+    "mean_width": 0.03732308559205822,
+    "reps": 150.0
+  }
+}

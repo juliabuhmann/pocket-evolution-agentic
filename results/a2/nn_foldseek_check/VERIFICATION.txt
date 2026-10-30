@@ -1,0 +1,20 @@
+Independent verification of NN Foldseek hit rates (rates.tsv / SUMMARY.txt), 2026-10-29.
+Script: scripts/verification_independent/verify_c.py (uncommitted; own Foldseek wrapper, foldseek_pairs.py not used,
+only its documented method: fake prefilter DB via tsv2db --output-dbtype 7 -> structurealign -e inf -> convertalis;
+3Di+AA default, both directions, all fragment combinations, best E per protein pair, hit = E < 1e-3). 16 threads.
+Binary conda_envs/ancestra/bin/foldseek; DB data/foldseek/db/atlas (all sampled accessions present).
+
+Pair universe: top-1 NN (data/large/a2/fallback/nn_pairs.npz q1/b1/c1), unique unordered protein pairs:
+  unrelated (code 6) 902,626 sites -> 814,600 protein pairs (claimed 814,600)  MATCH
+  ortholog  (code 1) 278,127 sites -> 151,299 protein pairs (claimed 151,299)  MATCH
+Sample: numpy default_rng(1), without replacement: 5,000 unrelated, 1,000 ortholog; 15,718 alignment jobs.
+
+                 n      hits   rate     95% exact CI       claimed
+  unrelated   5,000       1   0.020%   0.0005%-0.11%     0.051% (414/814,600)
+  ortholog    1,000     999   99.9%    99.44%-99.997%    99.9%  (49,946/50,000)
+Unrelated: expected 2.5 hits at 0.051%; P(<= 1 | Poisson 2.54) = 0.28 -> consistent.
+Pair-level cross-check vs producer pairs_*.tsv: all 5,000 unrelated and the 346 ortholog pairs present in the producer's
+seed-0 50k sample have identical best E-values and hit calls (100% agreement).
+The single unrelated hit: A0A8R1TWW3-G4VRQ7 (E = 3.5e-4).
+Verdict: hit rates VERIFIED (consistent with ~0.05% and ~99.9%). Caveat unchanged: whole-chain Foldseek
+misses most annotation remote homologs, so h is a lower bound on hidden homology.

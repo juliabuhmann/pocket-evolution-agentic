@@ -1,0 +1,180 @@
+{
+ "tau_primary": {
+  "MH": 15.489101630148882,
+  "crude": 17.727057072575622,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 12288,
+  "expected_strat": 3252.519742127605,
+  "expected_crude": 2745.5906784392096
+ },
+ "tau_sens_99": {
+  "MH": 4.300589156035525,
+  "crude": 4.738666858405561,
+  "pairs": 34685908,
+  "exposed": 345885,
+  "exp_same": 172592,
+  "expected_strat": 68426.25933854947,
+  "expected_crude": 61193.28769971944
+ },
+ "tau_sens_99.99": {
+  "MH": 31.326115275353345,
+  "crude": 35.45271034674181,
+  "pairs": 34685908,
+  "exposed": 793,
+  "exp_same": 701,
+  "expected_strat": 169.95071420321662,
+  "expected_crude": 140.29598608172518
+ },
+ "outcome_specific": {
+  "MH": 31.801437995646168,
+  "crude": 34.699247743366634,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 11364,
+  "expected_strat": 1987.165878979105,
+  "expected_crude": 1138.424529984915
+ },
+ "outcome_small_molecule": {
+  "MH": 3.170529632675967,
+  "crude": 2.377445618360723,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 976,
+  "expected_strat": 335.329933657622,
+  "expected_crude": 426.2948977723172
+ },
+ "small_molecule_universe": {
+  "MH": 6.843859507134911,
+  "crude": 7.1305025523940975,
+  "pairs": 9688074,
+  "exposed": 2232,
+  "exp_same": 976,
+  "expected_strat": 224.74287459870305,
+  "expected_crude": 219.510961621474
+ },
+ "small_molecule_universe_tau_sens_99": {
+  "MH": 2.679381314848267,
+  "crude": 2.8623438521385003,
+  "pairs": 9688074,
+  "exposed": 84303,
+  "exp_same": 19850,
+  "expected_strat": 8797.342740515547,
+  "expected_crude": 8290.964425436883
+ },
+ "small_molecule_universe_tau_sens_99.99": {
+  "MH": 22.650348989768844,
+  "crude": 21.393331926862096,
+  "pairs": 9688074,
+  "exposed": 80,
+  "exp_same": 56,
+  "expected_strat": 7.703621609282536,
+  "expected_crude": 7.8677764022033685
+ },
+ "size_only_dlogV_eq_0": {
+  "MH": 1.020275763540666,
+  "crude": 1.033239831938165,
+  "pairs": 34685908,
+  "exposed": 54963,
+  "exp_same": 9988,
+  "expected_strat": 9828.476767733118,
+  "expected_crude": 9723.944871386962
+ },
+ "size_only_count_matched": {
+  "MH": 1.0127744758437338,
+  "crude": 1.0277649219139955,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 2808,
+  "expected_strat": 2779.340367312,
+  "expected_crude": 2745.5906784392096
+ },
+ "small_molecule_universe_size_only_count_matched": {
+  "MH": 0.9431935803100243,
+  "crude": 1.0278156646892138,
+  "pairs": 9688074,
+  "exposed": 2232,
+  "exp_same": 225,
+  "expected_strat": 237.06532101856666,
+  "expected_crude": 219.510961621474
+ },
+ "shuffled_global_seed0": {
+  "MH": 1.008324216295238,
+  "crude": 1.0151311510532068,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 2881,
+  "expected_strat": 2861.6345750742216,
+  "expected_crude": 2845.947681519538
+ },
+ "shuffled_global_seed1": {
+  "MH": 0.959953810127088,
+  "crude": 0.9643221613476861,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 2769,
+  "expected_strat": 2863.0885085548643,
+  "expected_crude": 2852.5783737303345
+ },
+ "shuffled_global_seed2": {
+  "MH": 1.0576755684798596,
+  "crude": 1.0582761421338769,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 2983,
+  "expected_strat": 2850.374164685808,
+  "expected_crude": 2848.949837034683
+ },
+ "shuffled_global_seed3": {
+  "MH": 1.13509510033528,
+  "crude": 1.1373244392859225,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 3163,
+  "expected_strat": 2856.1911367684634,
+  "expected_crude": 2851.395408129434
+ },
+ "shuffled_global_seed4": {
+  "MH": 0.8241484736760865,
+  "crude": 0.8300404799965172,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 2438,
+  "expected_strat": 2861.4955422519306,
+  "expected_crude": 2845.4859491064785
+ },
+ "shuffled_within_site_stratum_seed0": {
+  "MH": 0.9378426527031307,
+  "crude": 1.1493587947296833,
+  "pairs": 34685908,
+  "exposed": 15519,
+  "exp_same": 3175,
+  "expected_strat": 3336.7704552644313,
+  "expected_crude": 2838.008300056611
+ },
+ "high_shared_class_counts": {
+  "CoA": 2,
+  "FAD/FMN": 37,
+  "NAD(P)": 17,
+  "PLP": 4,
+  "SAM/SAH": 8,
+  "ThDP": 0,
+  "adenine_nucleotide": 125,
+  "carbohydrate": 19,
+  "heme": 276,
+  "lipid": 55,
+  "metal:Ca": 109,
+  "metal:Co": 0,
+  "metal:Cu": 0,
+  "metal:Fe": 3,
+  "metal:FeS": 207,
+  "metal:Mg": 20,
+  "metal:Mn": 8,
+  "metal:Zn": 61,
+  "nucleic_acid": 10378,
+  "other": 977,
+  "other_nucleotide": 27,
+  "peptide": 12
+ },
+ "high_same_only_nucleic": 10374
+}

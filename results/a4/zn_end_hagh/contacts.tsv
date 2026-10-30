@@ -1,0 +1,14 @@
+pdb_resnum	aa	uniprot_pos	dist	prot_atom	lig_atom	in_site	side	acc	pdb	ccd	uniprot_aa
+56	HIS	56	2.07	NE2	ZN	True	a	P9WQ13	5zhz	ZN	H
+59	TYR	59	4.23	CE1	ZN	True	a	P9WQ13	5zhz	ZN	Y
+96	HIS	96	1.95	NE2	ZN	True	a	P9WQ13	5zhz	ZN	H
+129	GLU	129	2.0	OE1	ZN	True	a	P9WQ13	5zhz	ZN	E
+165	HIS	165	4.46	CE1	ZN	True	a	P9WQ13	5zhz	ZN	H
+191	HIS	191	4.16	CE1	ZN	True	a	P9WQ13	5zhz	ZN	H
+233	GLU	233	4.37	OE2	ZN	True	a	P9WQ13	5zhz	ZN	E
+54	HIS	102	2.13	NE2	ZN	True	b	Q16775	1qh5	ZN	H
+56	HIS	104	2.23	ND1	ZN	True	b	Q16775	1qh5	ZN	H
+58	ASP	106	4.49	OD1	ZN	True	b	Q16775	1qh5	ZN	D
+59	HIS	107	4.01	NE2	ZN	True	b	Q16775	1qh5	ZN	H
+110	HIS	158	2.14	NE2	ZN	True	b	Q16775	1qh5	ZN	H
+134	ASP	182	2.58	OD2	ZN	True	b	Q16775	1qh5	ZN	D

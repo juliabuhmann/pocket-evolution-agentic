@@ -1,0 +1,158 @@
+{
+ "case": "zn_end_hagh",
+ "side_a": {
+  "acc": "P9WQ13",
+  "site": "P9WQ13_S1",
+  "site_chem": {
+   "hydrophobic": 0.0,
+   "aromatic": 0.15384615384615385,
+   "polar": 0.07692307692307693,
+   "positive": 0.0,
+   "negative": 0.3076923076923077,
+   "His": 0.46153846153846156,
+   "Gly/Pro": 0.0
+  },
+  "site_composition": "DDEEFHHHHHHNY",
+  "contact_chem": {
+   "hydrophobic": 0.0,
+   "aromatic": 0.14285714285714285,
+   "polar": 0.0,
+   "positive": 0.0,
+   "negative": 0.2857142857142857,
+   "His": 0.5714285714285714,
+   "Gly/Pro": 0.0
+  },
+  "n_contacts": 7
+ },
+ "side_b": {
+  "acc": "Q16775",
+  "site": "Q16775_S1",
+  "site_chem": {
+   "hydrophobic": 0.0,
+   "aromatic": 0.2222222222222222,
+   "polar": 0.0,
+   "positive": 0.0,
+   "negative": 0.2222222222222222,
+   "His": 0.5555555555555556,
+   "Gly/Pro": 0.0
+  },
+  "site_composition": "DDHHHHHYY",
+  "contact_chem": {
+   "hydrophobic": 0.0,
+   "aromatic": 0.0,
+   "polar": 0.0,
+   "positive": 0.0,
+   "negative": 0.3333333333333333,
+   "His": 0.6666666666666666,
+   "Gly/Pro": 0.0
+  },
+  "n_contacts": 6
+ },
+ "metal_first_shell": [
+  {
+   "side": "a",
+   "ion": "ZN304",
+   "ligands": [
+    "H96:NE2",
+    "H56:NE2",
+    "E129:OE1"
+   ],
+   "in_site": [
+    true,
+    true,
+    true
+   ],
+   "coord": [
+    24.100000381469727,
+    -16.5,
+    18.56999969482422
+   ]
+  },
+  {
+   "side": "a",
+   "ion": "ZN305",
+   "ligands": [
+    "D162:OD2",
+    "E233:OE1",
+    "E129:OE2",
+    "H191:ND1"
+   ],
+   "in_site": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "coord": [
+    21.59000015258789,
+    -15.819999694824219,
+    16.489999771118164
+   ]
+  },
+  {
+   "side": "a",
+   "ion": "ZN306",
+   "ligands": [
+    "D204:OD2",
+    "D204:OD1",
+    "H206:NE2",
+    "H165:NE2"
+   ],
+   "in_site": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "coord": [
+    20.420000076293945,
+    -20.299999237060547,
+    16.639999389648438
+   ]
+  },
+  {
+   "side": "b",
+   "ion": "ZN261",
+   "ligands": [
+    "H104:ND1",
+    "H158:NE2",
+    "H102:NE2",
+    "D182:OD2"
+   ],
+   "in_site": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "coord": [
+    22.18000030517578,
+    37.02000045776367,
+    61.41999816894531
+   ]
+  },
+  {
+   "side": "b",
+   "ion": "ZN262",
+   "ligands": [
+    "H107:NE2",
+    "D182:OD2",
+    "D106:OD2",
+    "H221:NE2"
+   ],
+   "in_site": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "coord": [
+    25.1200008392334,
+    37.189998626708984,
+    63.0099983215332
+   ]
+  }
+ ],
+ "ligand_superposition": null,
+ "superposition_pairs": []
+}

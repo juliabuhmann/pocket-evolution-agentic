@@ -1,0 +1,4 @@
+4_burrow_cos_ge_tau	n	ortholog	paralog_same_species	paralog_between_species	remote_homolog	same_fold_unclear	unrelated	undetermined	homologous	strict_hom
+T1(low)	557594	0.09776	0.05117	0.0502	0.0367	0.008402	0.577	0.1787	0.2442	0.2358
+T2	560637	0.1476	0.07329	0.06674	0.03917	0.007074	0.52	0.1462	0.3339	0.3268
+T3(high)	568824	0.2439	0.09704	0.1226	0.04729	0.007415	0.3901	0.09171	0.5182	0.5108

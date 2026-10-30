@@ -1,0 +1,170 @@
+{
+ "case": "plp_bcat2_cysm",
+ "event": "C3.20.10.10|C3.40.50.1100|PLP",
+ "side_a": {
+  "acc": "O15382",
+  "site": "O15382_S1",
+  "gene": "BCAT2",
+  "panther": [
+   "PTHR11825"
+  ],
+  "pfam": [
+   "PF01063"
+  ],
+  "pfam_clan": [],
+  "supfam": [
+   "SSF56752"
+  ],
+  "gene3d": [
+   "3.20.10.10",
+   "3.30.470.10"
+  ],
+  "ecod_h_good": [
+   "4020.1",
+   "4045.1"
+  ],
+  "ecod_t_good": [
+   "4020.1.1",
+   "4045.1.1"
+  ],
+  "afdb_cluster": [
+   "A0A5J5N449",
+   "Q5AT69"
+  ],
+  "eggnog_cog": [
+   "KOG0975"
+  ],
+  "pocket_domain": "AF-O15382-F1-model_v4_TED02",
+  "pocket_domain_frac": 0.7368421052631579,
+  "pocket_cath": "3.20.10.10",
+  "pocket_cath_level": "H",
+  "root_family": 466,
+  "root_family_size": 6095,
+  "root_hog": "HOG0036070",
+  "pocket_domain_ranges": [
+   [
+    210,
+    383
+   ]
+  ]
+ },
+ "side_b": {
+  "acc": "P9WP53",
+  "site": "P9WP53_S1",
+  "gene": "cysM",
+  "panther": [
+   "PTHR10314"
+  ],
+  "pfam": [
+   "PF00291"
+  ],
+  "pfam_clan": [
+   "CL0063"
+  ],
+  "supfam": [
+   "SSF53686"
+  ],
+  "gene3d": [
+   "3.40.50.1100"
+  ],
+  "ecod_h_good": [
+   "2003.4"
+  ],
+  "ecod_t_good": [
+   "2003.4.1"
+  ],
+  "afdb_cluster": [
+   "A0A959LF64"
+  ],
+  "eggnog_cog": [
+   "COG0031"
+  ],
+  "pocket_domain": "AF-P9WP53-F1-model_v4_TED02",
+  "pocket_domain_frac": 0.5555555555555556,
+  "pocket_cath": "3.40.50.1100",
+  "pocket_cath_level": "H",
+  "root_family": 703,
+  "root_family_size": 6801,
+  "root_hog": "HOG0033849",
+  "pocket_domain_ranges": [
+   [
+    50,
+    151
+   ]
+  ]
+ },
+ "usalign_full": {
+  "tm_norm_a": 0.2145,
+  "tm_norm_b": 0.2452,
+  "rmsd": 6.97,
+  "seqid_ali": 0.063,
+  "len_a": 392,
+  "len_b": 323,
+  "len_ali": 143
+ },
+ "usalign_pocket_domain": {
+  "tm_norm_a": 0.2577,
+  "tm_norm_b": 0.3792,
+  "rmsd": 4.15,
+  "seqid_ali": 0.169,
+  "len_a": 174,
+  "len_b": 102,
+  "len_ali": 65
+ },
+ "foldseek_full": [
+  {
+   "q": "O15382",
+   "t": "P9WP53",
+   "evalue": 2.166,
+   "bits": 3.0,
+   "alntm": 0.2303,
+   "qtm": 0.05231,
+   "ttm": 0.06075,
+   "prob": 0.0
+  },
+  {
+   "q": "P9WP53",
+   "t": "O15382",
+   "evalue": 1.364,
+   "bits": 4.0,
+   "alntm": 0.2303,
+   "qtm": 0.06075,
+   "ttm": 0.05231,
+   "prob": 0.0
+  }
+ ],
+ "foldseek_pocket_domain": [
+  {
+   "q": "O15382_dom",
+   "t": "P9WP53_dom",
+   "evalue": 3.457,
+   "bits": 0.0,
+   "alntm": 0.3269,
+   "qtm": 0.1362,
+   "ttm": 0.1968,
+   "prob": 0.0
+  },
+  {
+   "q": "P9WP53_dom",
+   "t": "O15382_dom",
+   "evalue": 3.912,
+   "bits": 0.0,
+   "alntm": 0.3269,
+   "qtm": 0.1968,
+   "ttm": 0.1362,
+   "prob": 0.0
+  }
+ ],
+ "shared_labels": {
+  "panther": [],
+  "pfam": [],
+  "pfam_clan": [],
+  "supfam": [],
+  "gene3d": [],
+  "ecod_h_good": [],
+  "ecod_t_good": [],
+  "afdb_cluster": [],
+  "eggnog_cog": []
+ },
+ "same_root_family": false
+}

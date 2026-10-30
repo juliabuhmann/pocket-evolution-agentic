@@ -1,0 +1,7 @@
+case	acc	shared	decoy	shared_placed	shared_frac_in_site	decoy_placed	decoy_frac_in_site	decoy_worse_on_contacts	protein_supportive	case_verdict
+PLP	O15382	PLP	VIB	True	0.889	False	0.222	True	True	partial
+PLP	P9WP53	PLP	VIB	False	0.438	True	0.8	False	False	partial
+Zn	Q16775	ZN	MG	True	0.875	True	0.875	False	False	not supportive
+Zn	P9WQ13	ZN	MG	True	1.0	True	1.0	False	False	not supportive
+lipid	Q96JA3	SQS	GSH	True	0.778	False	0.0	True	True	supportive
+lipid	Q9NYA1	SQS	GSH	True	1.0	False	0.0	True	True	supportive

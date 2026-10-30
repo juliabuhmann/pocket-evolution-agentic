@@ -1,0 +1,54 @@
+{
+  "mode": "fallback",
+  "banner": "PREREG A.6 fallback classification (annotation layers + Foldseek-DB membership; no all-vs-all hits); hidden homology via pairwise Foldseek on the A.7 sample",
+  "family_cap": 2000,
+  "seed": 0,
+  "ortholog": {
+    "protein_pairs": 1107322,
+    "site_pairs": 23701345,
+    "families": 13888,
+    "classifier_agreement": 1.0
+  },
+  "paralog_same_species": {
+    "protein_pairs": 584135,
+    "site_pairs": 11840633,
+    "families": 10282,
+    "classifier_agreement": 1.0
+  },
+  "paralog_between_species": {
+    "protein_pairs": 1032956,
+    "site_pairs": 19469416,
+    "families": 4588,
+    "classifier_agreement": 1.0
+  },
+  "oma_ortholog": {
+    "protein_pairs": 209184,
+    "site_pairs": 4913437,
+    "classifier_classes": {
+      "same_protein": 0,
+      "ortholog": 3959545,
+      "paralog_same_species": 0,
+      "paralog_between_species": 918100,
+      "remote_homolog": 33813,
+      "same_fold_unclear": 209,
+      "unrelated": 502,
+      "undetermined": 1268
+    }
+  },
+  "remote_key": {
+    "draws": 1000000,
+    "site_pairs": 22931851,
+    "kept_remote_site_pairs": 19951417,
+    "T_pairs_sharing_key": 1157253405.0,
+    "classes": {
+      "same_protein": 0,
+      "ortholog": 142578,
+      "paralog_same_species": 371931,
+      "paralog_between_species": 2465925,
+      "remote_homolog": 19951417,
+      "same_fold_unclear": 0,
+      "unrelated": 0,
+      "undetermined": 0
+    }
+  }
+}

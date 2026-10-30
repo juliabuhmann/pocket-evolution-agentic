@@ -1,0 +1,11 @@
+V3 re-ranking toy tests (seed 0)
+  PASS  argmax
+  PASS  nan never chosen
+  PASS  tie -> better fp rank
+  PASS  all nan -> -1
+  PASS  hidden true match recovered (typed) 10/10
+  PASS  hidden true match recovered (untyped) 10/10
+  PASS  shares sum to 1
+  PASS  CI brackets point
+  PASS  mean CI brackets point
+ALL PASS

@@ -1,0 +1,41 @@
+{
+  "tau": {
+    "primary": 0.7825921432972025,
+    "sens_99": 0.6324548280239104,
+    "sens_99.99": 0.8610262499569745
+  },
+  "tau_size": {
+    "primary": -0.0,
+    "sens_99": -0.008321823552250862,
+    "sens_99.99": 0.0
+  },
+  "recheck_primary_high": {
+    "n_unrelated_high_annotation": 15545,
+    "n_checked": 15545,
+    "reclassified": {
+      "remote_homolog": 1,
+      "same_fold_unclear": 25,
+      "unrelated": 15519
+    }
+  },
+  "hidden_homology_low_cells_protein_pairs": {
+    "n": 2949,
+    "foldseek_hit": 0.0,
+    "tm_ge_0.5_no_hit": 0.0
+  },
+  "hidden_homology_high_cells_site_pairs": 0.0016725635252492763,
+  "expected_vs_observed": {
+    "any_class": {
+      "observed": 12288.0,
+      "expected_strat": 3252.519742127605,
+      "expected_crude": 2745.590678439209,
+      "n_exposed": 15519.0
+    },
+    "specific_classes": {
+      "observed": 11364.0,
+      "expected_strat": 1987.1658789791045,
+      "expected_crude": 1138.424529984915,
+      "n_exposed": 15519.0
+    }
+  }
+}

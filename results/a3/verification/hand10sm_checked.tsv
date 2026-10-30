@@ -1,0 +1,11 @@
+cls	a	b	cos	name_a	name_b	pdb_a	ov_a	up_a	pdb_b	ov_b	up_b	E	tm
+heme	P69891	Q9HVY6	0.823	Hemoglobin subunit gamma-1 (	Probable cytochrome c1	2	0.12	1	2	0.66	0	408.3	0.1142
+adenine_nucleotide	O43314	P47075	0.784	Inositol hexakisphosphate an	Vacuolar transporter chapero	9	0.15	4	0	0.0	3	28.44	0.0613
+metal:Ca	O95843	Q14126	0.808	Guanylyl cyclase-activating 	Desmoglein-2 (Cadherin famil	1	0.11	5	2	0.0	0	110.2	0.08115
+other_nucleotide	O70348	Q16222	0.813	Decapping and exoribonucleas	UDP-N-acetylhexosamine pyrop	3	0.32	0	5	0.33	27	135.8	0.07246
+heme	P02042	P9WGK1	0.789	Hemoglobin subunit delta (De	Oxygen sensor histidine kina	2	0.12	1	1	0.47	1	310.3	0.1387
+FAD/FMN	Q2G1P3	Q9FNN5	0.785	Oleate hydratase	NADH dehydrogenase [ubiquino	0	0.0	0	10	0.56	0	14.02	0.05837
+adenine_nucleotide	P33919	Q9H981	0.824	DNA repair protein RadD (EC 	Actin-related protein 8 (hAr	2	0.31	7	1	0.33	0	167.0	0.05539
+heme	P01946	P14532	0.83	Hemoglobin subunit alpha-1/2	Cytochrome c551 peroxidase (	2	0.16	0	2	0.03	4	182.6	0.1249
+heme	P9WPP9	Q9I3G5	0.795	Sterol 14alpha-demethylase (	Cbb3-type cytochrome c oxida	12	0.19	5	1	0.17	0	329.2	0.08881
+adenine_nucleotide	P22082	Q8I4X0	0.815	SWI/SNF chromatin-remodeling	Actin-1 (PfAct1) (EC 3.6.4.-	7	0.43	0	15	0.41	8	70.28	0.1056

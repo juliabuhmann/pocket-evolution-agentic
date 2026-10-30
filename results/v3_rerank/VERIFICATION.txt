@@ -1,0 +1,55 @@
+V3 independent verification (PREREG.md Addendum C; exploratory analysis)
+Script: scripts/verification_independent/v3_check.py (seed 2; run log data/large/v3_verif/run.log; per-pair outputs
+data/large/v3_verif/{spot.tsv, rerank_scores.pkl, rerank_top1.tsv}). Runtime 570 s.
+
+VERDICT: PARTLY
+  - The reported numbers reproduce exactly from top-1 site IDs plus class labels derived here (CONFIRMED).
+  - The claim that pure geometry leaves the composition nearly unchanged does NOT hold for an independent geometry
+    score. Untyped all-heavy-atom overlap moves top-1 toward homologs (+0.108 [+0.035, +0.178]), and so does
+    backbone+CB-only overlap (+0.150, the same as S_sup). The "S_geo ~ fingerprint" result holds only for V3's coarse
+    S_geo representation (CA + untyped side-chain centroid). Do not read it as "geometry alone does not separate
+    homologs; residue typing is needed".
+
+NOTE ON INPUTS: V3 did not save per-pair scores for all 200 candidates. results/v3_rerank/records.tsv.gz keeps only
+each query's top-1 site IDs, fingerprint ranks and top-1 scores. Part 1 uses those IDs only (no class columns).
+
+1. COMPOSITION RECOMPUTED (999 valid queries; own labels; cluster bootstrap over query root family, 2,000 resamples, seed 2)
+  Checks: the query set equals a fresh seed-0 draw. Using candidate lists rebuilt from knn_idx.npy, fp_top1 is the
+  first candidate in 1.000 of queries, fp_top1 equals the nn_pairs b1 entry in 1.000, and the stored S/G fingerprint
+  ranks match in 1.000. nn_pairs c1 equals the frozen classifier's label for (q, fp_top1) in 1.000.
+                 fingerprint            S_sup                  S_geo
+  unrelated      0.489 [0.456, 0.523]   0.380 [0.348, 0.416]   0.483 [0.450, 0.518]
+  homologous     0.363 [0.326, 0.397]   0.514 [0.474, 0.547]   0.389 [0.353, 0.423]
+  undetermined   0.141                  0.098                  0.118
+  Paired diff vs fp: S_sup unrelated -0.109 [-0.140, -0.077], homologous +0.150 [+0.125, +0.173];
+                     S_geo unrelated -0.006 [-0.038, +0.027], homologous +0.026 [+0.000, +0.052].
+  All per-class shares match SUMMARY.txt to 3 decimals.
+
+2. SPOT CHECK: 40 random (query, candidate) pairs from the recomputed top-200 lists
+  Spearman rho, independent heavy-atom 'geo' score vs S_geo: 0.875. vs S_sup: 0.892.
+  Spearman rho, backbone+CB 'bb' score vs S_geo: 0.819. vs S_sup: 0.830.  S_geo vs S_sup: 0.949.
+  Re-scoring 40 stored top-1 values with the frozen V1 code reproduces them (max |diff| 5e-6).
+  Caveat: the pairs come from different queries, so these correlations mix between-query differences (pocket size)
+  with within-query ordering. Agreement on which candidate ranks first within a query is lower: the indep_geo top-1
+  equals the V3 S_geo top-1 in only 0.317 of queries.
+
+3. INDEPENDENT GEOMETRY-ONLY RE-RANKING (120 random valid queries, seed 2; full top-200, median 200 scored)
+                 unrelated top-1 share       homologous top-1 share     (diff vs fingerprint, same queries)
+  fingerprint    0.533 [0.433, 0.629]        0.333 [0.246, 0.421]
+  indep_geo      0.467 [0.382, 0.559]        0.442 [0.349, 0.524]       unrel -0.067 [-0.153, +0.029]; hom +0.108 [+0.035, +0.178]
+  indep_bb       0.400 [0.310, 0.491]        0.483 [0.381, 0.575]       unrel -0.133 [-0.234, -0.025]; hom +0.150 [+0.064, +0.231]
+  V3 S_sup       0.400 [0.312, 0.500]        0.483 [0.382, 0.573]       unrel -0.133 [-0.236, -0.025]; hom +0.150 [+0.060, +0.241]
+  V3 S_geo       0.525 [0.439, 0.613]        0.367 [0.281, 0.444]       unrel -0.008 [-0.106, +0.095]; hom +0.033 [-0.050, +0.110]
+  In this subsample V3's own numbers match the full-sample pattern. Independent geometry does not stay near the
+  fingerprint: the homologous share rises significantly. The unrelated share falls by 0.067 for indep_geo (CI
+  includes 0) and by 0.133 for indep_bb.
+  Median fingerprint rank of the indep_geo top-1: 64. P(indep_geo top-1 == fp top-1) = 0.075.
+
+INTERPRETATION (verifier)
+  - The S_sup shift toward homologs is real and reproducible, and an independent backbone-geometry score shows a
+    shift of the same size. Within the fingerprint top-200, fine-grained pocket geometry tends to prefer homologous
+    sites.
+  - The reason V3's S_geo shows no shift is unresolved. Its coarse untyped representation (two pseudo-atoms per
+    residue) may lose the geometric signal that the heavy-atom and backbone scores keep. The SUMMARY caveat
+    ("S_geo removes [residue typing]" => typing drives the shift) should not be presented as established.
+  - Limits: 120 queries in part 3, so CIs are wide. Both scorers are heuristic optimisers.

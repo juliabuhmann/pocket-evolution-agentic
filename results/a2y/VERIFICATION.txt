@@ -1,0 +1,14 @@
+T1 ortholog                   n=3000 frac_equiv(J>=0.3)=0.944
+T1 paralog_same_species       n=3000 frac_equiv(J>=0.3)=0.905
+T1 paralog_between_species    n=3000 frac_equiv(J>=0.3)=0.745
+T1 remote_homolog             n=3000 frac_equiv(J>=0.3)=0.094
+T2 candidates 6000, site-equivalent 1:1 ortholog found for 2467 (0.411)
+T2 n=2467 frac ortholog site == top-1 NN: 0.100; median cos(ortholog site)=0.726; median cos(top1)=0.875; median gap=0.142
+
+Method: independent script (scratchpad), seed 1, A1 core (parasail NW BLOSUM62, J>=0.3), scripts/a2y not read.
+T1 stdout printed twice by the log (duplicate lines above are one run's tail echo); values are one run.
+T2: 6,000 random sites with any 1:1 ortholog (ortholog_pairs.parquet, one random partner each); only 2,467
+(<3,000) had a site-equivalent partner, all used. Random partner (not A1 orth11 unit) -> small differences expected.
+Comparison with A2Y_summary: T1 0.947/0.913/0.747/0.087 vs mine 0.944/0.905/0.745/0.094 (match within sampling error,
+binomial SE ~0.005 for 3,000). T2 rank-1 0.090 vs 0.100 (SE ~0.006, n=2,467); ortholog cos median 0.707 vs 0.726;
+top-1 median 0.872 vs 0.875; gap 0.163 vs 0.142. Minor differences, same conclusions.

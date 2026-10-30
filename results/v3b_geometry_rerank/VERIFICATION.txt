@@ -1,0 +1,45 @@
+V3b independent verification (PREREG.md Addendum D; claim in SUMMARY.txt)
+VERDICT: CONFIRMED (numbers reproduce exactly; no leakage found; own scorer agrees). The verification is itself a
+first attempt and has not been independently checked.
+Script: scripts/verification_independent/v3b_check.py (log: data/large/v3b/verif.log; rescoring table:
+data/large/v3b/verif_rescore.tsv). Inputs from V3b: only data/large/v3b/scores.pkl + list of valid V3 queries.
+
+1. ARGMAX + CLASS COMPOSITION (recomputed)
+ - 999/999 queries present. Candidate lists rebuilt from knn_idx.npy with an own row->site map: length matches the
+   score rows for 999/999 queries; first candidate == nn_pairs b1 for all 999.
+ - Classes: nn_pairs.npz (c1/c10) where the pair is present (fp 999, heavy-atom 266, bb 259), otherwise the frozen
+   classifier (733 / 740). Classifier vs stored c10 on 3000 random pairs: 100 % agreement.
+ - Top-1 ALL_HOMOLOG share: fingerprint 0.363, heavy-atom 0.459, backbone+CB 0.504; unrelated 0.489 / 0.416 / 0.373.
+   Every class share matches SUMMARY.txt to 3 decimals. Per-query top-1 IDs, classes and clusters agree with
+   top1.tsv.gz for 100 % of queries. Median fp rank of top-1 54; P(top-1 == fp top-1) 0.119 / 0.115 (as reported).
+
+2. LEAKAGE
+ - Scorer (v1_check.pocket/similarity, called by v3_check.score_chunk): 'bb' = coordinates of atoms named
+   N, CA, C, O, CB of the pocket residues (sites.parquet residues, AFDB model); type vector all zeros, so the Gaussian
+   overlap and EM alignment see only untyped coordinates. No sequence, residue name, fold/CATH label, homology label
+   or fingerprint enters the score. Only residual identity cue: Gly has no CB (atom count) - as SUMMARY states.
+ - The fingerprint enters only through the candidate set (top-200), by design.
+ - Candidate sets identical across scorers: both scores are columns of one array per query over one candidate list;
+   NaN pattern identical (no NaNs at all, 0 skipped pairs). Candidates per query 188-200.
+ - Same-protein: 0 candidates share the query's UniProt accession; 0 duplicates; 0 same_protein top-1 classes.
+
+3. OWN SCORER (30 random queries, seed 11): residues reduced to CA + ideal virtual CB built from N, CA, C for every
+   residue (no Gly cue); ICP with Hungarian residue assignment + Kabsch on CA+CB, 4 PCA + 24 random starts; score =
+   mean soft-distance (d0 1.5 A) over matched pairs / max(nA, nB). Self-pair = 1.0.
+ - Spearman(stored bb, own) on the 30 (query, bb top-1) pairs: rho 0.748 (p 2e-6). Over 90 pairs (adding each
+   query's fp top-1 and a random candidate): rho 0.785 (p 6e-20).
+ - Own score prefers the bb top-1 over the fp top-1 in 24/30 queries (0.80) and over a random candidate in 27/30;
+   medians 0.383 / 0.300 / 0.268.
+
+4. BOOTSTRAP (own implementation, cluster resampling, 5000 resamples, seed 12345, percentile CI)
+   paired change in ALL_HOMOLOG top-1 share vs fingerprint:
+     backbone+CB : root family (418 clusters) +0.140 [+0.113, +0.166]; A2 CATH/family (531) [+0.113, +0.168];
+                   query-level [+0.112, +0.169]          (reported +0.140 [+0.113, +0.164])
+     heavy-atom  : root family +0.096 [+0.072, +0.119]; CATH/family [+0.070, +0.123]; query-level [+0.069, +0.124]
+                                                         (reported +0.096 [+0.073, +0.119])
+   Small CI differences are Monte-Carlo noise; all CIs exclude 0, so the Addendum D rule is applied correctly.
+
+CAVEATS
+ - Classes rely on the same frozen classifier as V3b (independently re-run, but not an independent label source).
+ - Own scorer was checked on 90 pairs only; it shares the pocket residue definitions (sites.parquet) and AFDB models.
+ - Re-ranking is restricted to the fingerprint top-200 (as V3b states).

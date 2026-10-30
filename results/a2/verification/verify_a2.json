@@ -1,0 +1,257 @@
+{
+ "seed0_counts": {
+  "same_protein": 0,
+  "ortholog": 875,
+  "paralog_same_species": 6007,
+  "paralog_between_species": 77336,
+  "remote_homolog": 232324,
+  "same_fold_unclear": 78435,
+  "unrelated": 7685699,
+  "undetermined": 1919324
+ },
+ "seed1_counts": {
+  "same_protein": 0,
+  "ortholog": 884,
+  "paralog_same_species": 5841,
+  "paralog_between_species": 77477,
+  "remote_homolog": 231928,
+  "same_fold_unclear": 78640,
+  "unrelated": 7686112,
+  "undetermined": 1919118
+ },
+ "tau": {
+  "primary": 0.7832894551754119,
+  "sens_99": 0.6327771854400628,
+  "sens_99.99": 0.8611131156086749
+ },
+ "fp16_max_abs_diff_2M": 0.00031071901321411133,
+ "family_sample_counts": {
+  "same_protein": 0,
+  "ortholog": 49593,
+  "paralog_same_species": 355679,
+  "paralog_between_species": 4594728,
+  "remote_homolog": 0,
+  "same_fold_unclear": 0,
+  "unrelated": 0,
+  "undetermined": 0
+ },
+ "N_samefamily_unordered": 13312237489.0,
+ "N_c": {
+  "ortholog": 132038758.75839539,
+  "paralog_same_species": 946976663.5700061,
+  "paralog_between_species": 12233222066.671598,
+  "remote_homolog": 36831138556.79411,
+  "same_fold_unclear": 12461445699.336641,
+  "undetermined": 304520366404.9221,
+  "unrelated": 1219512895603.7925
+ },
+ "E1": {
+  "ortholog": {
+   "primary": {
+    "p": 0.020083479523319823,
+    "RR": 20.653448349738127
+   },
+   "sens_99": {
+    "p": 0.07430484140906983,
+    "RR": 7.467512202044306
+   },
+   "sens_99.99": {
+    "p": 0.006654164902304761,
+    "RR": 62.44768828520568
+   }
+  },
+  "paralog_same_species": {
+   "primary": {
+    "p": 0.00659864653240703,
+    "RR": 6.785916015051119
+   },
+   "sens_99": {
+    "p": 0.03549830043381813,
+    "RR": 3.567519782217243
+   },
+   "sens_99.99": {
+    "p": 0.0016644221334405462,
+    "RR": 15.620189173263714
+   }
+  },
+  "paralog_between_species": {
+   "primary": {
+    "p": 0.002802124521843295,
+    "RR": 2.8816487707832503
+   },
+   "sens_99": {
+    "p": 0.02001554825443421,
+    "RR": 2.0115291007451077
+   },
+   "sens_99.99": {
+    "p": 0.00039262389416740227,
+    "RR": 3.684677929727473
+   }
+  },
+  "remote_homolog": {
+   "primary": {
+    "p": 0.0014474897254077527,
+    "RR": 1.4885694605744224
+   },
+   "sens_99": {
+    "p": 0.014591213392726364,
+    "RR": 1.466392525528175
+   },
+   "sens_99.99": {
+    "p": 0.00016801220027054273,
+    "RR": 1.5767528554894037
+   }
+  },
+  "same_fold_unclear": {
+   "primary": {
+    "p": 0.0007448671017030081,
+    "RR": 0.7660064180900068
+   },
+   "sens_99": {
+    "p": 0.010109820149610059,
+    "RR": 1.0160200048347237
+   },
+   "sens_99.99": {
+    "p": 0.0001273277096928219,
+    "RR": 1.1949389956074659
+   }
+  },
+  "undetermined": {
+   "primary": {
+    "p": 0.0014352177263587675,
+    "RR": 1.4759491823894622
+   },
+   "sens_99": {
+    "p": 0.012941969684575148,
+    "RR": 1.3006462930994933
+   },
+   "sens_99.99": {
+    "p": 0.00014068207882260563,
+    "RR": 1.3202664398331807
+   }
+  },
+  "unrelated": {
+   "primary": {
+    "p": 0.0009724032124434304,
+    "RR": 1.0
+   },
+   "sens_99": {
+    "p": 0.009950414461824132,
+    "RR": 1.0
+   },
+   "sens_99.99": {
+    "p": 0.00010655582432314284,
+    "RR": 1.0
+   }
+  },
+  "paralog": {
+   "primary": {
+    "p": 0.003074898690148103,
+    "RR": 3.1621642656049795
+   },
+   "sens_99": {
+    "p": 0.02112795978189268,
+    "RR": 2.123324597478069
+   },
+   "sens_99.99": {
+    "p": 0.0004840006084348216,
+    "RR": 4.542225744198026
+   }
+  }
+ },
+ "random_ortholog_share_vs_exact": {
+  "N_c_from_random": 139549151.5844861,
+  "N_c_family": 132038758.75839539
+ },
+ "E2": {
+  "primary": {
+   "A_desc": 0.027612126898087397,
+   "A_unclear": 0.07988787002724253,
+   "B": 0.89250000307467,
+   "sum": 1.0,
+   "N_high": 1728685674.2993722,
+   "Nsum_vs_Ntotal": 0.999968956326239,
+   "terms_over_Nhigh": {
+    "ortholog": 0.0014597233216777916,
+    "paralog_same_species": 0.003082064719331665,
+    "paralog_between_species": 0.012948211135654579,
+    "remote_homolog": 0.010122127721423365,
+    "same_fold_unclear": -0.0016402223555067102,
+    "undetermined": 0.08152809238274925
+   }
+  },
+  "sens_99": {
+   "A_desc": 0.01918936068886859,
+   "A_unclear": 0.05361795820338381,
+   "B": 0.9271926811077477,
+   "sum": 1.0,
+   "N_high": 17027427907.868187,
+   "Nsum_vs_Ntotal": 0.999968956326239,
+   "terms_over_Nhigh": {
+    "ortholog": 0.0004990347749935652,
+    "paralog_same_species": 0.001420840067562195,
+    "paralog_between_species": 0.007231216451597076,
+    "remote_homolog": 0.010038269394715752,
+    "same_fold_unclear": 0.00011666032786970905,
+    "undetermined": 0.053501297875514095
+   }
+  },
+  "sens_99.99": {
+   "A_desc": 0.04314168540346498,
+   "A_unclear": 0.05670867609958496,
+   "B": 0.9001496384969501,
+   "sum": 1.0,
+   "N_high": 187819359.90018794,
+   "Nsum_vs_Ntotal": 0.999968956326239,
+   "terms_over_Nhigh": {
+    "ortholog": 0.00460303014530202,
+    "paralog_same_species": 0.007854691020564181,
+    "paralog_between_species": 0.018632446764000738,
+    "remote_homolog": 0.012051517473598042,
+    "same_fold_unclear": 0.0013781738035134352,
+    "undetermined": 0.055330502296071525
+   }
+  }
+ },
+ "nn": {
+  "n_with": 1781400,
+  "self_in_list": 0,
+  "composition": {
+   "same_protein": 0.0,
+   "ortholog": 0.15612832603570226,
+   "paralog_same_species": 0.0707230268328281,
+   "paralog_between_species": 0.07699618277759065,
+   "remote_homolog": 0.04093297406534187,
+   "same_fold_unclear": 0.007695632648478725,
+   "unrelated": 0.5066947344785001,
+   "undetermined": 0.14082912316155832
+  },
+  "share_cos_ge_tau": 0.9454401032895475,
+  "max_abs_knnsim_minus_fp32cos": 1.0264253616333008,
+  "composition_cos_ge_tau": {
+   "same_protein": 0.0,
+   "ortholog": 0.16381715549216933,
+   "paralog_same_species": 0.074082936361148,
+   "paralog_between_species": 0.08018907414587399,
+   "remote_homolog": 0.04109886730075341,
+   "same_fold_unclear": 0.00763148472842115,
+   "unrelated": 0.4947081920452771,
+   "undetermined": 0.13847228992635705
+  }
+ },
+ "brute": {
+  "n": 20000,
+  "top1_site_agreement_with_knn": 1.0,
+  "class_agreement": 1.0,
+  "composition_brute": {
+   "same_protein": 0.0,
+   "ortholog": 0.16215,
+   "paralog_same_species": 0.0669,
+   "paralog_between_species": 0.0787,
+   "remote_homolog": 0.04035,
+   "same_fold_unclear": 0.00865,
+   "unrelated": 0.507,
+   "undetermined": 0.13625
+  }
+ }
+}

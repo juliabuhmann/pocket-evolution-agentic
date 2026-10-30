@@ -1,0 +1,9 @@
+{
+  "mode": "fallback",
+  "unit": "unordered cross-protein site pairs",
+  "ortholog": 132608357,
+  "paralog_same_species": 949555898,
+  "paralog_between_species": 12230073234,
+  "N_total": 1586687340358,
+  "method": "exact from per-protein site counts (Ancestra HOG/family tables)"
+}

@@ -1,0 +1,13 @@
+job	gpu	tokens	bucket	n_seeds_timed	inference_s_seed1	inference_s_seed2	job_wall_s
+a4_plp_o15382_decoy_vib	0	410	512	2	131.22	121.29	269.6
+a4_plp_o15382_shared_plp	0	408	512	2	121.13	121.29	257.6
+a4_zn_p9wq13_decoy_mg	0	255	256	2	77.91	34.01	119.6
+a4_plp_p9wp53_decoy_vib	1	341	512	2	132.02	120.77	269.7
+a4_plp_p9wp53_shared_plp	1	339	512	2	120.66	120.75	256.8
+a4_zn_p9wq13_shared_zn	1	255	256	2	78.37	33.95	120.0
+a4_zn_q16775_decoy_mg	2	310	512	2	132.39	120.87	269.7
+a4_zn_q16775_shared_zn	2	310	512	2	120.8	120.93	256.4
+a4_lipid_q96ja3_decoy_gsh	3	539	768	0			757.1
+a4_lipid_q96ja3_shared_sqs	3	540	768	0			705.5
+a4_lipid_q9nya1_decoy_gsh	3	404	512	0			273.4
+a4_lipid_q9nya1_shared_sqs	3	405	512	0			265.7

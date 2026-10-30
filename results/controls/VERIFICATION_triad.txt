@@ -1,0 +1,23 @@
+Independent verification of triad_control.txt, S1_chymotrypsin vs S8_subtilisin cross-fold (2026-10-29).
+Script: scripts/verification_independent/verify_b.py (uncommitted). Producer code not read.
+Inputs: triad_control_members.tsv (row = sites.parquet index; checked 1957/1957), fp16.npy[rep_row], tau.json.
+Sites: members with row >= 0: S1 597, S8 363 (matches coverage line in triad_control.txt).
+
+Nulls used for percentiles:
+  N1 = A2 seed-1 null file (data/large/a2/fallback/null_seed1.npz), class code 6 (= 'unrelated', CLASS_NAMES order),
+       3,000,000 pairs subsampled with seed 1; cosines RECOMPUTED from fp16 (max |diff| vs stored 3e-7). Its 99.9th pct
+       0.7823 (tau seed-0 0.7826).
+  N2 = own crude classifier: 3 M seed-1 random cross-protein site pairs, 'unrelated' = different Ancestra root family
+       and no shared token in PANTHER/COG/ENOG/Pfam fam-or-clan/SUPFAM/Gene3D/AFDB cluster/ECOD-H-any; 2.89 M kept.
+       99.9th pct 0.7868.
+
+                                     claimed (200x200, seed 0)   recomputed
+  all covered pairs (597 x 363 = 216,711):
+    median cos                       0.398                       0.399
+    fraction >= tau                  0.0026                      0.0024
+    fraction >= tau99                0.073                       0.074
+    median null percentile           89.5                        89.6 (N1) / 89.5 (N2)
+    frac unrelated                   0.997                       0.996 (own classifier)
+  50 seed-1..50 200x200 subsamples:  frac >= tau mean 0.0024 (range 0.0014-0.0038); median pct mean 89.7 (88.6-91.4)
+Note: max cos over all covered pairs 0.887 vs 0.866 claimed (expected: claim uses a 200x200 subsample).
+Verdict: S1 vs S8 cross-fold fraction >= tau (~0.25%) and median null percentile (~89.5) VERIFIED.

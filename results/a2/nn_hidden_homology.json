@@ -1,0 +1,22 @@
+{
+  "mode": "fallback",
+  "banner": "PREREG A.6 fallback classification (annotation layers + Foldseek-DB membership; no all-vs-all hits); hidden homology via pairwise Foldseek on the A.7 sample",
+  "n_site_pairs": 20000,
+  "n_protein_pairs": 20000,
+  "unrelated_share_top1_raw": 0.5066947344785001,
+  "tm_pass_run": true,
+  "note_tm": "whole-chain TM-score proxy (max of q/t-normalised), not pocket-domain TM (PREREG A.14)",
+  "h_foldseek_hit": 0.00045,
+  "h_foldseek_hit_binom_se": 0.00014996624620227048,
+  "unrelated_share_top1_corrected_foldseek_hit": 0.5064667218479848,
+  "h_tm_hit": 0.00205,
+  "h_tm_hit_binom_se": 0.0003198278833998061,
+  "unrelated_share_top1_corrected_tm_hit": 0.5056560102728191,
+  "h_hidden_any": 0.0024,
+  "h_hidden_any_binom_se": 0.0003459942196048945,
+  "unrelated_share_top1_corrected_hidden_any": 0.5054786671157517,
+  "positive_control_ortholog_n": 500,
+  "positive_control_ortholog_foldseek_hit_rate": 1.0,
+  "positive_control_remote_homolog_n": 500,
+  "positive_control_remote_homolog_foldseek_hit_rate": 0.358
+}

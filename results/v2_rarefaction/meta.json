@@ -1,0 +1,38 @@
+{
+  "mode": "fallback",
+  "k_grid": [
+    5,
+    10,
+    20,
+    30,
+    46
+  ],
+  "n_subsets": 10,
+  "seed": 0,
+  "min_per_domain": 2,
+  "knn_depth": 200,
+  "n_proteomes": 46,
+  "n_sites": 1781400,
+  "proteomes_per_domain": {
+    "Archaea": 1,
+    "Bacteria": 14,
+    "Eukaryota": 31
+  },
+  "homologous": [
+    "ortholog",
+    "paralog_same_species",
+    "paralog_between_species",
+    "remote_homolog",
+    "same_fold_unclear"
+  ],
+  "strict": [
+    "ortholog",
+    "paralog_same_species",
+    "paralog_between_species",
+    "remote_homolog"
+  ],
+  "n_pairs_classified": 10001711,
+  "reproduction_max_abs_n_diff": 0,
+  "reproduction_max_abs_share_diff": 0.0,
+  "runtime_s": 502
+}

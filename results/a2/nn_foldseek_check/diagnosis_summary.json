@@ -1,0 +1,16 @@
+{
+ "nn": {
+  "n": 20000,
+  "hit_rate": 0.34615,
+  "median_aln_cov_short": 0.8431595365418895,
+  "frac_only_structural_sf": 0.3119,
+  "frac_multidomain": 0.7325
+ },
+ "random": {
+  "n": 20000,
+  "hit_rate": 0.1244,
+  "median_aln_cov_short": 0.6335035121078725,
+  "frac_only_structural_sf": 0.37695,
+  "frac_multidomain": 0.82765
+ }
+}

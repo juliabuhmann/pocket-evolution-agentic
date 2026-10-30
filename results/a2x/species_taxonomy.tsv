@@ -1,0 +1,47 @@
+taxid	name	domain	kingdom
+243232	Methanocaldococcus jannaschii DSM 2661	Archaea	Methanobacteriati
+83332	Mycobacterium tuberculosis H37Rv	Bacteria	Bacillati
+1125630	Klebsiella pneumoniae subsp. pneumoniae HS11286	Bacteria	Pseudomonadati
+242231	Neisseria gonorrhoeae FA 1090	Bacteria	Pseudomonadati
+83333	Escherichia coli K-12	Bacteria	Pseudomonadati
+300267	Shigella dysenteriae Sd197	Bacteria	Pseudomonadati
+208964	Pseudomonas aeruginosa PAO1	Bacteria	Pseudomonadati
+171101	Streptococcus pneumoniae R6	Bacteria	Bacillati
+85962	Helicobacter pylori 26695	Bacteria	Pseudomonadati
+99287	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2	Bacteria	Pseudomonadati
+1133849	Nocardia brasiliensis ATCC 700358	Bacteria	Bacillati
+71421	Haemophilus influenzae Rd KW20	Bacteria	Pseudomonadati
+93061	Staphylococcus aureus subsp. aureus NCTC 8325	Bacteria	Bacillati
+272631	Mycobacterium leprae TN	Bacteria	Bacillati
+192222	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819	Bacteria	Pseudomonadati
+7227	Drosophila melanogaster	Eukaryota	Metazoa
+10116	Rattus norvegicus	Eukaryota	Metazoa
+39947	Oryza sativa Japonica Group	Eukaryota	Viridiplantae
+9606	Homo sapiens	Eukaryota	Metazoa
+6282	Onchocerca volvulus	Eukaryota	Metazoa
+4577	Zea mays	Eukaryota	Viridiplantae
+6239	Caenorhabditis elegans	Eukaryota	Metazoa
+7955	Danio rerio	Eukaryota	Metazoa
+10090	Mus musculus	Eukaryota	Metazoa
+3847	Glycine max	Eukaryota	Viridiplantae
+36087	Trichuris trichiura	Eukaryota	Metazoa
+6248	Strongyloides stercoralis	Eukaryota	Metazoa
+502779		Eukaryota	Fungi
+3702	Arabidopsis thaliana	Eukaryota	Viridiplantae
+559292	Saccharomyces cerevisiae S288C	Eukaryota	Fungi
+1442368	Fonsecaea pedrosoi CBS 271.37	Eukaryota	Fungi
+6279	Brugia malayi	Eukaryota	Metazoa
+318479	Dracunculus medinensis	Eukaryota	Metazoa
+6183	Schistosoma mansoni	Eukaryota	Metazoa
+36329	Plasmodium falciparum 3D7	Eukaryota	
+100816	Madurella mycetomatis	Eukaryota	Fungi
+6293	Wuchereria bancrofti	Eukaryota	Metazoa
+86049	Cladophialophora carrionii	Eukaryota	Fungi
+237561	Candida albicans SC5314	Eukaryota	Fungi
+44689	Dictyostelium discoideum	Eukaryota	
+5671	Leishmania infantum	Eukaryota	
+284812	Schizosaccharomyces pombe 972h-	Eukaryota	Fungi
+447093	Histoplasma capsulatum G186AR	Eukaryota	Fungi
+185431	Trypanosoma brucei brucei TREU927	Eukaryota	
+353153	Trypanosoma cruzi strain CL Brener	Eukaryota	
+1391915	Sporothrix schenckii ATCC 58251	Eukaryota	Fungi

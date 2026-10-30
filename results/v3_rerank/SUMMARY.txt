@@ -1,0 +1,56 @@
+V3 - re-ranking the fingerprint top-200 by the frozen V1 superposition score (PREREG.md Addendum C)
+STATUS: EXPLORATORY, first attempt, NOT independently verified. Post hoc relative to the original pre-registration.
+Scripts: scripts/v3_rerank/ (test_rerank.py -> run_v3.py); seed 0; CIs = 95 % cluster bootstrap over query
+root family (1,000). Re-ranking within the fingerprint top-200 is a LOWER BOUND on any change.
+
+COUNTS
+  median fingerprint rank of S_sup-top1: 49
+  median fingerprint rank of S_geo-top1: 66
+  queries sampled: 1000
+  queries valid (query pocket + >=1 scored candidate): 999
+  median candidates per query: 200
+  median scored candidates per query: 200
+  fingerprint top-1 == A2 nn_pairs b1: 1
+  fingerprint top-1 class == A2 c1 (valid queries): 1
+  runtime_s: 822.8
+
+TOP-1 CLASS COMPOSITION (share [CI]):  fingerprint | S_sup | S_geo | S_sup - fingerprint | S_geo - fingerprint
+  same_protein             0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000] | 0.000 [0.000, 0.000]
+  ortholog                 0.161 [0.136, 0.186] | 0.234 [0.204, 0.266] | 0.158 [0.131, 0.184] | 0.073 [0.050, 0.097] | -0.003 [-0.025, 0.019]
+  paralog_same_species     0.083 [0.064, 0.104] | 0.113 [0.090, 0.134] | 0.077 [0.059, 0.096] | 0.030 [0.012, 0.045] | -0.006 [-0.025, 0.011]
+  paralog_between_species  0.081 [0.062, 0.100] | 0.127 [0.104, 0.151] | 0.119 [0.097, 0.140] | 0.046 [0.024, 0.067] | 0.038 [0.018, 0.057]
+  remote_homolog           0.038 [0.026, 0.051] | 0.039 [0.028, 0.051] | 0.035 [0.023, 0.046] | 0.001 [-0.013, 0.016] | -0.003 [-0.016, 0.009]
+  same_fold_unclear        0.006 [0.002, 0.011] | 0.008 [0.002, 0.015] | 0.009 [0.003, 0.015] | 0.002 [-0.005, 0.009] | 0.003 [-0.005, 0.010]
+  unrelated                0.489 [0.454, 0.523] | 0.380 [0.347, 0.415] | 0.483 [0.449, 0.520] | -0.109 [-0.139, -0.077] | -0.006 [-0.038, 0.029]
+  undetermined             0.141 [0.121, 0.166] | 0.098 [0.080, 0.119] | 0.118 [0.097, 0.141] | -0.043 [-0.065, -0.022] | -0.023 [-0.045, -0.004]
+  ALL_HOMOLOG              0.363 [0.327, 0.397] | 0.514 [0.475, 0.549] | 0.389 [0.353, 0.421] | - | -
+
+KEY STATISTICS
+  P(S_sup-top1 homologous | fingerprint top-1 unrelated): 0.321 [0.283, 0.355] (n 489)
+  P(S_sup-top1 unrelated | fingerprint top-1 unrelated): 0.607 [0.569, 0.648] (n 489)
+  mean fingerprint rank of S_sup-top1: 65.450 [61.587, 69.343] (n 999)
+  P(S_sup-top1 == fingerprint top-1): 0.116 [0.096, 0.137] (n 999)
+  P(S_geo-top1 homologous | fingerprint top-1 unrelated): 0.200 [0.165, 0.235] (n 489)
+  P(S_geo-top1 unrelated | fingerprint top-1 unrelated): 0.720 [0.682, 0.760] (n 489)
+  mean fingerprint rank of S_geo-top1: 76.886 [73.471, 80.625] (n 999)
+  P(S_geo-top1 == fingerprint top-1): 0.082 [0.067, 0.097] (n 999)
+
+CAVEATS
+  - Candidates are only the fingerprint top-200 (site level); S-nearest sites outside it are not seen.
+  - S_sup's typed side-chain term rewards conserved residue identity, which favours homologs; S_geo removes it.
+  - S optimum is heuristic (finite seeds); candidates with unavailable pockets are skipped (n_scored).
+  - Classes from the frozen A2 fallback classifier; homolog = ortholog, paralogs (same/between species),
+    remote homolog. Queries are a uniform sample of all sites (not A2Y-conditioned).
+
+TOY TESTS (results/v3_rerank/toy_tests.txt)
+V3 re-ranking toy tests (seed 0)
+  PASS  argmax
+  PASS  nan never chosen
+  PASS  tie -> better fp rank
+  PASS  all nan -> -1
+  PASS  hidden true match recovered (typed) 10/10
+  PASS  hidden true match recovered (untyped) 10/10
+  PASS  shares sum to 1
+  PASS  CI brackets point
+  PASS  mean CI brackets point
+ALL PASS

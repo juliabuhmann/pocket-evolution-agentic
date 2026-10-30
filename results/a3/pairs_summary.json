@@ -1,0 +1,38 @@
+{
+  "tau": {
+    "primary": 0.7825921432972025,
+    "sens_99": 0.6324548280239104,
+    "sens_99.99": 0.8610262499569745
+  },
+  "exp": {
+    "n_sites": 8743,
+    "n_pairs": 38210448,
+    "class_counts": {
+      "same_protein": 0,
+      "ortholog": 11907,
+      "paralog_same_species": 111030,
+      "paralog_between_species": 326323,
+      "remote_homolog": 1485324,
+      "same_fold_unclear": 1252539,
+      "unrelated": 34686015,
+      "undetermined": 337310
+    }
+  },
+  "inf": {
+    "n_sites": 53841,
+    "n_pairs_total": 1449372664,
+    "n_high_tau99": 26591023,
+    "n_sample": 40000000,
+    "sample_weight": 36.2343166,
+    "high_class_counts": {
+      "same_protein": 0,
+      "ortholog": 256110,
+      "paralog_same_species": 307906,
+      "paralog_between_species": 3681468,
+      "remote_homolog": 9458009,
+      "same_fold_unclear": 1675330,
+      "unrelated": 11192799,
+      "undetermined": 19401
+    }
+  }
+}

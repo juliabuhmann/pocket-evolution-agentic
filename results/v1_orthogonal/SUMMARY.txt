@@ -1,0 +1,96 @@
+V1 - orthogonal (fingerprint-independent) pocket similarity, PREREG.md Addendum B
+STATUS: first attempt, NOT independently verified. Post hoc relative to the original pre-registration.
+Scripts: scripts/v1_orthogonal/ (test_pocketsim -> run_v1 -> sensitivity_v1 -> summarize_v1); seed 0.
+Primary score S_sup (typed CA + side-chain-centroid superposition, iterative Kabsch + Hungarian, multi-seed,
+normalised by the larger pocket); secondary S_pm (PocketMatch-like). Declared in README.md before real data.
+
+SAMPLE
+  U_unrelatedNN: eligible 8,018 (A2Y task-2 records), sampled 2,000; V1a pairs scored 2,000; V1b pairs scored 2,000
+  H_homologNN: eligible 10,339 (A2Y task-2 records), sampled 2,000; V1a pairs scored 1,915; V1b pairs scored 1,998
+  queries without an unrelated volume-matched random comparator: 83
+
+FROZEN TESTS (primary S_sup)
+  [PRIMARY] S_sup U_unrelatedNN: V1a P(S_NN > S_RAND) = 0.694 [exact 95% CI 0.673, 0.714] (+1388/-612, ties 0; cluster-boot CI 0.675-0.713); V1b frac S_ORTH > S_NN = 0.857 [0.842, 0.871] (ties 0, 660 clusters)
+      median S: NN 0.244  ORTH 0.440  RAND 0.202; frac S_ORTH > S_RAND 0.906
+  [PRIMARY] S_sup H_homologNN: V1a P(S_NN > S_RAND) = 0.953 [exact 95% CI 0.943, 0.962] (+1825/-90, ties 0; cluster-boot CI 0.942-0.964); V1b frac S_ORTH > S_NN = 0.307 [0.285, 0.329] (ties 325, 485 clusters)
+      median S: NN 0.682  ORTH 0.568  RAND 0.192; frac S_ORTH > S_RAND 0.969
+  [secondary] S_pm U_unrelatedNN: V1a P(S_NN > S_RAND) = 0.690 [exact 95% CI 0.670, 0.711] (+1378/-618, ties 4; cluster-boot CI 0.672-0.708); V1b frac S_ORTH > S_NN = 0.602 [0.582, 0.622] (ties 8, 660 clusters)
+      median S: NN 0.367  ORTH 0.428  RAND 0.246; frac S_ORTH > S_RAND 0.780
+  [secondary] S_pm H_homologNN: V1a P(S_NN > S_RAND) = 0.868 [exact 95% CI 0.852, 0.883] (+1662/-252, ties 1; cluster-boot CI 0.857-0.881); V1b frac S_ORTH > S_NN = 0.335 [0.314, 0.356] (ties 340, 485 clusters)
+      median S: NN 0.589  ORTH 0.516  RAND 0.238; frac S_ORTH > S_RAND 0.818
+
+FROZEN INTERPRETATION RULE (applied verbatim to the primary score, set U):
+  V1a: SUPPORTED: unrelated NN pairs are geometrically similar beyond chance by an independent measure ('crowding is real geometry')
+  V1b: 'ortholog outranked' attributed mainly to fingerprint resolution
+
+CORRELATION of S with fingerprint cosine (Spearman)
+  S_sup H_homologNN NN: rho 0.381 (n 1998)
+  S_sup H_homologNN ORTH: rho 0.554 (n 2000)
+  S_sup H_homologNN RAND: rho 0.117 (n 1917)
+  S_sup U_unrelatedNN NN: rho 0.198 (n 2000)
+  S_sup U_unrelatedNN ORTH: rho 0.401 (n 2000)
+  S_sup U_unrelatedNN RAND: rho 0.134 (n 2000)
+  S_sup all pooled: rho 0.567 (n 11915)
+  S_sup H_homologNN pooled: rho 0.728 (n 5915)
+  S_sup U_unrelatedNN pooled: rho 0.249 (n 6000)
+  S_pm H_homologNN NN: rho 0.335 (n 1998)
+  S_pm H_homologNN ORTH: rho 0.382 (n 2000)
+  S_pm H_homologNN RAND: rho 0.162 (n 1917)
+  S_pm U_unrelatedNN NN: rho 0.087 (n 2000)
+  S_pm U_unrelatedNN ORTH: rho 0.213 (n 2000)
+  S_pm U_unrelatedNN RAND: rho 0.149 (n 2000)
+  S_pm all pooled: rho 0.469 (n 11915)
+  S_pm H_homologNN pooled: rho 0.580 (n 5915)
+  S_pm U_unrelatedNN pooled: rho 0.270 (n 6000)
+
+EXPLORATORY SENSITIVITY (post hoc, added after seeing the results; not part of the frozen tests)
+  size: U_unrelatedNN S_sup all: V1a 0.694 [0.673, 0.714] n 2000; V1b 0.857 n 2000
+  size: U_unrelatedNN S_min all: V1a 0.630 [0.608, 0.651] n 2000; V1b 0.859 n 2000
+  size: U_unrelatedNN S_sup size ratio>=0.8: V1a 0.741 [0.678, 0.797] n 224; V1b 0.901 n 342
+  size: H_homologNN S_sup all: V1a 0.953 [0.943, 0.962] n 1915; V1b 0.307 n 1998
+  size: H_homologNN S_min all: V1a 0.946 [0.935, 0.955] n 1915; V1b 0.328 n 1998
+  size: H_homologNN S_sup size ratio>=0.8: V1a 0.980 [0.956, 0.993] n 295; V1b 0.232 n 672
+  untyped geometry-only S: U_unrelatedNN: V1a 0.605 [0.583, 0.626]; V1b 0.669; medians NN 0.315 ORTH 0.351 RAND 0.281
+  untyped geometry-only S: H_homologNN: V1a 0.837 [0.820, 0.853]; V1b 0.351; medians NN 0.429 ORTH 0.367 RAND 0.267
+  identity [0.0, 0.3) H_homologNN (n 132): V1a 0.937; V1b 0.235
+  identity [0.3, 0.5) H_homologNN (n 604): V1a 0.937; V1b 0.313
+  identity [0.5, 0.7) H_homologNN (n 473): V1a 0.957; V1b 0.336
+  identity [0.7, 0.9) H_homologNN (n 431): V1a 0.959; V1b 0.288
+  identity [0.9, 1.0) H_homologNN (n 360): V1a 0.974; V1b 0.309
+  identity [0.0, 0.3) U_unrelatedNN (n 238): V1a 0.630; V1b 0.727
+  identity [0.3, 0.5) U_unrelatedNN (n 805): V1a 0.701; V1b 0.809
+  identity [0.5, 0.7) U_unrelatedNN (n 432): V1a 0.701; V1b 0.905
+  identity [0.7, 0.9) U_unrelatedNN (n 328): V1a 0.723; V1b 0.948
+  identity [0.9, 1.0) U_unrelatedNN (n 197): V1a 0.680; V1b 0.949
+
+CAVEATS
+  - S_sup is not sequence-free in a strict sense: the side-chain term requires equal coarse residue type, so
+    conserved residue identity raises S for close orthologs. Without types (geometry only) V1b falls into the
+    'mixed' range and at query-ortholog identity < 0.3 typed V1b is also < 0.8 (tables above). The frozen
+    V1b attribution to 'fingerprint resolution' therefore rests partly on residue-type conservation.
+  - V1a effect is modest in absolute terms (median S NN vs RAND above); NN pockets are closer in residue count
+    to the query than the volume-quintile-matched random sites; re-normalising by the smaller pocket or
+    restricting to near-equal sizes leaves V1a > 0.5 (sensitivity_size.tsv).
+  - The superposition optimum is heuristic (finite seeds); S_pm fails the toy 'random -> low' criterion.
+  - A PCA-seed handedness bug was found on the first real-data run (some pairs got no seed, S = 0); fixed,
+    regression toy test added, everything rerun (DEVIATIONS.md). Reported numbers are from the fixed run.
+  - Queries from the A2Y task-2 sample (one 1:1 ortholog per site); bootstrap clusters = query Ancestra root
+    family; random comparator = first 'unrelated' (frozen A2 fallback classifier) among seed-0 draws in the NN's
+    site-volume quintile; pockets on representative AFDB v6 models (pLDDT-filtered atlas pockets).
+
+TOY TESTS (results/v1_orthogonal/toy_tests.txt)
+V1 toy tests (seed 0, 30 replicates, 18 residues/pocket)
+S_sup: identical min 1.000000; rot/trans/perm min 1.000000 (max |diff| 0.00e+00); random median 0.276 [range 0.241-0.334]
+S_sup: mean S by noise sd (A): 0:1.000, 0.25:0.959, 0.5:0.863, 1:0.637, 1.5:0.490, 2:0.356, 3:0.248, 4:0.187
+  PASS  identical == 1
+  PASS  rot/trans/perm == identical
+  PASS  random median < 0.5
+  PASS  noise: mean S non-increasing
+  PASS  PCA seeds only: rot/perm copy == 1
+S_pm: identical min 1.000000; rot/trans/perm min 1.000000 (max |diff| 0.00e+00); random median 0.602 [range 0.490-0.702]
+S_pm: mean S by noise sd (A): 0:1.000, 0.25:0.956, 0.5:0.879, 1:0.799, 1.5:0.774, 2:0.716, 3:0.647, 4:0.542
+  PASS  identical == 1
+  PASS  rot/trans/perm == identical
+  FAIL  random median < 0.5
+  PASS  noise: mean S non-increasing
+SOME TESTS FAILED

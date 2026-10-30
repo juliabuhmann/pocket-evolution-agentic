@@ -1,0 +1,44 @@
+V2 rarefaction (PREREG Addendum B) - SUMMARY. First attempt; NOT independently verified.
+classifier mode fallback; k grid [5, 10, 20, 30, 46]; 10 subsets/k, seed 0; proteomes per domain {'Archaea': 1, 'Bacteria': 14, 'Eukaryota': 31}; kNN depth 200.
+
+k=all reproduction vs results/a2/nn_composition.tsv (top1_raw): max |count diff| = 0, max |share diff| = 0.00e+00
+
+Shares among queries with an in-subset NN: mean +- sd [min, max] across subsets
+-- constrained
+k= 5 hom 0.2750+-0.0562 [0.2159,0.3980] | strict 0.2658+-0.0584 [0.2030,0.3934] | unrel 0.5715+-0.0986 [0.4457,0.7032] | undet 0.1535+-0.0881 [0.0523,0.3069] | missing 0.0001+-0.0002 [0.0000,0.0007] | hom bounds [0.2750,0.2750]
+k=10 hom 0.2836+-0.0390 [0.2259,0.3474] | strict 0.2744+-0.0397 [0.2165,0.3408] | unrel 0.5421+-0.0777 [0.4329,0.6644] | undet 0.1743+-0.0702 [0.0996,0.2847] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.2836,0.2836]
+k=20 hom 0.2926+-0.0230 [0.2581,0.3282] | strict 0.2843+-0.0236 [0.2483,0.3215] | unrel 0.5532+-0.0492 [0.4755,0.6325] | undet 0.1542+-0.0349 [0.1083,0.1963] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.2926,0.2926]
+k=30 hom 0.3226+-0.0270 [0.2727,0.3504] | strict 0.3148+-0.0274 [0.2639,0.3424] | unrel 0.5310+-0.0373 [0.4916,0.6043] | undet 0.1464+-0.0128 [0.1230,0.1661] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.3226,0.3226]
+k=46 hom 0.3525+-0.0000 [0.3525,0.3525] | strict 0.3448+-0.0000 [0.3448,0.3448] | unrel 0.5067+-0.0000 [0.5067,0.5067] | undet 0.1408+-0.0000 [0.1408,0.1408] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.3525,0.3525]
+   log-linear (exploratory) share_homologous: slope per ln k = +0.0255 (indicative 95% CI +0.0089,+0.0421)
+   log-linear (exploratory) share_homologous_strict: slope per ln k = +0.0263 (indicative 95% CI +0.0092,+0.0434)
+   log-linear (exploratory) share_unrelated: slope per ln k = -0.0189 (indicative 95% CI -0.0486,+0.0107)
+   log-linear (exploratory) hom_lower_bound: slope per ln k = +0.0255 (indicative 95% CI +0.0089,+0.0421)
+   log-linear (exploratory) hom_upper_bound: slope per ln k = +0.0255 (indicative 95% CI +0.0089,+0.0421)
+-- unconstrained
+k= 5 hom 0.2561+-0.0515 [0.1921,0.3303] | strict 0.2477+-0.0537 [0.1780,0.3246] | unrel 0.6132+-0.1137 [0.4208,0.7411] | undet 0.1307+-0.0777 [0.0565,0.2901] | missing 0.0001+-0.0001 [0.0000,0.0004] | hom bounds [0.2561,0.2562]
+k=10 hom 0.2567+-0.0262 [0.2339,0.3190] | strict 0.2472+-0.0264 [0.2228,0.3093] | unrel 0.5864+-0.0610 [0.4873,0.6469] | undet 0.1569+-0.0549 [0.1150,0.2438] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.2567,0.2567]
+k=20 hom 0.3041+-0.0287 [0.2569,0.3386] | strict 0.2956+-0.0289 [0.2480,0.3304] | unrel 0.5489+-0.0222 [0.5200,0.5933] | undet 0.1470+-0.0237 [0.1179,0.1891] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.3041,0.3041]
+k=30 hom 0.3219+-0.0115 [0.3083,0.3470] | strict 0.3138+-0.0117 [0.3000,0.3394] | unrel 0.5264+-0.0180 [0.5032,0.5533] | undet 0.1517+-0.0222 [0.1087,0.1774] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.3219,0.3219]
+k=46 hom 0.3525+-0.0000 [0.3525,0.3525] | strict 0.3448+-0.0000 [0.3448,0.3448] | unrel 0.5067+-0.0000 [0.5067,0.5067] | undet 0.1408+-0.0000 [0.1408,0.1408] | missing 0.0000+-0.0000 [0.0000,0.0000] | hom bounds [0.3525,0.3525]
+   log-linear (exploratory) share_homologous: slope per ln k = +0.0408 (indicative 95% CI +0.0263,+0.0553)
+   log-linear (exploratory) share_homologous_strict: slope per ln k = +0.0411 (indicative 95% CI +0.0262,+0.0561)
+   log-linear (exploratory) share_unrelated: slope per ln k = -0.0489 (indicative 95% CI -0.0766,-0.0212)
+   log-linear (exploratory) hom_lower_bound: slope per ln k = +0.0408 (indicative 95% CI +0.0263,+0.0553)
+   log-linear (exploratory) hom_upper_bound: slope per ln k = +0.0408 (indicative 95% CI +0.0263,+0.0553)
+
+Per query domain (constrained, homologous share mean / missing fraction mean):
+  Archaea: k=10 0.193/0.000; k=20 0.190/0.000; k=30 0.193/0.000; k=46 0.195/0.000
+  Bacteria: k=5 0.180/0.000; k=10 0.224/0.000; k=20 0.300/0.000; k=30 0.285/0.000; k=46 0.323/0.000
+  Eukaryota: k=5 0.288/0.000; k=10 0.288/0.000; k=20 0.292/0.000; k=30 0.327/0.000; k=46 0.356/0.000
+
+Verdict on the PREREG prediction (homologous NN share decreases with k), computed from the numbers above:
+  constrained: mean homologous share by k [0.275, 0.2836, 0.2926, 0.3226, 0.3525]; monotone decreasing: False; monotone increasing: True; log-linear slope sign: increasing -> prediction NOT supported
+  unconstrained: mean homologous share by k [0.2561, 0.2567, 0.3041, 0.3219, 0.3525]; monotone decreasing: False; monotone increasing: True; log-linear slope sign: increasing -> prediction NOT supported
+
+Caveats:
+- Missing fraction (no in-subset NN in top-200) is tiny at every k (see table), so top-200 truncation cannot drive the trend; truncation bounds on the homologous share coincide with the point estimate to <= 1e-4. Missing queries are excluded from the denominator.
+- k=46 is a single set (no spread). Subsets at larger k overlap heavily (and all subsets share proteomes), so subset values are not independent; the log-linear CI is indicative only and the fit is exploratory.
+- Subset composition (Eukaryota/Bacteria mix, proteome sizes) varies between subsets and drives much of the spread at small k; per-domain shares are given in by_k_domain.tsv.
+- Shares are raw per query site (not family-weighted); classifier in fallback mode as in the published NN view. Whether the published (k=46) share is a lower bound on homologous NNs at larger universes is an extrapolation beyond the data.
+- Not independently verified.

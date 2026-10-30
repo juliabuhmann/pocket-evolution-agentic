@@ -1,0 +1,129 @@
+{
+ "case": "plp_bcat2_cysm",
+ "side_a": {
+  "acc": "O15382",
+  "site": "O15382_S1",
+  "site_chem": {
+   "hydrophobic": 0.2631578947368421,
+   "aromatic": 0.05263157894736842,
+   "polar": 0.2631578947368421,
+   "positive": 0.15789473684210525,
+   "negative": 0.10526315789473684,
+   "His": 0.0,
+   "Gly/Pro": 0.15789473684210525
+  },
+  "site_composition": "EEGGGKLMMNNRRSTTVVY",
+  "contact_chem": {
+   "hydrophobic": 0.25,
+   "aromatic": 0.0625,
+   "polar": 0.25,
+   "positive": 0.25,
+   "negative": 0.0625,
+   "His": 0.0,
+   "Gly/Pro": 0.125
+  },
+  "n_contacts": 16
+ },
+ "side_b": {
+  "acc": "P9WP53",
+  "site": "P9WP53_S1",
+  "site_chem": {
+   "hydrophobic": 0.1111111111111111,
+   "aromatic": 0.16666666666666666,
+   "polar": 0.3888888888888889,
+   "positive": 0.16666666666666666,
+   "negative": 0.0,
+   "His": 0.0,
+   "Gly/Pro": 0.16666666666666666
+  },
+  "site_composition": "AGGKLNPQRRSSTTTYYY",
+  "contact_chem": {
+   "hydrophobic": 0.2,
+   "aromatic": 0.06666666666666667,
+   "polar": 0.3333333333333333,
+   "positive": 0.06666666666666667,
+   "negative": 0.06666666666666667,
+   "His": 0.06666666666666667,
+   "Gly/Pro": 0.2
+  },
+  "n_contacts": 15
+ },
+ "metal_first_shell": [],
+ "ligand_superposition": {
+  "n_common_atoms": 15,
+  "rmsd": 0.62,
+  "atoms_used": "all shared atom names"
+ },
+ "superposition_pairs": [
+  {
+   "res_a": "R219",
+   "res_b": "Y300",
+   "dist": 0.81
+  },
+  {
+   "res_a": "K229",
+   "res_b": "K51",
+   "dist": 0.58
+  },
+  {
+   "res_a": "Y234",
+   "res_b": "N81",
+   "dist": 1.65
+  },
+  {
+   "res_a": "E264",
+   "res_b": "S265",
+   "dist": 0.98
+  },
+  {
+   "res_a": "T267",
+   "res_b": "A294",
+   "dist": 1.97
+  },
+  {
+   "res_a": "N269",
+   "res_b": "L183",
+   "dist": 2.84
+  },
+  {
+   "res_a": "L293",
+   "res_b": "A323",
+   "dist": 1.75
+  },
+  {
+   "res_a": "G295",
+   "res_b": "G184",
+   "dist": 0.73
+  },
+  {
+   "res_a": "V296",
+   "res_b": "G184",
+   "dist": 1.68
+  },
+  {
+   "res_a": "V297",
+   "res_b": "T186",
+   "dist": 2.59
+  },
+  {
+   "res_a": "R298",
+   "res_b": "L183",
+   "dist": 2.19
+  },
+  {
+   "res_a": "S338",
+   "res_b": "G182",
+   "dist": 2.66
+  },
+  {
+   "res_a": "G339",
+   "res_b": "T188",
+   "dist": 1.95
+  },
+  {
+   "res_a": "T340",
+   "res_b": "G187",
+   "dist": 2.46
+  }
+ ]
+}

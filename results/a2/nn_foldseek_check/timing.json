@@ -1,0 +1,11 @@
+{
+ "estimate_pairs": 20000,
+ "estimate_seconds": 9.09478497505188,
+ "s_per_pair": 0.000454739248752594,
+ "n_unrelated_pairs": 814600,
+ "n_all_requested_pairs": 941951,
+ "extrapolated_hours_unrelated": 0.10289738667607308,
+ "extrapolated_hours_all": 0.11898391391715407,
+ "threads": 40,
+ "db": "/tmp/$USER_fs/db/atlas"
+}

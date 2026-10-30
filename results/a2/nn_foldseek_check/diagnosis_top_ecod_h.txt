@@ -1,0 +1,22 @@
+random pairs with shared ECOD H: 15349
+           n       hit                                      name
+h                                                               
+2004.1  2910  0.038488                    P-loop domains-related
+109.4   2497  0.042451                                ARM repeat
+2003.1  1539  0.061728                          Rossmann-related
+101.1   1288  0.000776                                       HTH
+206.1    898  0.494432  Protein kinase/SAICAR synthase/ATP-grasp
+11.1     875  0.030857                    Immunoglobulin-related
+5001.1   608  0.233553  Family A G protein-coupled receptor-like
+5.1      593  0.451939                            beta-propeller
+nn pairs with shared ECOD H: 14975
+           n       hit                                                               name
+h                                                                                        
+109.4   2273  0.153102                                                         ARM repeat
+2004.1  1620  0.124074                                             P-loop domains-related
+5.1     1372  0.701895                                                     beta-propeller
+2003.1  1196  0.216555                                                   Rossmann-related
+206.1    984  0.728659                           Protein kinase/SAICAR synthase/ATP-grasp
+101.1    833  0.009604                                                                HTH
+5001.1   824  0.299757                           Family A G protein-coupled receptor-like
+5050.1   641  0.773791  Major facilitator superfamily (MFS) general substrate transporter

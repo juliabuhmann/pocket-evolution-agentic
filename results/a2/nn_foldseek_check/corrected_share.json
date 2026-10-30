@@ -1,0 +1,7 @@
+{
+ "unrelated_share_top1_raw": 0.5066947344785001,
+ "full_unrelated": true,
+ "h_unrelated_protein_pairs": 0.0005082248956543089,
+ "h_unrelated_site_weighted": 0.000522918683928892,
+ "unrelated_share_top1_corrected": 0.506429774334793
+}

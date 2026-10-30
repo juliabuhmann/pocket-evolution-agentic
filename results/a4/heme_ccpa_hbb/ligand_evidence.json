@@ -1,0 +1,5126 @@
+{
+ "case": "heme_ccpa_hbb",
+ "ligand_class": "heme",
+ "side_a": {
+  "acc": "P14532",
+  "site": "P14532_S1",
+  "n_site_res": 32,
+  "site_residues": [
+   117,
+   215,
+   218,
+   219,
+   220,
+   222,
+   223,
+   224,
+   235,
+   236,
+   237,
+   239,
+   268,
+   269,
+   270,
+   271,
+   273,
+   276,
+   282,
+   283,
+   284,
+   291,
+   294,
+   295,
+   298,
+   299,
+   302,
+   303,
+   305,
+   307,
+   315,
+   319
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 74,
+     "end": 74,
+     "ligand": "heme c",
+     "note": "covalent",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 77,
+     "end": 77,
+     "ligand": "heme c",
+     "note": "covalent",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 78,
+     "end": 78,
+     "ligand": "heme c",
+     "note": "axial binding residue",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 220,
+     "end": 220,
+     "ligand": "heme c",
+     "note": "covalent",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 223,
+     "end": 223,
+     "ligand": "heme c",
+     "note": "covalent",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 224,
+     "end": 224,
+     "ligand": "heme c",
+     "note": "axial binding residue",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 284,
+     "end": 284,
+     "ligand": "heme c",
+     "note": "axial binding residue",
+     "evidence": null,
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 298,
+     "end": 298,
+     "ligand": "heme c",
+     "note": "axial binding residue",
+     "evidence": "ECO:0007744|PDB:1EB7",
+     "n_in_site": 1
+    }
+   ],
+   "cofactor": "COFACTOR: Name=heme c; Xref=ChEBI:CHEBI:61717; Evidence={ECO:0000269|PubMed:3030432}; Note=Binds 2 heme c groups covalently. Heme 1 is low-potential (-330 mV) with 2 His axial ligands and functions in the peroxidase reaction, while heme 2 is high potential (+320 mV) with His and Met axial ligands and functions to feed electrons from electron-shuttle proteins such as cytochrome c and azurin. {ECO:0000305|PubMed:1657179};",
+   "pdb": [
+    "1EB7",
+    "2VHD"
+   ]
+  },
+  "sifts_pdb": [
+   "1eb7",
+   "2vhd"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "61717",
+    "ligand_name": "heme c",
+    "ligand_class": "heme",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 4,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "HEC",
+    "ligand_name": "HEC",
+    "ligand_class": "heme",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 17,
+    "n_instances": 3
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "2vhd",
+    "chain": "A",
+    "ccd": "HEC",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "2vhd",
+    "chain": "B",
+    "ccd": "HEC",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1eb7",
+    "chain": "A",
+    "ccd": "HEC",
+    "resolution": 2.4
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "1eb7",
+    "chain": "A",
+    "ccd": "HEC",
+    "ligand_class": "heme",
+    "n_res": 17,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1eb7",
+    "chain": "A",
+    "ccd": "CA",
+    "ligand_class": "metal:Ca",
+    "n_res": 3,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2vhd",
+    "chain": "A",
+    "ccd": "HEC",
+    "ligand_class": "heme",
+    "n_res": 17,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2vhd",
+    "chain": "A",
+    "ccd": "CA",
+    "ligand_class": "metal:Ca",
+    "n_res": 3,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "2vhd",
+   "chain": "A",
+   "ccd": "HEC",
+   "resolution": 2.3,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 402,
+   "chain_to_uniprot_identity": 1.0,
+   "n_contacts": 28,
+   "frac_contacts_in_site": 1.0,
+   "frac_site_contacting": 0.875
+  }
+ },
+ "side_b": {
+  "acc": "P68871",
+  "site": "P68871_S1",
+  "n_site_res": 40,
+  "site_residues": [
+   25,
+   28,
+   29,
+   32,
+   33,
+   39,
+   42,
+   43,
+   45,
+   46,
+   64,
+   65,
+   67,
+   68,
+   69,
+   71,
+   72,
+   86,
+   89,
+   92,
+   93,
+   97,
+   99,
+   101,
+   102,
+   103,
+   104,
+   105,
+   107,
+   108,
+   109,
+   111,
+   132,
+   135,
+   136,
+   138,
+   139,
+   140,
+   142,
+   143
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 2,
+     "end": 2,
+     "ligand": "(2R)-2,3-bisphosphoglycerate",
+     "note": null,
+     "evidence": null,
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 3,
+     "end": 3,
+     "ligand": "(2R)-2,3-bisphosphoglycerate",
+     "note": null,
+     "evidence": null,
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 64,
+     "end": 64,
+     "ligand": "heme b",
+     "note": "distal binding residue",
+     "evidence": null,
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 83,
+     "end": 83,
+     "ligand": "(2R)-2,3-bisphosphoglycerate",
+     "note": null,
+     "evidence": null,
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 93,
+     "end": 93,
+     "ligand": "heme b",
+     "note": "proximal binding residue",
+     "evidence": null,
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 144,
+     "end": 144,
+     "ligand": "(2R)-2,3-bisphosphoglycerate",
+     "note": null,
+     "evidence": null,
+     "n_in_site": 0
+    }
+   ],
+   "cofactor": null,
+   "pdb": [
+    "1A00",
+    "1A01",
+    "1A0U",
+    "1A0Z",
+    "1A3N",
+    "1A3O",
+    "1ABW",
+    "1ABY",
+    "1AJ9",
+    "1B86",
+    "1BAB",
+    "1BBB",
+    "1BIJ",
+    "1BUW",
+    "1BZ0",
+    "1BZ1",
+    "1BZZ",
+    "1C7B",
+    "1C7C",
+    "1C7D",
+    "1CBL",
+    "1CBM",
+    "1CH4",
+    "1CLS",
+    "1CMY",
+    "1COH",
+    "1DKE",
+    "1DXT",
+    "1DXU",
+    "1DXV",
+    "1FN3",
+    "1G9V",
+    "1GBU",
+    "1GBV",
+    "1GLI",
+    "1GZX",
+    "1HAB",
+    "1HAC",
+    "1HBA",
+    "1HBB",
+    "1HBS",
+    "1HCO",
+    "1HDB",
+    "1HGA",
+    "1HGB",
+    "1HGC",
+    "1HHO",
+    "1IRD",
+    "1J3Y",
+    "1J3Z",
+    "1J40",
+    "1J41",
+    "1J7S",
+    "1J7W",
+    "1J7Y",
+    "1JY7",
+    "1K0Y",
+    "1K1K",
+    "1KD2",
+    "1LFL",
+    "1LFQ",
+    "1LFT",
+    "1LFV",
+    "1LFY",
+    "1LFZ",
+    "1LJW",
+    "1M9P",
+    "1MKO",
+    "1NEJ",
+    "1NIH",
+    "1NQP",
+    "1O1I",
+    "1O1J",
+    "1O1K",
+    "1O1L",
+    "1O1M",
+    "1O1N",
+    "1O1O",
+    "1O1P",
+    "1QI8",
+    "1QSH",
+    "1QSI",
+    "1QXD",
+    "1QXE",
+    "1R1X",
+    "1R1Y",
+    "1RPS",
+    "1RQ3",
+    "1RQ4",
+    "1RQA",
+    "1RVW",
+    "1SDK",
+    "1SDL",
+    "1THB",
+    "1UIW",
+    "1VWT",
+    "1XXT",
+    "1XY0",
+    "1XYE",
+    "1XZ2",
+    "1XZ4",
+    "1XZ5",
+    "1XZ7",
+    "1XZU",
+    "1XZV",
+    "1Y09",
+    "1Y0A",
+    "1Y0C",
+    "1Y0D",
+    "1Y0T",
+    "1Y0W",
+    "1Y22",
+    "1Y2Z",
+    "1Y31",
+    "1Y35",
+    "1Y45",
+    "1Y46",
+    "1Y4B",
+    "1Y4F",
+    "1Y4G",
+    "1Y4P",
+    "1Y4Q",
+    "1Y4R",
+    "1Y4V",
+    "1Y5F",
+    "1Y5J",
+    "1Y5K",
+    "1Y7C",
+    "1Y7D",
+    "1Y7G",
+    "1Y7Z",
+    "1Y83",
+    "1Y85",
+    "1Y8W",
+    "1YDZ",
+    "1YE0",
+    "1YE1",
+    "1YE2",
+    "1YEN",
+    "1YEO",
+    "1YEQ",
+    "1YEU",
+    "1YEV",
+    "1YFF",
+    "1YG5",
+    "1YGD",
+    "1YGF",
+    "1YH9",
+    "1YHE",
+    "1YHR",
+    "1YIE",
+    "1YIH",
+    "1YVQ",
+    "1YVT",
+    "1YZI",
+    "28OD",
+    "2D5Z",
+    "2D60",
+    "2DN1",
+    "2DN2",
+    "2DN3",
+    "2DXM",
+    "2H35",
+    "2HBC",
+    "2HBD",
+    "2HBE",
+    "2HBF",
+    "2HBS",
+    "2HCO",
+    "2HHB",
+    "2HHD",
+    "2HHE",
+    "2M6Z",
+    "2W6V",
+    "2W72",
+    "2YRS",
+    "3B75",
+    "3D17",
+    "3D7O",
+    "3DUT",
+    "3HHB",
+    "3HXN",
+    "3IC0",
+    "3IC2",
+    "3KMF",
+    "3NL7",
+    "3NMM",
+    "3ODQ",
+    "3ONZ",
+    "3OO4",
+    "3OO5",
+    "3P5Q",
+    "3QJB",
+    "3QJC",
+    "3QJD",
+    "3QJE",
+    "3R5I",
+    "3S65",
+    "3S66",
+    "3SZK",
+    "3W4U",
+    "3WCP",
+    "3WHM",
+    "4FC3",
+    "4HHB",
+    "4IJ2",
+    "4L7Y",
+    "4M4A",
+    "4M4B",
+    "4MQC",
+    "4MQG",
+    "4MQH",
+    "4MQI",
+    "4N7N",
+    "4N7O",
+    "4N7P",
+    "4N8T",
+    "4NI0",
+    "4NI1",
+    "4ROL",
+    "4ROM",
+    "4WJG",
+    "4X0L",
+    "4XS0",
+    "5E29",
+    "5E6E",
+    "5E83",
+    "5EE4",
+    "5HU6",
+    "5HY8",
+    "5JDO",
+    "5KDQ",
+    "5KSI",
+    "5KSJ",
+    "5NI1",
+    "5SW7",
+    "5U3I",
+    "5UCU",
+    "5UFJ",
+    "5URC",
+    "5VMM",
+    "5WOG",
+    "5WOH",
+    "5X2R",
+    "5X2S",
+    "5X2T",
+    "5X2U",
+    "6BB5",
+    "6BNR",
+    "6BWP",
+    "6BWU",
+    "6DI4",
+    "6FQF",
+    "6HAL",
+    "6HBW",
+    "6HK2",
+    "6KA9",
+    "6KAE",
+    "6KAH",
+    "6KAI",
+    "6KAO",
+    "6KAP",
+    "6KAQ",
+    "6KAR",
+    "6KAS",
+    "6KAT",
+    "6KAU",
+    "6KAV",
+    "6KYE",
+    "6L5V",
+    "6L5W",
+    "6L5X",
+    "6L5Y",
+    "6LCW",
+    "6LCX",
+    "6NBC",
+    "6NBD",
+    "6NQ5",
+    "6TB2",
+    "6XD9",
+    "6XDT",
+    "6XE7",
+    "7AET",
+    "7AEU",
+    "7AEV",
+    "7CUE",
+    "7DY3",
+    "7DY4",
+    "7JJQ",
+    "7JXZ",
+    "7JY0",
+    "7JY1",
+    "7JY3",
+    "7K4M",
+    "7PCF",
+    "7PCH",
+    "7PCQ",
+    "7UD7",
+    "7UD8",
+    "7UF6",
+    "7UF7",
+    "7UVB",
+    "7VDE",
+    "7XGY",
+    "8DOV",
+    "8EGI",
+    "8FDK",
+    "8FDL",
+    "8FDM",
+    "8FDN",
+    "8VYL",
+    "8WJ0",
+    "8WJ1",
+    "8WJ2",
+    "8WXZ",
+    "8XMP",
+    "8XMQ",
+    "8XMW",
+    "9AV9",
+    "9AYZ",
+    "9BCJ",
+    "9CQM",
+    "9CQN",
+    "9CQO",
+    "9CQP",
+    "9CQQ",
+    "9CQR",
+    "9CQS",
+    "9CQT",
+    "9CQU",
+    "9CQV",
+    "9CQW",
+    "9FHB",
+    "9FMU",
+    "9FNO",
+    "9HBA",
+    "9HEJ",
+    "9HEK",
+    "9NB6",
+    "9NB8",
+    "9S3P",
+    "9S4F",
+    "9S4I",
+    "9S4J",
+    "9S4K",
+    "9TQD",
+    "9VIB",
+    "9VIC"
+   ]
+  },
+  "sifts_pdb": [
+   "8fdl",
+   "3nmm",
+   "9cqm",
+   "2hbe",
+   "2hbf",
+   "1yvq",
+   "1qsh",
+   "3qjb",
+   "3qjc",
+   "3szk",
+   "6bwp",
+   "5x2u",
+   "1j7w",
+   "1aby",
+   "3d7o",
+   "2dxm",
+   "1y0a",
+   "1y4f",
+   "4mqg",
+   "4n7n",
+   "4n7o",
+   "3onz",
+   "3p5q",
+   "6nbd",
+   "1bz0",
+   "2hbc",
+   "1y85",
+   "1j40",
+   "1cbm",
+   "9s3p",
+   "9s4f",
+   "1c7b",
+   "1dxt",
+   "2w6v",
+   "1y0t",
+   "1y0w",
+   "1y7c",
+   "4mqi",
+   "8vyl",
+   "8wxz",
+   "9cqt",
+   "9av9",
+   "5woh",
+   "4n8t",
+   "5hy8",
+   "5e29",
+   "1bij",
+   "1a3n",
+   "1yff",
+   "2hbd",
+   "9szw",
+   "1gbu",
+   "1hac",
+   "1hba",
+   "1abw",
+   "1c7c",
+   "1y4q",
+   "1lfq",
+   "1o1o",
+   "3odq",
+   "8wj2",
+   "5urc",
+   "6l5v",
+   "4fc3",
+   "1rvw",
+   "1hdb",
+   "1hgb",
+   "1ljw",
+   "1aj9",
+   "7jjq",
+   "1yh9",
+   "3qje",
+   "3kmf",
+   "9nb6",
+   "1y09",
+   "1yeu",
+   "1gli",
+   "3ic0",
+   "2hco",
+   "2dn3",
+   "8fdk",
+   "5wog",
+   "1xy0",
+   "1xz5",
+   "1yeo",
+   "1yeq",
+   "1rq3",
+   "8xmq",
+   "9cqs",
+   "9hba",
+   "1ygf",
+   "1yhe",
+   "2hbs",
+   "4rol",
+   "6kah",
+   "9tqd",
+   "1xye",
+   "1xz2",
+   "1y35",
+   "1ye2",
+   "1o1j",
+   "1dxu",
+   "5ksj",
+   "9nb8",
+   "6kae",
+   "7cue",
+   "9hej",
+   "7uf6",
+   "4ni0",
+   "1y2z",
+   "1r1y",
+   "1sdl",
+   "1nqp",
+   "1coh",
+   "4ij2",
+   "5jdo",
+   "37rr",
+   "1qi8",
+   "1hco",
+   "1xxt",
+   "1y0d",
+   "5ucu",
+   "9cqp",
+   "9cqr",
+   "6l5y",
+   "6hk2",
+   "5x2r",
+   "6kap",
+   "6xdt",
+   "5kdq",
+   "2dn1",
+   "1xzu",
+   "1y4p",
+   "1y83",
+   "1rq4",
+   "1rqa",
+   "1uiw",
+   "1qxe",
+   "1lfv",
+   "1m9p",
+   "7pcq",
+   "7uvb",
+   "7uf7",
+   "8wj1",
+   "1j3y",
+   "1y22",
+   "1hga",
+   "3qjd",
+   "6bnr",
+   "5ufj",
+   "9s4i",
+   "1j7y",
+   "1vwt",
+   "1o1k",
+   "1o1p",
+   "3oo5",
+   "4wjg",
+   "6nbc",
+   "7jy1",
+   "8egi",
+   "8wj0",
+   "1y8w",
+   "1hgc",
+   "3s65",
+   "5x2t",
+   "1y5f",
+   "1hbs",
+   "1dxv",
+   "3oo4",
+   "4mqc",
+   "4mqh",
+   "9cqn",
+   "9cqv",
+   "9s4k",
+   "6ka9",
+   "6tb2",
+   "7aet",
+   "6xe7",
+   "8fdm",
+   "5sw7",
+   "1yhr",
+   "1mko",
+   "2hhb",
+   "5ee4",
+   "1yzi",
+   "1lfy",
+   "7jy0",
+   "4m4a",
+   "3dut",
+   "4xs0",
+   "6l5x",
+   "6bb5",
+   "7dy3",
+   "7k4m",
+   "7pcf",
+   "7ud8",
+   "5ni1",
+   "6nq5",
+   "1yie",
+   "1yih",
+   "1sdk",
+   "1hho",
+   "1kd2",
+   "1qsi",
+   "1jy7",
+   "1ird",
+   "3w4u",
+   "9vic",
+   "9s4j",
+   "28od",
+   "1y4g",
+   "1y4v",
+   "1y7z",
+   "1ye0",
+   "1yev",
+   "1thb",
+   "1y46",
+   "1lfl",
+   "3whm",
+   "3b75",
+   "7jy3",
+   "8fdn",
+   "4m4b",
+   "4l7y",
+   "6kai",
+   "6kaq",
+   "6kas",
+   "9fmu",
+   "3d17",
+   "2w72",
+   "4n7p",
+   "6lcx",
+   "6di4",
+   "5vmm",
+   "1nih",
+   "1fn3",
+   "2d5z",
+   "2d60",
+   "1yvt",
+   "4rom",
+   "1y5j",
+   "1y7g",
+   "4x0l",
+   "6lcw",
+   "6kye",
+   "1j41",
+   "1bbb",
+   "3r5i",
+   "2hhe",
+   "2m6z",
+   "8xmw",
+   "1lft",
+   "1o1i",
+   "1o1m",
+   "1o1n",
+   "1hbb",
+   "1j7s",
+   "1k0y",
+   "1bab",
+   "4hhb",
+   "3nl7",
+   "6kau",
+   "6kav",
+   "6l5w",
+   "5x2s",
+   "6bwu",
+   "1xz7",
+   "1y7d",
+   "1ye1",
+   "1yen",
+   "1rps",
+   "1k1k",
+   "1gbv",
+   "5e6e",
+   "6fqf",
+   "1b86",
+   "9bcj",
+   "9cqq",
+   "1a00",
+   "1a0u",
+   "1a0z",
+   "2dn2",
+   "1xz4",
+   "6kar",
+   "7aeu",
+   "7vde",
+   "3hxn",
+   "1bzz",
+   "1gzx",
+   "2h35",
+   "9vib",
+   "1hab",
+   "1c7d",
+   "1xzv",
+   "1y4b",
+   "9cqo",
+   "9cqw",
+   "8dov",
+   "2hhd",
+   "5e83",
+   "1nej",
+   "1lfz",
+   "1g9v",
+   "1ch4",
+   "1dke",
+   "3hhb",
+   "2yrs",
+   "5u3i",
+   "5ksi",
+   "6hbw",
+   "1y31",
+   "1yg5",
+   "1r1x",
+   "1buw",
+   "1cls",
+   "1cmy",
+   "1a3o",
+   "9fno",
+   "9fhb",
+   "1y4r",
+   "9hek",
+   "7pch",
+   "7xgy",
+   "4ni1",
+   "1bz1",
+   "1cbl",
+   "3s66",
+   "6kao",
+   "6xd9",
+   "1a01",
+   "1qxd",
+   "1o1l",
+   "1y0c",
+   "1y45",
+   "1y5k",
+   "1ydz",
+   "3wcp",
+   "3ic2",
+   "1ygd",
+   "1j3z",
+   "9ayz",
+   "8xmp",
+   "9ww1",
+   "9cqu",
+   "5hu6",
+   "6kat",
+   "6hal",
+   "7aev",
+   "7dy4",
+   "7jxz",
+   "7ud7"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "biolip",
+    "ligand_key": "HEM",
+    "ligand_name": "HEM",
+    "ligand_class": "heme",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 15,
+    "n_instances": 531
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "COH",
+    "ligand_name": "COH",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 9,
+    "n_instances": 2
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "HNI",
+    "ligand_name": "HNI",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 15,
+    "n_instances": 32
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "HEG",
+    "ligand_name": "HEG",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 12,
+    "n_instances": 4
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "NPN",
+    "ligand_name": "NPN",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 4,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "2P3",
+    "ligand_name": "2P3",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 3,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "OXY",
+    "ligand_name": "OXY",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 3,
+    "n_instances": 1
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "2w72",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.07
+   },
+   {
+    "pdb": "2w72",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.07
+   },
+   {
+    "pdb": "1ird",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.25
+   },
+   {
+    "pdb": "2dn3",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.25
+   },
+   {
+    "pdb": "2dn2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.25
+   },
+   {
+    "pdb": "2dn1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.25
+   },
+   {
+    "pdb": "2dn2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.25
+   },
+   {
+    "pdb": "7dy4",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.3
+   },
+   {
+    "pdb": "7dy4",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.3
+   },
+   {
+    "pdb": "7dy4",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.3
+   },
+   {
+    "pdb": "7dy4",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.3
+   },
+   {
+    "pdb": "6kao",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.4
+   },
+   {
+    "pdb": "7dy3",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.4
+   },
+   {
+    "pdb": "7dy3",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.4
+   },
+   {
+    "pdb": "7dy3",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.4
+   },
+   {
+    "pdb": "7dy3",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.4
+   },
+   {
+    "pdb": "3s66",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.401
+   },
+   {
+    "pdb": "6kah",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kah",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j40",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j41",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j41",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j41",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j40",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kah",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6l5v",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kai",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kah",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kai",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kap",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kai",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "6kai",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j41",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j40",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "1j40",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "2d5z",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "2d5z",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "7jy3",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.48
+   },
+   {
+    "pdb": "7jy3",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.48
+   },
+   {
+    "pdb": "6kaq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1thb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1uiw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1uiw",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1uiw",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1uiw",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1thb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1bz0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "6l5w",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1bab",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1bz0",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "1bab",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.5
+   },
+   {
+    "pdb": "5wog",
+    "chain": "C",
+    "ccd": "HEM",
+    "resolution": 1.54
+   },
+   {
+    "pdb": "5wog",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.54
+   },
+   {
+    "pdb": "3dut",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.55
+   },
+   {
+    "pdb": "3dut",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.55
+   },
+   {
+    "pdb": "6hk2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.55
+   },
+   {
+    "pdb": "6hk2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.55
+   },
+   {
+    "pdb": "3qjd",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.56
+   },
+   {
+    "pdb": "3qjd",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.56
+   },
+   {
+    "pdb": "5woh",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.58
+   },
+   {
+    "pdb": "5woh",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.58
+   },
+   {
+    "pdb": "1bz1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.59
+   },
+   {
+    "pdb": "1bzz",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.59
+   },
+   {
+    "pdb": "7jy1",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.59
+   },
+   {
+    "pdb": "1bzz",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.59
+   },
+   {
+    "pdb": "7jy1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.59
+   },
+   {
+    "pdb": "1bz1",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.59
+   },
+   {
+    "pdb": "3nmm",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.6
+   },
+   {
+    "pdb": "6kau",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.6
+   },
+   {
+    "pdb": "3nmm",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.6
+   },
+   {
+    "pdb": "6kar",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.6
+   },
+   {
+    "pdb": "6kau",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.6
+   },
+   {
+    "pdb": "7jy0",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.63
+   },
+   {
+    "pdb": "7jy0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.63
+   },
+   {
+    "pdb": "6l5x",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.65
+   },
+   {
+    "pdb": "6l5x",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.65
+   },
+   {
+    "pdb": "6l5y",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.65
+   },
+   {
+    "pdb": "6l5y",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.65
+   },
+   {
+    "pdb": "6kas",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.65
+   },
+   {
+    "pdb": "6kas",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.65
+   },
+   {
+    "pdb": "4mqg",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.68
+   },
+   {
+    "pdb": "9bcj",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.691
+   },
+   {
+    "pdb": "1bbb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1bbb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "6bwp",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "6bwp",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "6kav",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "6kav",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1dxt",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1dxt",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1dxv",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1dxv",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "6kat",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "6kat",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1dxu",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1dxu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "2d60",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "2d60",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1j7y",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1j7y",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "4rol",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "4rol",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.7
+   },
+   {
+    "pdb": "1nqp",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.73
+   },
+   {
+    "pdb": "1nqp",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.73
+   },
+   {
+    "pdb": "1cbm",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "1cbm",
+    "chain": "C",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "1cbm",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "1cbm",
+    "chain": "A",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "4hhb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "4hhb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "3hhb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "3hhb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "2hhb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "2hhb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.74
+   },
+   {
+    "pdb": "8fdl",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.75
+   },
+   {
+    "pdb": "8fdl",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.75
+   },
+   {
+    "pdb": "5e6e",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.76
+   },
+   {
+    "pdb": "5ucu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.797
+   },
+   {
+    "pdb": "1cbl",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1cbl",
+    "chain": "C",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1cbl",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1cbl",
+    "chain": "A",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1c7d",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1c7d",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3ic0",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3ic0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1r1y",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1p",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1o",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1r1y",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1qi8",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1p",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1qi8",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3s65",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3qjb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3nl7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1sdl",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1sdl",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3qje",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3qje",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3s65",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1ye2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1gbu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "5ksi",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "5e83",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "5e83",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "7ud8",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "7ud8",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "7ud7",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "7ud7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1ye2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1gbu",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1c7c",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1c7c",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "3d7o",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1sdk",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1l",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1n",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1o",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1n",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2w6v",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2w6v",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1yvt",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1a3n",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1a01",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1a01",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1sdk",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1a3o",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1a3o",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1a3n",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1o1l",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1yvq",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1yvq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "5ksi",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "1c7b",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.803
+   },
+   {
+    "pdb": "1c7b",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.803
+   },
+   {
+    "pdb": "1y4v",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.84
+   },
+   {
+    "pdb": "1y4v",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.84
+   },
+   {
+    "pdb": "1g9v",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "5e29",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "5e29",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "3whm",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "1qxe",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "1qxe",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "5urc",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "1o1m",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "5urc",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "1g9v",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "3whm",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "6nq5",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "1o1m",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.85
+   },
+   {
+    "pdb": "5sw7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.851
+   },
+   {
+    "pdb": "1k0y",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.87
+   },
+   {
+    "pdb": "1kd2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.87
+   },
+   {
+    "pdb": "1kd2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.87
+   },
+   {
+    "pdb": "1k0y",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.87
+   },
+   {
+    "pdb": "8fdk",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.89
+   },
+   {
+    "pdb": "8fdk",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.89
+   },
+   {
+    "pdb": "1y83",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1y83",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1hbb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "6di4",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "6di4",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1y7d",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1cls",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1y7d",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1xz2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "6xdt",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1o1j",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1xz7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1xz7",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "4n8t",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1vwt",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1vwt",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "4rom",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1cls",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "3oo4",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "6xdt",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1buw",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1buw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "4rom",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1hbb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1o1j",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "1xz2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "4ni1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.9
+   },
+   {
+    "pdb": "8fdm",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "1xxt",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "1xxt",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "1y4g",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "1y4g",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "1rq3",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "1rq3",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "8fdm",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.91
+   },
+   {
+    "pdb": "4mqi",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.92
+   },
+   {
+    "pdb": "3wcp",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.94
+   },
+   {
+    "pdb": "3wcp",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.94
+   },
+   {
+    "pdb": "6bnr",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "6bnr",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "5u3i",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "3w4u",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "3w4u",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "3w4u",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "5u3i",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "1y7z",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.98
+   },
+   {
+    "pdb": "1y4p",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.98
+   },
+   {
+    "pdb": "1y7z",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.98
+   },
+   {
+    "pdb": "1y4p",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.98
+   },
+   {
+    "pdb": "1xy0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 1.99
+   },
+   {
+    "pdb": "1xy0",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 1.99
+   },
+   {
+    "pdb": "1a00",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1o1k",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1o1k",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "6hbw",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1gbv",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1y45",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1y45",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1j7w",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "7uf6",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1yih",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1gbv",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1y4f",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1y4f",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1xz4",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "6xe7",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3hxn",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3kmf",
+    "chain": "G",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3kmf",
+    "chain": "C",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1abw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3hxn",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1abw",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3p5q",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "6xe7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "4m4b",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1j7w",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1xz4",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1k1k",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "2hbe",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "6hbw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1a0z",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1a00",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "7uf7",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "7uf7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "7uf6",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1yih",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "6bwu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "1a0z",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3qjc",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.001
+   },
+   {
+    "pdb": "8vyl",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.02
+   },
+   {
+    "pdb": "8vyl",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.02
+   },
+   {
+    "pdb": "1y5j",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.03
+   },
+   {
+    "pdb": "1y5j",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.03
+   },
+   {
+    "pdb": "7uvb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "7uvb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "5ufj",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "5ufj",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "2hbs",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "2hbs",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "2hbs",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "2hbs",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "4m4a",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "4x0l",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.05
+   },
+   {
+    "pdb": "1yzi",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.07
+   },
+   {
+    "pdb": "1y2z",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.07
+   },
+   {
+    "pdb": "1y2z",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.07
+   },
+   {
+    "pdb": "3onz",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.087
+   },
+   {
+    "pdb": "1yhe",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hga",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hgc",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hgc",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hgb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hgb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "6fqf",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "6fqf",
+    "chain": "C",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "6fqf",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "6fqf",
+    "chain": "A",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hho",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y7c",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y7g",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y7c",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1gzx",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "2dxm",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hga",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "2hbc",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y7g",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y4b",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y0d",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y0d",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1dke",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1dke",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1y4b",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1gzx",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hba",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "8dov",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1m9p",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "8dov",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "8dov",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1hba",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "2dxm",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1yhe",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "8dov",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "6xd9",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1nej",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1m9p",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "6xd9",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1nej",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.1
+   },
+   {
+    "pdb": "1xzv",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1xz5",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1xz5",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1y4q",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1yev",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1y4q",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1rqa",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1yev",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1rps",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1rps",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1rq4",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1rqa",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1xzv",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1rq4",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.11
+   },
+   {
+    "pdb": "1yeu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.12
+   },
+   {
+    "pdb": "1yeu",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.12
+   },
+   {
+    "pdb": "1y35",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.12
+   },
+   {
+    "pdb": "1y35",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.12
+   },
+   {
+    "pdb": "1xye",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.13
+   },
+   {
+    "pdb": "1y31",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.13
+   },
+   {
+    "pdb": "1xye",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.13
+   },
+   {
+    "pdb": "1y31",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.13
+   },
+   {
+    "pdb": "1y85",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.13
+   },
+   {
+    "pdb": "1y85",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.13
+   },
+   {
+    "pdb": "1a0u",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1a0u",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1y5f",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1y5f",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1y0w",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1y0w",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1y0t",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "1y0t",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.14
+   },
+   {
+    "pdb": "5kdq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.15
+   },
+   {
+    "pdb": "5kdq",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.15
+   },
+   {
+    "pdb": "4ni0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.15
+   },
+   {
+    "pdb": "1r1x",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.15
+   },
+   {
+    "pdb": "7jjq",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.15
+   },
+   {
+    "pdb": "7jjq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.15
+   },
+   {
+    "pdb": "1y22",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.16
+   },
+   {
+    "pdb": "1y22",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.16
+   },
+   {
+    "pdb": "1xzu",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.16
+   },
+   {
+    "pdb": "1xzu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.16
+   },
+   {
+    "pdb": "1ljw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.16
+   },
+   {
+    "pdb": "1mko",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.18
+   },
+   {
+    "pdb": "1mko",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.18
+   },
+   {
+    "pdb": "8fdn",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "8fdn",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1j7s",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "3r5i",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "4mqc",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "3r5i",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1j7s",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1hdb",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1yh9",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1yh9",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "2hhe",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "2hbf",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "2hbd",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "2hhd",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "2hhe",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "2hhd",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "6hal",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "6hal",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1hdb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1y5k",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1y5k",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1aj9",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1yeo",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1yeo",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1y46",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1y0a",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1y4r",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1y4r",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1y46",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "1y0a",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.22
+   },
+   {
+    "pdb": "7jxz",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.23
+   },
+   {
+    "pdb": "7jxz",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.23
+   },
+   {
+    "pdb": "8wj0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.24
+   },
+   {
+    "pdb": "1qxd",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.25
+   },
+   {
+    "pdb": "1y09",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.25
+   },
+   {
+    "pdb": "1qxd",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.25
+   },
+   {
+    "pdb": "1y09",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.25
+   },
+   {
+    "pdb": "4fc3",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.26
+   },
+   {
+    "pdb": "8wj1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.27
+   },
+   {
+    "pdb": "6kye",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "6kye",
+    "chain": "L",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "6kye",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "6kye",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "6kye",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "6bb5",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "6kye",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.28
+   },
+   {
+    "pdb": "5ee4",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1hab",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "5ee4",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "2yrs",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "2yrs",
+    "chain": "O",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "5hy8",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "3b75",
+    "chain": "T",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "3b75",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "3b75",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "5hy8",
+    "chain": "T",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "5hy8",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "5hy8",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "5hy8",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "2yrs",
+    "chain": "K",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1hab",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "2yrs",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "3b75",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "3b75",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1bij",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1bij",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1y0c",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1y0c",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "1o1i",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "8egi",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "8egi",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.3
+   },
+   {
+    "pdb": "8wj2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.35
+   },
+   {
+    "pdb": "5x2s",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.39
+   },
+   {
+    "pdb": "5x2s",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.39
+   },
+   {
+    "pdb": "5x2s",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.39
+   },
+   {
+    "pdb": "1yff",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "1yff",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "1yie",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "1yie",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "1yff",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "3ic2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "5ksj",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "5ksj",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "3ic2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "1yff",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "7k4m",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ch4",
+    "chain": "C",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "7k4m",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ye0",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ch4",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ch4",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "7k4m",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ch4",
+    "chain": "A",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1b86",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1b86",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1rvw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "4mqh",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1gli",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "7k4m",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "7k4m",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ye0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1gli",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "4n7o",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.502
+   },
+   {
+    "pdb": "4n7o",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.502
+   },
+   {
+    "pdb": "4n7o",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.502
+   },
+   {
+    "pdb": "7aet",
+    "chain": "BBB",
+    "ccd": "HEM",
+    "resolution": 2.53
+   },
+   {
+    "pdb": "7aet",
+    "chain": "DDD",
+    "ccd": "HEM",
+    "resolution": 2.53
+   },
+   {
+    "pdb": "5x2u",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.53
+   },
+   {
+    "pdb": "5x2u",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.53
+   },
+   {
+    "pdb": "5x2u",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.53
+   },
+   {
+    "pdb": "7aeu",
+    "chain": "DDD",
+    "ccd": "HEM",
+    "resolution": 2.54
+   },
+   {
+    "pdb": "7aeu",
+    "chain": "BBB",
+    "ccd": "HEM",
+    "resolution": 2.54
+   },
+   {
+    "pdb": "4xs0",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.55
+   },
+   {
+    "pdb": "1lft",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1lfq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1nih",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1aby",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1aby",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1nih",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1hac",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1yhr",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1hac",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "1yhr",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.6
+   },
+   {
+    "pdb": "5x2t",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.64
+   },
+   {
+    "pdb": "5x2t",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.64
+   },
+   {
+    "pdb": "5x2t",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.64
+   },
+   {
+    "pdb": "1yg5",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1yg5",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1hco",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1lfl",
+    "chain": "S",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "5x2r",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "5x2r",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "2hco",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1lfl",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1lfl",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1lfl",
+    "chain": "Q",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "5x2r",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1ygf",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1ygf",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "1ygd",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.73
+   },
+   {
+    "pdb": "1ygd",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.73
+   },
+   {
+    "pdb": "1yeq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.75
+   },
+   {
+    "pdb": "7cue",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.75
+   },
+   {
+    "pdb": "7cue",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.75
+   },
+   {
+    "pdb": "1yeq",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.75
+   },
+   {
+    "pdb": "4n7n",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 2.754
+   },
+   {
+    "pdb": "4n7n",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.754
+   },
+   {
+    "pdb": "4n7n",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.754
+   },
+   {
+    "pdb": "4n7n",
+    "chain": "L",
+    "ccd": "HEM",
+    "resolution": 2.754
+   },
+   {
+    "pdb": "4n7n",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.754
+   },
+   {
+    "pdb": "4n7n",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.754
+   },
+   {
+    "pdb": "7aev",
+    "chain": "DDD",
+    "ccd": "HEM",
+    "resolution": 2.77
+   },
+   {
+    "pdb": "7aev",
+    "chain": "BBB",
+    "ccd": "HEM",
+    "resolution": 2.77
+   },
+   {
+    "pdb": "3d17",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "1yen",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "1yen",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "6nbc",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "6nbc",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "1lfv",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "3d17",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.8
+   },
+   {
+    "pdb": "4n7p",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.809
+   },
+   {
+    "pdb": "4n7p",
+    "chain": "J",
+    "ccd": "HEM",
+    "resolution": 2.809
+   },
+   {
+    "pdb": "4n7p",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 2.809
+   },
+   {
+    "pdb": "7pch",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.89
+   },
+   {
+    "pdb": "7pch",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.89
+   },
+   {
+    "pdb": "5hu6",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.9
+   },
+   {
+    "pdb": "6tb2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.9
+   },
+   {
+    "pdb": "1y8w",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.9
+   },
+   {
+    "pdb": "1y8w",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 2.9
+   },
+   {
+    "pdb": "8xmw",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 2.94
+   },
+   {
+    "pdb": "1cmy",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.0
+   },
+   {
+    "pdb": "1cmy",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.0
+   },
+   {
+    "pdb": "1hbs",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.0
+   },
+   {
+    "pdb": "1hbs",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 3.0
+   },
+   {
+    "pdb": "1hbs",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.0
+   },
+   {
+    "pdb": "1hbs",
+    "chain": "H",
+    "ccd": "HEM",
+    "resolution": 3.0
+   },
+   {
+    "pdb": "3szk",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.01
+   },
+   {
+    "pdb": "3szk",
+    "chain": "E",
+    "ccd": "HEM",
+    "resolution": 3.01
+   },
+   {
+    "pdb": "4wjg",
+    "chain": "Q",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "4wjg",
+    "chain": "V",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "4wjg",
+    "chain": "G",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "4wjg",
+    "chain": "L",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "4wjg",
+    "chain": "1",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "4wjg",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "3odq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "3odq",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "1lfz",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.1
+   },
+   {
+    "pdb": "8xmp",
+    "chain": "G",
+    "ccd": "HEM",
+    "resolution": 3.11
+   },
+   {
+    "pdb": "6nbd",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "5ni1",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "5ni1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "6nbd",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "5jdo",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "1jy7",
+    "chain": "Q",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "1jy7",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "5jdo",
+    "chain": "F",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "1jy7",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "1jy7",
+    "chain": "X",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "1jy7",
+    "chain": "V",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "1jy7",
+    "chain": "S",
+    "ccd": "HEM",
+    "resolution": 3.2
+   },
+   {
+    "pdb": "8xmq",
+    "chain": "G",
+    "ccd": "HEM",
+    "resolution": 3.21
+   },
+   {
+    "pdb": "1ydz",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.3
+   },
+   {
+    "pdb": "1lfy",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.3
+   },
+   {
+    "pdb": "1ydz",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.3
+   },
+   {
+    "pdb": "7xgy",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.5
+   },
+   {
+    "pdb": "7xgy",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.5
+   },
+   {
+    "pdb": "7vde",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.6
+   },
+   {
+    "pdb": "7vde",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.6
+   },
+   {
+    "pdb": "7pcq",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.62
+   },
+   {
+    "pdb": "7pcq",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 3.62
+   },
+   {
+    "pdb": "9fhb",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 3.87
+   },
+   {
+    "pdb": "4ij2",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 4.24
+   },
+   {
+    "pdb": "4ij2",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 4.24
+   },
+   {
+    "pdb": "9fmu",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 4.46
+   },
+   {
+    "pdb": "1ye1",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 4.5
+   },
+   {
+    "pdb": "1ye1",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 4.5
+   },
+   {
+    "pdb": "9fno",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 5.2
+   },
+   {
+    "pdb": "7pcf",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 5.82
+   },
+   {
+    "pdb": "2h35",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 99.0
+   },
+   {
+    "pdb": "2h35",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 99.0
+   },
+   {
+    "pdb": "2m6z",
+    "chain": "B",
+    "ccd": "HEM",
+    "resolution": 99.0
+   },
+   {
+    "pdb": "2m6z",
+    "chain": "D",
+    "ccd": "HEM",
+    "resolution": 99.0
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "1a00",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1a01",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1a0u",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1a0z",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1a3n",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1a3o",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1abw",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1aby",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1aj9",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1b86",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1b86",
+    "chain": "B",
+    "ccd": "DG2",
+    "ligand_class": "carbohydrate",
+    "n_res": 2,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1bab",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1bbb",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1bij",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1buw",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1buw",
+    "chain": "B",
+    "ccd": "NO",
+    "ligand_class": "other",
+    "n_res": 2,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1bz0",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1bz1",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1bzz",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1c7b",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1c7c",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1c7d",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1cbl",
+    "chain": "A",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 14,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1cbm",
+    "chain": "A",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1ch4",
+    "chain": "A",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1cls",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1cls",
+    "chain": "D",
+    "ccd": "DEC",
+    "ligand_class": "lipid",
+    "n_res": 2,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1cmy",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1coh",
+    "chain": "B",
+    "ccd": "COH",
+    "ligand_class": "other",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1dke",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1dxt",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1dxu",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1dxv",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1fn3",
+    "chain": "B",
+    "ccd": "HNI",
+    "ligand_class": "other",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1g9v",
+    "chain": "B",
+    "ccd": "RQ3",
+    "ligand_class": "other",
+    "n_res": 3,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1g9v",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1gbu",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1gbv",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1gli",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1gzx",
+    "chain": "B",
+    "ccd": "HEM",
+    "ligand_class": "heme",
+    "n_res": 14,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [
+   {
+    "pdb": "2w72",
+    "chain": "B",
+    "mutated_contacts": [
+     "TYR29",
+     "GLN64"
+    ]
+   },
+   {
+    "pdb": "2w72",
+    "chain": "D",
+    "mutated_contacts": [
+     "TYR29",
+     "GLN64"
+    ]
+   }
+  ],
+  "complex": {
+   "pdb": "1ird",
+   "chain": "B",
+   "ccd": "HEM",
+   "resolution": 1.25,
+   "source": "own",
+   "lig_chain": "B",
+   "lig_resnum": 347,
+   "chain_to_uniprot_identity": 1.0,
+   "n_contacts": 20,
+   "frac_contacts_in_site": 1.0,
+   "frac_site_contacting": 0.5
+  }
+ }
+}

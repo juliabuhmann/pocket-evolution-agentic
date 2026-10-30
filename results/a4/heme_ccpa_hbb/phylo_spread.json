@@ -1,0 +1,80 @@
+{
+ "case": "heme_ccpa_hbb",
+ "n_atlas_species": 46,
+ "event_n_site_pairs": 79,
+ "event_n_proteins": 28,
+ "event_n_species": 10,
+ "side_a": {
+  "acc": "P14532",
+  "site": "P14532_S1",
+  "n_orthologs": 5,
+  "n_species_with_ortholog": 5,
+  "n_species_site_equivalent": 5,
+  "frac_orthologs_equivalent": 1.0,
+  "deepest_equivalent_split": "domain",
+  "equivalent_by_split": {
+   "order": 2,
+   "class": 1,
+   "phylum": 1,
+   "domain": 1
+  },
+  "orthologs_by_split": {
+   "order": 2,
+   "class": 1,
+   "phylum": 1,
+   "domain": 1
+  },
+  "a3_independent_origin": {
+   "row": {
+    "P14532": 1080779
+   },
+   "n_deep_orthologs": {
+    "P14532": 2
+   },
+   "n_tried": {
+    "P14532": 1
+   },
+   "best_jaccard": {
+    "P14532": 0.375
+   },
+   "best_partner": {
+    "P14532": "A0A077ZGY3"
+   },
+   "best_partner_split": {
+    "P14532": "domain"
+   },
+   "equivalent_deep": {
+    "P14532": true
+   }
+  }
+ },
+ "side_b": {
+  "acc": "P68871",
+  "site": "P68871_S1",
+  "n_orthologs": 104,
+  "n_species_with_ortholog": 24,
+  "n_species_site_equivalent": 7,
+  "frac_orthologs_equivalent": 0.19230769230769232,
+  "deepest_equivalent_split": "domain",
+  "equivalent_by_split": {
+   "order": 2,
+   "kingdom": 4,
+   "domain": 1
+  },
+  "orthologs_by_split": {
+   "order": 2,
+   "phylum": 1,
+   "kingdom": 9,
+   "domain": 12
+  },
+  "a3_independent_origin": {
+   "row": 1140659,
+   "n_deep_orthologs": 5,
+   "n_tried": 5,
+   "best_jaccard": 0.18867924528301888,
+   "best_partner": "A0A0H3GQV1",
+   "best_partner_split": "domain",
+   "equivalent_deep": false
+  }
+ }
+}

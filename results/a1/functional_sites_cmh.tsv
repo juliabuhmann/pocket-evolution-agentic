@@ -1,0 +1,2 @@
+comparison	n_bins_used	n_sites_1	n_sites_0	MH_OR	MH_OR_boot_lo	MH_OR_boot_hi	MH_OR_asym_lo	MH_OR_asym_hi	CMH_chi2	CMH_p	std_rate_diff	std_rate_diff_lo	std_rate_diff_hi	boot_frac_OR_le_1
+experimental-ligand vs unlabelled sites (1:1 orthologs)	9	20022	1948795	2.169470749533165	2.0272408176302004	2.318907835245034	2.10643134346184	2.234396742950505	2835.369906206669	0.0	0.1895040754017134	0.1719839143987109	0.2061754973885974	0.0

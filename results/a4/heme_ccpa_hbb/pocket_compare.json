@@ -1,0 +1,137 @@
+{
+ "case": "heme_ccpa_hbb",
+ "side_a": {
+  "acc": "P14532",
+  "site": "P14532_S1",
+  "site_chem": {
+   "hydrophobic": 0.5,
+   "aromatic": 0.21875,
+   "polar": 0.0625,
+   "positive": 0.0625,
+   "negative": 0.0,
+   "His": 0.0625,
+   "Gly/Pro": 0.09375
+  },
+  "site_composition": "AAAACCFFFFFGGHHIKLLLLLLMPQRSVVWY",
+  "contact_chem": {
+   "hydrophobic": 0.5357142857142857,
+   "aromatic": 0.25,
+   "polar": 0.03571428571428571,
+   "positive": 0.03571428571428571,
+   "negative": 0.0,
+   "His": 0.07142857142857142,
+   "Gly/Pro": 0.07142857142857142
+  },
+  "n_contacts": 28
+ },
+ "side_b": {
+  "acc": "P68871",
+  "site": "P68871_S1",
+  "site_chem": {
+   "hydrophobic": 0.475,
+   "aromatic": 0.15,
+   "polar": 0.15,
+   "positive": 0.05,
+   "negative": 0.025,
+   "His": 0.05,
+   "Gly/Pro": 0.1
+  },
+  "site_composition": "AAAAAEFFFFFFGGGHHKLLLLLLLLLLNNNPQRSTVVVV",
+  "contact_chem": {
+   "hydrophobic": 0.5,
+   "aromatic": 0.25,
+   "polar": 0.1,
+   "positive": 0.05,
+   "negative": 0.0,
+   "His": 0.1,
+   "Gly/Pro": 0.0
+  },
+  "n_contacts": 20
+ },
+ "metal_first_shell": [
+  {
+   "side": "a",
+   "ion": "HEC402:FE",
+   "ligands": [
+    "H224:NE2",
+    "M298:SD"
+   ],
+   "in_site": [
+    true,
+    true
+   ],
+   "coord": [
+    34.290000915527344,
+    -10.640000343322754,
+    27.09000015258789
+   ]
+  },
+  {
+   "side": "b",
+   "ion": "HEM347:FE",
+   "ligands": [
+    "H93:NE2"
+   ],
+   "in_site": [
+    true
+   ],
+   "coord": [
+    9.859999656677246,
+    34.59000015258789,
+    -0.20000000298023224
+   ]
+  }
+ ],
+ "ligand_superposition": {
+  "n_common_atoms": 25,
+  "rmsd": 0.2,
+  "atoms_used": "HEC core subset"
+ },
+ "superposition_pairs": [
+  {
+   "res_a": "A270",
+   "res_b": "F43",
+   "dist": 2.54
+  },
+  {
+   "res_a": "A271",
+   "res_b": "H64",
+   "dist": 2.24
+  },
+  {
+   "res_a": "A294",
+   "res_b": "L89",
+   "dist": 2.22
+  },
+  {
+   "res_a": "V295",
+   "res_b": "F86",
+   "dist": 0.62
+  },
+  {
+   "res_a": "M298",
+   "res_b": "H93",
+   "dist": 0.22
+  },
+  {
+   "res_a": "G299",
+   "res_b": "L142",
+   "dist": 1.64
+  },
+  {
+   "res_a": "L303",
+   "res_b": "F104",
+   "dist": 2.92
+  },
+  {
+   "res_a": "L307",
+   "res_b": "V138",
+   "dist": 2.29
+  },
+  {
+   "res_a": "L319",
+   "res_b": "A71",
+   "dist": 2.18
+  }
+ ]
+}

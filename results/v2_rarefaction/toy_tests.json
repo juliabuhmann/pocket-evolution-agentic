@@ -1,0 +1,41 @@
+{
+  "first_in_subset_matches_bruteforce": {
+    "passed": true,
+    "reps": 20,
+    "n_missing_seen": 33
+  },
+  "planted_first_in_subset": {
+    "passed": true,
+    "q": [
+      0,
+      2,
+      3
+    ],
+    "pos": [
+      1,
+      -1,
+      -1
+    ]
+  },
+  "full_set_is_column0": {
+    "passed": true
+  },
+  "constrained_subsets_respect_minimum": {
+    "passed": true,
+    "n": 50
+  },
+  "singleton_domain_not_forced": {
+    "passed": true
+  },
+  "full_k_single_set": {
+    "passed": true
+  },
+  "infeasible_raises": {
+    "passed": true
+  },
+  "loglinear_planted": {
+    "passed": true,
+    "a": 0.40000000000000013,
+    "b": -0.05000000000000004
+  }
+}

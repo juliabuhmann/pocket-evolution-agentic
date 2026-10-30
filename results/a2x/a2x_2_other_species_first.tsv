@@ -1,0 +1,2 @@
+set	n	ortholog	paralog_same_species	paralog_between_species	remote_homolog	same_fold_unclear	unrelated	undetermined	homologous	strict_hom
+first other-species partner in top-10	1775393	0.1687	0	0.09488	0.04343	0.008082	0.5362	0.1487	0.3151	0.307

@@ -1,0 +1,148 @@
+{
+ "case": "fad_ckx7_daua",
+ "event": "C3.50.50.60|F294|FAD/FMN",
+ "side_a": {
+  "acc": "Q9FUJ1",
+  "site": "Q9FUJ1_S1",
+  "gene": "CKX7",
+  "panther": [
+   "PTHR13878"
+  ],
+  "pfam": [
+   "PF01565",
+   "PF09265"
+  ],
+  "pfam_clan": [
+   "CL0077",
+   "CL0277"
+  ],
+  "supfam": [
+   "SSF55103",
+   "SSF56176"
+  ],
+  "gene3d": [
+   "3.30.43.10",
+   "3.30.465.10",
+   "3.40.462.10"
+  ],
+  "ecod_h_good": [
+   "217.1",
+   "304.6"
+  ],
+  "ecod_t_good": [
+   "217.1.1",
+   "304.6.1"
+  ],
+  "afdb_cluster": [
+   "A0A0D2H507"
+  ],
+  "eggnog_cog": [
+   "KOG1231"
+  ],
+  "pocket_domain": "multi/none",
+  "pocket_domain_frac": 0.4782608695652174,
+  "pocket_cath": "multi/none",
+  "pocket_cath_level": null,
+  "root_family": 294,
+  "root_family_size": 6354,
+  "root_hog": "HOG0030537",
+  "pocket_domain_ranges": []
+ },
+ "side_b": {
+  "acc": "Q9HXE3",
+  "site": "Q9HXE3_S1",
+  "gene": "dauA",
+  "panther": [
+   "PTHR13847"
+  ],
+  "pfam": [
+   "PF01266"
+  ],
+  "pfam_clan": [
+   "CL0063"
+  ],
+  "supfam": [
+   "SSF51905"
+  ],
+  "gene3d": [
+   "3.30.9.10",
+   "3.50.50.60"
+  ],
+  "ecod_h_good": [
+   "2003.1",
+   "244.1"
+  ],
+  "ecod_t_good": [
+   "2003.1.2",
+   "244.1.1"
+  ],
+  "afdb_cluster": [
+   "F2R4B3"
+  ],
+  "eggnog_cog": [],
+  "pocket_domain": "AF-Q9HXE3-F1-model_v4_TED01",
+  "pocket_domain_frac": 0.8,
+  "pocket_cath": "3.50.50.60",
+  "pocket_cath_level": "H",
+  "root_family": 66,
+  "root_family_size": 4875,
+  "root_hog": "HOG0035439",
+  "pocket_domain_ranges": [
+   [
+    3,
+    70
+   ],
+   [
+    147,
+    217
+   ],
+   [
+    311,
+    374
+   ]
+  ]
+ },
+ "usalign_full": {
+  "tm_norm_a": 0.2308,
+  "tm_norm_b": 0.2989,
+  "rmsd": 6.36,
+  "seqid_ali": 0.063,
+  "len_a": 524,
+  "len_b": 375,
+  "len_ali": 175
+ },
+ "foldseek_full": [
+  {
+   "q": "Q9FUJ1",
+   "t": "Q9HXE3",
+   "evalue": 0.4866,
+   "bits": 8.0,
+   "alntm": 0.1817,
+   "qtm": 0.05132,
+   "ttm": 0.06356,
+   "prob": 0.0
+  },
+  {
+   "q": "Q9HXE3",
+   "t": "Q9FUJ1",
+   "evalue": 0.3684,
+   "bits": 9.0,
+   "alntm": 0.1817,
+   "qtm": 0.06356,
+   "ttm": 0.05132,
+   "prob": 0.0
+  }
+ ],
+ "shared_labels": {
+  "panther": [],
+  "pfam": [],
+  "pfam_clan": [],
+  "supfam": [],
+  "gene3d": [],
+  "ecod_h_good": [],
+  "ecod_t_good": [],
+  "afdb_cluster": [],
+  "eggnog_cog": []
+ },
+ "same_root_family": false
+}

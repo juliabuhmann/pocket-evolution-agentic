@@ -1,0 +1,25 @@
+{
+  "tau": 0.7825921432972025,
+  "ribosomal_rule": {
+    "n_by_name": 5615,
+    "n_by_pfam_only": 301,
+    "n_ribosomal_proteins": 5916,
+    "n_ribo_pfam_families": 122,
+    "labelled_sites_ribosomal": 1121
+  },
+  "n_queries": 8743,
+  "partners_per_query_min": 0,
+  "partners_per_query_median": 300.0,
+  "all_sites_queries_lt_min_partners": 41,
+  "all_sites_queries_lt_min_partners_with_unrelated_labelled_nn": 0,
+  "all_sites_min_partners_where_used_any_nongeneric_with_ribosomal": 300,
+  "all_sites_min_partners_where_used_any_nongeneric_without_ribosomal": 230,
+  "all_sites_min_partners_where_used_small_molecule_with_ribosomal": 300,
+  "all_sites_min_partners_where_used_small_molecule_without_ribosomal": 243,
+  "labelled_only_queries_lt_min_partners": 41,
+  "labelled_only_queries_lt_min_partners_with_unrelated_labelled_nn": 0,
+  "labelled_only_min_partners_where_used_any_nongeneric_with_ribosomal": 300,
+  "labelled_only_min_partners_where_used_any_nongeneric_without_ribosomal": 210,
+  "labelled_only_min_partners_where_used_small_molecule_with_ribosomal": 300,
+  "labelled_only_min_partners_where_used_small_molecule_without_ribosomal": 210
+}

@@ -1,0 +1,13 @@
+metric	value
+n_sites	2500
+n_sites_fragment_gt1	513
+n_residue_checks	43263
+model_vs_v6_mismatch_all	0/43263 (0.0000%)
+model_vs_v6_mismatch_fragment_gt1	0/11803 (0.0000%)
+model_vs_uniprot_mismatch_all	2012/43263 (4.6506%)
+model_vs_uniprot_mismatch_fragment_gt1	0/11803 (0.0000%)
+model_vs_uniprot_mismatch_where_uniprot_seq_equal_v6	0/41112 (0.0000%)
+frac_checked_residues_in_proteins_with_uniprot_seq_ne_v6	0.0497
+residue_missing_in_model	0
+site_union_equals_member_residues_frac	1.0000
+seed	0

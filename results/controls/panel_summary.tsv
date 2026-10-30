@@ -1,0 +1,43 @@
+control	role	site	group	n_proteins	n_species	n_with_pdb	human	S_cerevisiae	E_coli_K12	A_thaliana	M_jannaschii	n_ambiguous	all_groups_present
+ATP_folds	ligand_set	intra	ASKHA_HSP70	482	45	25	HSPA13,HSPA14,HSPA1A,HSPA1B,HSPA1L,HSPA2	ECM10,KAR2,LHS1,SSA1,SSA2,SSA3	dnaK,hscA,hscC,yegD	BIP1,BIP2,BIP3,HSP70-1,HSP70-10,HSP70-14		2.0	True
+ATP_folds	ligand_set	intra	GHKL	881	46	97	BCKDK,HSP90AA1,HSP90AA2P,HSP90AB1,HSP90B1,MLH1	HSC82,HSP82,MLH1,MLH2,MLH3,PKP1	arcB,atoS,baeS,barA,basS,cheA	AHK1,AHK2,AHK3,AHK4,AHK5,CKI1	top6B	2.0	True
+ATP_folds	ligand_set	intra	classII_aaRS	253	46	17	DARS1,DARS2,KARS1,NARS1,NARS2	DED81,DPS1,KRS1,MSD1,MSK1,SLM5	asnS,aspS,epmA,lysS,lysU	IBI1,OVA5,SYNC1,SYNC2,SYNC3,SYNO	aspS	2.0	True
+ATP_folds	ligand_set	intra	protein_kinase	12070	38	613	AAK1,AATK,ABL1,ABL2,ACVR1,ACVR1B	AKL1,ARK1,ATG1,BCK1,BUB1,CAK1		ACR4,AFC1,AFC2,AFC3,AGC1-5,AGC1-7		2.0	True
+FAD_folds	ligand_set	intra	GR_family	610	46	43	AIFM1,AIFM2,AIFM3,DLD,DPYD,GSR	AIF1,GLR1,GLT1,IRC15,LPD1,NDE1	aegA,ahpF,fadH,gltD,gor,hcaD	EMB2360,GLT1,LPD1,LPD2,MDAR1,MDAR2	nan,trxR	0.0	True
+FAD_folds	ligand_set	intra	PCMH	485	43	13	AGPS,D2HGDH,DHCR24,LDHD	ALO1,DLD1,DLD2,DLD3	dld,glcD,glcE,murB,ydiJ,ygcU	CKX1,CKX2,CKX3,CKX4,CKX5,CKX6		0.0	True
+FAD_folds	ligand_set	intra	acylCoA_DH	427	39	24	ACAD10,ACAD11,ACAD8,ACAD9,ACADL,ACADM	POX1	aidB,caiA,fadE,ydiO	ACX1,ACX2,ACX3,ACX3.2,ACX4,IBR3		0.0	True
+FBA_classI_vs_classII	trap	intra	classI	73	24	7	ALDOA,ALDOB,ALDOC			FBA1,FBA2,FBA3,FBA4,FBA5,FBA6		0.0	True
+FBA_classI_vs_classII	trap	intra	classII	31	24	6		FBA1	fbaA			0.0	True
+IPP_isomerase_typeI_vs_typeII	negative	intra	typeII_TIM_FMN	8	7	0					fni	0.0	True
+IPP_isomerase_typeI_vs_typeII	negative	intra	typeI_Nudix	42	32	4	IDI1,IDI2	IDI1	idi	IPP1,IPP2		0.0	True
+LysRS_classI_vs_classII	positive	intra	classI	1	1	0					lysS	0.0	True
+LysRS_classI_vs_classII	positive	intra	classII	65	44	6	KARS1	KRS1,MSK1	lysS,lysU	OVA5,nan		0.0	True
+NADPH_Rossmann_vs_AKR	ligand_set	intra	AKR	538	42	35	AKR1A1,AKR1B1,AKR1B10,AKR1B15,AKR1C1,AKR1C2	AAD10,AAD14,AAD15,AAD16,AAD3,AAD4	dkgA,dkgB,gpr,pdxI,tas,yajO	AGD2,AKR4C10,AKR4C11,AKR4C8,AKR4C9,KAB1		0.0	True
+NADPH_Rossmann_vs_AKR	ligand_set	intra	SDR	2342	45	86	BDH1,BDH2,CBR1,CBR3,CBR4,DCXR	AYR1,ENV9,ERG27,FOX2,IFA38,IRC24	bdcA,entA,fabG,fabI,folM,hcaB	ABA2,ChlADR1,ChlADR2,FEY,HSD1,HSD2		0.0	True
+ODC_foldIII_vs_foldI	positive	partial	foldIII_eukaryotic	24	22	3	ODC1	SPE1				0.0	True
+ODC_foldIII_vs_foldI	positive	partial	foldI_bacterial	7	5	0			speC,speF			0.0	True
+PBP_typeI_vs_typeII	trap	intra	typeI	147	13	16			alsB,araF,ascG,cra,cytR,ebgR			0.0	True
+PBP_typeI_vs_typeII	trap	intra	typeII	225	23	39			argT,artI,artJ,evgS,glnH,gltI		pstS	0.0	True
+PGM_dependent_vs_independent	negative	intra	dPGM	53	28	7	BPGM,PGAM1,PGAM2,PGAM4	GPM1,GPM2,GPM3	gpmA	gpmA1,gpmA2		0.0	True
+PGM_dependent_vs_independent	negative	intra	iPGM	38	28	3			gpmI	PGM1,PGM2	apgM1,apgM2	0.0	True
+PK_vs_ATPgrasp	trap	intra	ATP_grasp	326	46	32	ACACA,ACACB,CAD,CPS1,MCCC1,PC	ACC1,ADE2,CPA2,DUR1,2,HFA1,PYC1	accC,carB,ddlA,ddlB,purK,purT	ACC1,ACC2,CAC2,CARB,MCCA,nan	carB1,carB2,cofF,mfnD,mptN,nan	0.0	True
+PK_vs_ATPgrasp	trap	intra	protein_kinase	12072	38	613	AAK1,AATK,ABL1,ABL2,ACVR1,ACVR1B	AKL1,ARK1,ATG1,BCK1,BUB1,CAK1		ACR4,AFC1,AFC2,AFC3,AGC1-5,AGC1-7		0.0	True
+PK_vs_PI3K_PI4K	trap	intra	PI3K_PI4K	322	31	26	ATM,ATR,MTOR,PI4K2A,PI4K2B,PI4KA	LSB6,MEC1,PIK1,STT4,TOR1,TOR2		PI4KA1,PI4KA2,PI4KB1,PI4KB2,PI4KG1,PI4KG2		0.0	True
+PK_vs_PI3K_PI4K	trap	intra	protein_kinase	12072	38	613	AAK1,AATK,ABL1,ABL2,ACVR1,ACVR1B	AKL1,ARK1,ATG1,BCK1,BUB1,CAK1		ACR4,AFC1,AFC2,AFC3,AGC1-5,AGC1-7		0.0	True
+PLP_aminotransferase_foldI_vs_foldIV	positive	partial	foldI	271	46	34	AADAT,GOT1,GOT1L1,GOT2,GPT,GPT2	AAT1,AAT2,ALT1,ARO8,ARO9,BNA3	alaA,alaC,aspC,avtA,hisC,tyrB	ACS10,ACS12,ALAAT1,ALAAT2,ALD1,ASP1	dapL,hisC,mfnC,nan	0.0	True
+PLP_aminotransferase_foldI_vs_foldIV	positive	partial	foldIV	78	42	6	BCAT1,BCAT2	BAT1,BAT2	ilvE	BCAT1,BCAT2,BCAT3,BCAT4,BCAT5,BCAT6	ilvE	0.0	True
+SAM_folds	ligand_set	intra	RFM_classI_MTase	948	46	40	ALKBH8,AS3MT,BUD23,COMT,COMTD1,CSKMT	ABP140,BUD23,CRG1,EFM4,ERG6,TMT1	bioC,cmoA,cmoM,rlmA,tam,yafE	AR401,CCOAOMT1,COQ3,CPUORF47,EFD,HEN1	nan	1.0	True
+SAM_folds	ligand_set	intra	SET	747	32	48	ASH1L,EHMT1,EHMT2,EZH1,EZH2,KMT2A	RKM4,SET1,SET2,SET3,SET4,SET5		ASHH1,ASHH2,ASHH3,ASHH4,ASHR1,ASHR2		1.0	True
+SAM_folds	ligand_set	intra	SPOUT	156	44	17	MRM1,MRM3,TARBP1	MRM1,TRM3	lasT,rlmB,trmD,trmH,trmJ,trmL	TRM3,nan	trmJ	1.0	True
+SAM_folds	ligand_set	intra	radical_SAM	423	46	13	CDK5RAP1,CDKAL1,ELP3,LIAS,MOCS1,RSAD1	BIO2,ELP3,LIP5,TYW1	aslB,bioB,epmB,hemN,hemW,lipA	ATHEMN1,BIO2,CNX2,HAG3,LIP1,LIP1P	bioB,cofG,cofH,hcgA,moaA,nan	1.0	True
+SOD_CuZn_vs_FeMn	positive	partial	CuZn	72	34	11	SOD1,SOD3	SOD1	sodC	CSD1,CSD2,CSD3		0.0	True
+SOD_CuZn_vs_FeMn	positive	partial	FeMn	86	41	18	SOD2	SOD2	sodA,sodB	FSD1,FSD2,FSD3,MSD1,MSD2		0.0	True
+aaRS_classI_vs_classII	positive	intra	classI	738	46	52	CARS1,CARS2,EARS2,IARS1,IARS2,LARS1	CDC60,GLN4,GUS1,ILS1,ISM1,MES1	argS,cysS,glnS,gltX,gluQ,ileS	EMB1027,EMB2247,EMB2369,EMB2768,OVA1,OVA2	argS,gltX,ileS,leuS,lysS,metG	6.0	True
+aaRS_classI_vs_classII	positive	intra	classII	735	46	55	AARS1,AARS2,DARS1,DARS2,FARS2,FARSA	AIM10,ALA1,DED81,DIA4,DPS1,FRS1	alaS,asnS,aspS,glyQ,hisS,lysS	ALATS,EDD1,EMB2761,EMB86,IBI1,OVA5	alaS,aspS,glyS,hisS,pheS,pheT	6.0	True
+catalase_vs_KatG	positive	intra	catalase_peroxidase_KatG	11	9	2			katG			0.0	True
+catalase_vs_KatG	positive	intra	monofunctional_catalase	67	33	5	CAT	CTA1,CTT1	katE	CAT1,CAT2,CAT3		0.0	True
+heme_folds	ligand_set	intra	P450	2402	35	49	CYP11A1,CYP11B1,CYP11B2,CYP17A1,CYP19A1,CYP1A1	DIT2,ERG11,ERG5		ADTO1,CYP51G1,CYP702A2,CYP702A3,CYP702A5,CYP702A6		0.0	True
+heme_folds	ligand_set	intra	catalase	74	33	5	CAT	CTA1,CTT1	katE	CAT1,CAT2,CAT3		0.0	True
+heme_folds	ligand_set	intra	cyt_b5	437	32	15	CYB5A,CYB5B,CYB5D1,CYB5D2,CYB5R4,FA2H	CYB2,CYB5,DAP1,IRC21,OLE1,SCS7		CB5-A,CB5LP,CYTB5-B,CYTB5-C,CYTB5-D,CYTB5-E		0.0	True
+heme_folds	ligand_set	intra	globin	182	34	26	CYGB,HBA1; HBA2,HBB,HBD,HBE1,HBG1	YHB1,nan	hmp	AHB1,AHB2		0.0	True
+heme_folds	ligand_set	intra	peroxidase	561	20	6		CCP1	katG	APX1,APX2,APX3,APX5,APX6,APXS		0.0	True

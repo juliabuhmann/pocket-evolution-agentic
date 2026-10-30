@@ -1,0 +1,5 @@
+label_tier	macromolecular	site_pairs	protein_pairs	events_prereg	events_conservative	events_independent_origin	events_independent_origin_conservative
+experimental	False	978	936	430	119	229.0	70.0
+experimental	True	10390	8581	3295	374	2039.0	214.0
+inferred_on_at_least_one_side	False	87031	77220	4557	337		
+inferred_on_at_least_one_side	True	206	195	117	45		

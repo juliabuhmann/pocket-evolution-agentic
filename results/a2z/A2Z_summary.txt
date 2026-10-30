@@ -1,0 +1,40 @@
+A2Z - undetermined top-1 NN pairs: reasons and pairwise Foldseek bounds. EXPLORATORY (post hoc, not pre-registered).
+Script: scripts/a2z/01_undetermined_nn.py (log logs/a2z/01_undetermined_nn.log). Not independently verified.
+Input: data/large/a2/fallback/nn_pairs.npz (A2 fallback classifier). Engine/settings as nn_foldseek_check:
+foldseek_pairs.py, 3Di+AA, both directions, all fragments, whole chains, hit = E < 1e-3; 40 threads, 104 s.
+
+1. Why undetermined (top-1; undetermined_reasons.tsv). 250,873 / 1,781,400 sites (0.1408; family-weighted 0.4560).
+   No pair has a protein missing from Ancestra: all are different-Ancestra-family pairs that fail the PREREG
+   item-16 / A.6 'unrelated' eligibility (all proteins are in the Foldseek DB). Rule order as in classify.py:
+     reason            sites     share(all)  fw share(all)  protein pairs  Foldseek hit rate (pairs)
+     no_uniprot_row    125,508   0.0705      0.0801         113,589        1.01 %
+     no_pfam_or_cath   125,365   0.0704      0.3759         112,292        0.13 %
+   (no_uniprot_row = >=1 protein with has_uniprot_annot False; 28,266 of 453,269 atlas proteins lack a row.)
+   Failing side: query only 118,506 sites, neighbour only 119,628, both 12,739.
+2. Which proteomes (undetermined_proteomes.tsv). Highest undetermined rate by query proteome: DANRE 29.7 %,
+   MAIZE 22.7 %, PLAF7 18.9 %, TRYB2 18.3 %, DROME 18.2 %, LEIIN 18.2 %; HUMAN 7.0 %, MOUSE 7.8 %.
+   Failing proteins (site sides, n = 263,612): DANRE 20 %, MAIZE 15 %, SOYBN 7 %, RAT 5 %, ORYSJ 5 %, ARATH 4 %.
+3. Why the family-weighted share is 46 %: undetermined query sites sit in small root families. 7,517 undetermined
+   sites are the only site of their family (weight 1); they give 36 % of the undetermined family weight.
+   'no_pfam_or_cath' dominates the weighted view (0.376 of 0.456).
+
+4. Pairwise Foldseek on ALL 225,881 unique undetermined protein pairs (all aligned):
+   1,289 hits = 0.57 % of pairs (0.58 % site-weighted; median hit E 1.6e-7).
+   For comparison (nn_foldseek_check): unrelated 0.051 %, same_fold_unclear 0.33 %, remote_homolog 34.7 %.
+
+5. Bounds on the NN view (nn_bounds.tsv). homologous = ortholog + paralogs + remote homolog; same_fold_unclear
+   (0.8 % raw / 1.7 % fw) is left out of both.
+                                          top-1 raw         top-1 family-weighted
+     homologous (A2)                      34.48 %           6.97 %
+     + undetermined with Foldseek hit     +0.08 pp -> 34.56 %   +0.09 pp -> 7.06 %
+     unrelated (A2)                       50.67 %           45.71 %
+     + undetermined without hit           +14.00 pp -> 64.67 %  +45.51 pp -> 91.22 %
+     ceiling if every undetermined pair were homologous: 48.6 % raw / 52.6 % fw.
+6. Reading. Structure search barely moves the homologous share (+0.08 pp). The non-hits are 'no detectable
+   homology', not proven unrelated: whole-chain Foldseek confirms only 35 % of annotated remote homolog NN pairs
+   (12 % of random remote pairs), so these pairs remain annotation-poor rather than resolved. A rough guess
+   (assumes the NN remote homolog detection rate applies here): 0.57 % / 0.35, so about 1.6 % of undetermined pairs
+   are hidden remote homologs. That would add about 0.2 pp raw.
+   Defensible range for the homologous share: 34.6 % (structure-confirmed) to 48.6 % (ceiling).
+   The family-weighted view stays dominated by annotation-poor small families.
+Files: undetermined_reasons.tsv, undetermined_proteomes.tsv, nn_bounds.tsv, undetermined_pairs.tsv.gz, meta.json; Foldseek: data/large/a2z/.

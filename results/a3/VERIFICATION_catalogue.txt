@@ -1,0 +1,30 @@
+Independent verification of A3 catalogue counts (2026-10-29; verifier did not read producer code).
+Scripts: scripts/verification_independent/verify_a.py, lineage.py, lineage2.py (uncommitted). Input: catalogue_pairs_experimental.tsv
+(11,368 site pairs), sites/site_domains/site_labels/homology_labels/hog_table parquets, fp16.npy, catalogue_exp_io.parquet.
+
+Unit rule re-derived: side = "C"+pocket_cath if pocket_cath_level == H (superfamily) else "F"+Ancestra root_family;
+event = sorted(side_a, side_b) | ligand_class. Matches cluster_a/cluster_b and event column for 100% of rows.
+
+Per-pair checks (all 11,368 rows):
+  cos recomputed from fp16 rep_row: max |diff| 3e-7; min cos 0.78260 >= tau 0.78259; 0 below tau        PASS
+  ligand_class present in lig_classes_exp of BOTH sites; 0 'other'; macromolecular == {nucleic_acid,peptide}  PASS
+  same protein 0; same Ancestra root family 0; same CATH-superfamily unit 0                              PASS
+  all foldseek_checked; 0 with Foldseek E < 1e-3 or TM >= 0.5 (file columns, not re-run)                 PASS
+  own annotation check (any shared PANTHER/COG/ENOG/Pfam fam-or-clan/SUPFAM/Gene3D/AFDB cluster/ECOD-H-any):
+    3 pairs share only an ECOD H-group in the loose 'ecod_h_any' layer (not 'ecod_h_good' on both sides:
+    P08708-P36525, P38894-Q9HCB6, P03004-P0AFY8; all macromolecular except one metal:Ca). Consistent with
+    producer rule (ECOD H 'good'); flagged as borderline, does not change counts materially.
+
+Counts (PREREG unit):                 claimed        recomputed
+  small-molecule site pairs / events  978 / 430      978 / 430      MATCH
+  macromolecular site pairs / events  10,390 / 3,295 10,390 / 3,295 MATCH
+  protein pairs (small / macro)       936 / 8,581    936 / 8,581    MATCH
+  deep-tier events (small / macro)    229 / 2,039    229 / 2,039    MATCH (>=1 pair io_both); per-class: all 18 MATCH
+Deep-tier sanity: io_both == io_a & io_b everywhere; every io side protein has >= 1 ortholog with split_rank in
+{phylum,kingdom,domain} (necessary condition only; site-equivalence itself NOT re-derived).
+
+Lineage-merged counts (rule supplied by coordinator, not in PREREG/REPORT; scripts/verification_independent/lineage3.py):
+union-find each experimental-catalogue site's 'C'+CATH-sf (level H) with its 'F'+root family, over ALL exp catalogue
+sites (small + macro); event = unordered (find(A), find(B)) | class.   claimed -> recomputed:
+  small-molecule 119 -> 119; deep tier 70 -> 70; macromolecular 374 -> 374, deep 214 -> 214; total 493 -> 493  MATCH
+Verdict: all claimed counts VERIFIED. The merge rule should be stated in A3_summary/REPORT (site set matters: small-mol-only union 130/75; +inferred 82/48).

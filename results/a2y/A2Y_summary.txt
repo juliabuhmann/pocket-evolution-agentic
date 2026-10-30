@@ -1,0 +1,50 @@
+A2Y - site equivalence of homologous nearest neighbours (R3 external PI "E6"). EXPLORATORY, POST HOC, reviewer-requested.
+Status: first pass, 2026-10-29; not independently verified. Nothing committed. Scripts: scripts/a2y/01 -> 02 -> 03 (.venv).
+Inputs: A2 NN table data/large/a2/fallback/nn_pairs.npz (fallback classifier), A2 shares results/a2/nn_composition.tsv
+(top1_raw), A1 core (scripts/a1/a1_core.py, unchanged), A1 records data/derived/a1_site_records.parquet. TSVs: t1_*.tsv (task 1), t2_*.tsv (task 2). Rule: SITE_EQUIV_JACCARD = 0.3 (PREREG). CIs: 95 % cluster bootstrap, query protein's Ancestra root family, 1,000, seed 0.
+
+TASK 1 - Is the homologous top-1 neighbour the SAME site? (seed-0, 12,500 sites per class, 50,000 total)
+Query residues mapped to the neighbour protein, Jaccard with the neighbour site >= 0.3. Shift = mapped positions +-20 aa.
+class (A2 top-1 share)         NW map (A1)            Foldseek map (A.5)     shift +-20 (NW)  NW: any site of B equiv
+ortholog (0.156)               0.947 [0.942, 0.951]   0.949 [0.944, 0.953]   0.0010           0.951
+paralog same sp. (0.071)       0.913 [0.879, 0.933]   0.915 [0.881, 0.936]   0.0015           0.925
+paralog between sp. (0.077)    0.747 [0.692, 0.790]   0.781 [0.725, 0.820]   0.0021           0.764
+remote homolog (0.041)         0.087 [0.065, 0.110]   0.168 [0.143, 0.198]   0.0009           0.096
+remote homolog, PREREG A.5 rule (Foldseek map OR same pocket-domain CATH SF): 0.292 [0.258, 0.328]
+- When B has an equivalent site at all, it is almost always the NN site itself (nn_is_best ~= nn_equiv, all classes).
+- Implied "site-equivalent descent" share of ALL sites = sum_c share_c x frac_c (A2 shares fixed in bootstrap):
+    NW map 0.273 [0.266, 0.278]; Foldseek map 0.280 [0.273, 0.285]; Foldseek-or-CATH (A.5) 0.294 [0.286, 0.299];
+    shift control 0.0005. Homologous top-1 total = 0.345, so 79-85 % of homologous NNs are the same site.
+- Suggested wording: "homologous neighbour (site equivalence verified for ~95 % of ortholog, ~75-78 % of
+  between-species paralog and 17-29 % of remote-homolog NNs); ~28 % of all sites have a site-equivalent homolog as
+  their nearest pocket". Remote homologs mostly match a DIFFERENT pocket of a homologous protein.
+
+TASK 2 - Rank of the site-equivalent 1:1 ortholog site among the query's cross-protein neighbours
+Seed-0 sample of 20,000 of 384,600 query sites with an A1 orth11 partner at Jaccard >= 0.3 (one partner per site).
+Neighbour list = top-200 kNN pocket rows -> distinct cross-protein sites (A2 rule; list starts with A2 top-1 in 100 %).
+                       all [CI]                  identity 0.0-0.3   0.3-0.5   0.5-0.7   0.7-0.9   0.9-1.0
+rank 1                 0.090 [0.085, 0.095]      0.003              0.019     0.060     0.173     0.248
+rank <= 10             0.221 [0.213, 0.228]      0.018              0.084     0.209     0.368     0.496
+rank <= 200            0.377 [0.366, 0.386]      0.087              0.213     0.394     0.560     0.666
+(n per bin 1,749 / 6,795 / 4,644 / 4,124 / 2,688; t2_rank_summary.tsv). Median rank when within the list: 6.
+Cosine: ortholog site median 0.707 (35 % >= tau_primary 0.783) vs the query's top-1 neighbour median 0.872;
+median gap top1 - ortholog = 0.163 (0.185 when not rank 1); ortholog cosine 0.590 when rank > 200 (t2_cosine_summary.tsv).
+Within the ortholog protein the equivalent site is its most similar site in 82 % (A1 rank_best): local ranking works.
+Top-1 neighbour class of these sites: unrelated 0.40, ortholog 0.38 (mostly orthologs in OTHER species), paralog-bs 0.09,
+undetermined 0.08, remote 0.04. When the ortholog site is out of the top 200: unrelated 0.53
+(t2_top1_class_when_outranked.tsv).
+
+INTERPRETATION (tentative)
+- "Nearest pocket is in a homolog" can be upgraded to "is the same site in a homolog" for orthologs and same-species
+  paralogs (>= 91 %), largely for between-species paralogs (75-78 %), but NOT for remote homologs (9-29 %).
+- Edit-3 question: sites WITH a known site-equivalent ortholog still have an unrelated top-1 in 40 % of cases, and
+  the ortholog site is outside the top-200 in 62 % (91 % below 30 % identity). Homologous same sites are routinely
+  out-ranked by unrelated (null-tail) matches: the 51 % unrelated NN share is at least partly a ranking effect of
+  fingerprint noise / divergence, not only missing homologs among 46 proteomes.
+
+CAVEATS
+- Post hoc; NN shares are the raw (not family-weighted) A2 view; implied share ignores the CI of the A2 shares.
+- The 8,743 labelled sites requested by the reviewer were not run separately here (not in the task); records allow it.
+- Task 2 uses ONE ortholog per site (A1 orth11 unit: one species pair); other orthologs may rank higher.
+- Foldseek map: 3Di+AA local alignment, best E-value fragment pair, -e inf (every pair aligned); NW map is global.
+- Detection ceiling (A1: 0.64 at >= 95 % identity) caps equivalence; rates are not ceiling-normalised.

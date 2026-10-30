@@ -1,0 +1,15 @@
+top-1: {'no_shared_pfam': 0.475, 'unannotated': 0.239, 'same_foldseek_cluster': 0.167, 'shared_pfam': 0.113, 'same_protein': 0.006} same_taxon 0.108 median sim 0.861
+top-10: {'no_shared_pfam': 0.584, 'unannotated': 0.261, 'shared_pfam': 0.079, 'same_foldseek_cluster': 0.075, 'same_protein': 0.002} same_taxon 0.07 median sim 0.83
+top-50: {'no_shared_pfam': 0.641, 'unannotated': 0.271, 'shared_pfam': 0.052, 'same_foldseek_cluster': 0.035, 'same_protein': 0.001} same_taxon 0.057 median sim 0.802
+top-200: {'no_shared_pfam': 0.672, 'unannotated': 0.276, 'shared_pfam': 0.034, 'same_foldseek_cluster': 0.018, 'same_protein': 0.0} same_taxon 0.051 median sim 0.773
+                           count   mean    std  ...    50%    75%    max
+rel                                             ...                     
+no_shared_pfam         2687406.0  0.777  0.060  ...  0.770  0.808  0.985
+same_foldseek_cluster    70904.0  0.835  0.064  ...  0.835  0.882  0.999
+same_protein              1022.0  0.830  0.070  ...  0.826  0.879  0.994
+shared_pfam             137403.0  0.825  0.062  ...  0.825  0.870  0.998
+unannotated            1103265.0  0.784  0.066  ...  0.775  0.823  0.996
+
+[5 rows x 8 columns]
+
+[exited with code 0]

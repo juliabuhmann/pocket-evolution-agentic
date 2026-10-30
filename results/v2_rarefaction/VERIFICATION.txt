@@ -1,0 +1,53 @@
+V2 rarefaction - INDEPENDENT VERIFICATION (verifier agent, 2026-10-29)
+Script: scripts/verification_independent/v2_check.py (written before reading scripts/v2_rarefaction/; numpy/CPU,
+own pocket-row->site mapping from sites.parquet member_rows, proteome = taxid; classifier = common_a2.load_classifier,
+fallback mode, as in scripts/a2/04_nn_view.py). Seed 20261029 (agent: 0). Unconstrained rule, k in {5,10,20,30},
+10 subsets each, plus the full set. Raw outputs: results/v2_rarefaction/verification_v2_check.tsv (per subset, incl.
+taxids), verification_v2_transitions.tsv (full-class -> subset-class transitions).
+"homologous" = ortholog + paralog_same_species + paralog_between_species + remote_homolog + same_fold_unclear
+(this sum reproduces the agent's k=46 value 0.3525).
+
+1. Full set (k=46) vs results/a2/nn_composition.tsv top1_raw
+   All 8 classes: count difference 0, share difference 0.0 (exact). 1,781,400/1,781,400 sites have a NN.
+
+2. Subsets (own draws), mean +- sd over 10 subsets          | agent SUMMARY (unconstrained, seed 0)
+   k   homologous       unrelated       undetermined         | homologous      unrelated
+   5   0.254+-0.048     0.611+-0.102    0.135+-0.072         | 0.256+-0.052    0.613+-0.114
+   10  0.286+-0.052     0.560+-0.072    0.154+-0.060         | 0.257+-0.026    0.586+-0.061
+   20  0.328+-0.025     0.521+-0.028    0.151+-0.026         | 0.304+-0.029    0.549+-0.022
+   30  0.318+-0.022     0.539+-0.028    0.143+-0.019         | 0.322+-0.012    0.526+-0.018
+   46  0.3525           0.5067          0.1408               | 0.3525          0.5067
+   Missing (no in-subset NN in top-200): 4e-4 at k=5, ~0 otherwise.
+   Agreement: k=46 exact; subset means differ from the agent's by <=0.03 (<= ~1 between-subset sd) at every k, as
+   expected for different random draws. Direction reproduced: homologous rises (0.25 -> 0.35), unrelated falls
+   (0.61 -> 0.51) from k=5 to k=46. Not strictly monotone in my draws (k=20 > k=30), within subset noise.
+
+3. Mechanism decomposition (k=5 -> k=46; shares among queries with a NN)
+   ortholog                 0.036 -> 0.156   (+0.120)   <-- main driver
+   paralog_same_species     0.127 -> 0.071   (-0.057)   (opposite sign: own proteome is always in the subset)
+   paralog_between_species  0.030 -> 0.077   (+0.047)
+   remote_homolog           0.050 -> 0.041   (-0.009)
+   same_fold_unclear        0.010 -> 0.008   (-0.002)
+   unrelated                0.611 -> 0.507   (-0.104)
+   undetermined             0.135 -> 0.141   (+0.006)
+   Query-mix vs rarefaction: the SAME k=5 query sites, classified by their full-universe NN, have homologous share
+   0.337 (vs 0.3525 for all sites), so only ~0.016 of the 0.099 gap is due to which proteomes/queries are sampled;
+   ~0.083 is rarefaction proper (NN replaced because the full-universe NN's proteome is absent; only 16% of k=5
+   queries keep their full-universe NN, 54% at k=20).
+   Transitions at k=5 (fraction of queries): full-universe ortholog NNs (0.153) mostly become unrelated (0.077),
+   same-species paralog (0.019) or between-species paralog (0.009); only 0.019 remain ortholog.
+   Full-universe paralog_between_species NNs move to same-species paralogs (0.022) or unrelated (0.022).
+
+4. Adversarial assessment
+   The rise is largely mechanical/expected: ortholog and between-species-paralog NNs require the related proteome to
+   be in the subset; with few proteomes, a site's closest relative (usually an ortholog in a related species) is
+   usually absent, and the next-best pocket is most often from an unrelated protein. Same-species paralogs are
+   always available (own proteome always included), so their share rises at small k and partly offsets the
+   ortholog loss. Hence "homologous NN share rises with k" mostly reflects ortholog availability (proteome
+   sampling density), not a change in how pocket similarity relates to homology. It does not by itself say that
+   larger universes make non-homologous pocket matches rarer in any deeper sense; the per-class transitions are
+   the more informative statement. Not a computation error.
+
+VERDICT: CONFIRMED (numbers reproduce: k=46 exact, subsets within sampling noise; trend direction holds),
+with the caveat that the trend is driven by ortholog availability (+0.12 ortholog, +0.05 between-species
+paralog, -0.06 same-species paralog, -0.10 unrelated), i.e. an expected sampling consequence.

@@ -1,0 +1,21 @@
+cls	a	b	cos	name_a	name_b	pdb_a	ov_a	up_a	pdb_b	ov_b	up_b	E	tm
+nucleic_acid	P0AG44	Q9V3G1	0.789	Large ribosomal subunit prot	Large ribosomal subunit prot	463	0.7	0	4	0.79	0	420.6	0.03708
+nucleic_acid	P0CX83	Q9V3G1	0.835	Large ribosomal subunit prot	Large ribosomal subunit prot	2	0.43	0	4	0.71	0	230.0	0.07275
+nucleic_acid	O16797	Q9P784	0.811	Large ribosomal subunit prot	Large ribosomal subunit prot	4	0.57	0	12	0.57	0	197.0	0.06163
+nucleic_acid	P0A7N4	Q8IKL9	0.835	Large ribosomal subunit prot	40S ribosomal protein S28e, 	457	1.0	0	6	0.43	0	165.5	0.09982
+nucleic_acid	P13008	P61255	0.81	Small ribosomal subunit prot	Large ribosomal subunit prot	4	0.89	0	4	0.83	0	195.1	0.06592
+nucleic_acid	O77381	Q4DNZ7	0.794	40S ribosomal protein S11, p	60S ribosomal protein L7, pu	6	0.6	0	1	0.75	0	133.0	0.08498
+nucleic_acid	C0H4A6	P08708	0.817	Ribosomal protein L15	Small ribosomal subunit prot	6	0.57	0	123	0.76	0	105.4	0.1527
+nucleic_acid	Q2FW11	Q9VLT7	0.846	Large ribosomal subunit prot	Ribosomal protein L36A, isof	32	0.6	0	1	1.0	0	332.8	0.1118
+nucleic_acid	P0A7Q6	P46777	0.806	Large ribosomal subunit prot	Large ribosomal subunit prot	417	1.0	0	97	0.91	0	197.8	0.1815
+nucleic_acid	P0CX45	Q9V597	0.83	Large ribosomal subunit prot	Large ribosomal subunit prot	180	0.85	0	4	0.8	0	65.78	0.1782
+nucleic_acid	O96269	P14127	0.784	Small ribosomal subunit prot	Small ribosomal subunit prot	6	1.0	0	21	1.0	0	296.6	0.162
+nucleic_acid	O16797	Q69UI2	0.837	Large ribosomal subunit prot	Small ribosomal subunit prot	4	0.57	0	1	0.25	0	309.3	0.08289
+nucleic_acid	P60422	Q8IE09	0.787	Large ribosomal subunit prot	60S ribosomal protein L23, p	492	0.88	0	6	0.54	0	76.11	0.1956
+nucleic_acid	Q8ILV2	Q9W3W8	0.804	60S ribosomal protein L10, p	Large ribosomal subunit prot	6	0.52	0	4	0.6	0	22.88	0.1598
+nucleic_acid	P05743	P40079	0.795	Large ribosomal subunit prot	U3 small nucleolar ribonucle	212	0.79	0	10	0.43	0	420.8	0.1043
+nucleic_acid	O77364	Q2FXQ0	0.795	60S ribosomal protein L26, p	Large ribosomal subunit prot	6	0.44	0	32	0.62	0	119.5	0.1361
+nucleic_acid	P13008	P87262	0.846	Small ribosomal subunit prot	Large ribosomal subunit prot	4	0.89	0	194	1.0	0	71.96	0.2084
+nucleic_acid	P9WH83	Q4DZP2	0.838	Large ribosomal subunit prot	Large ribosomal subunit prot	11	0.5	0	1	0.57	0	155.1	0.08188
+nucleic_acid	P04456	P26784	0.786	Large ribosomal subunit prot	Large ribosomal subunit prot	200	0.78	0	203	0.57	0	179.6	0.07727
+nucleic_acid	P14127	P87262	0.811	Small ribosomal subunit prot	Large ribosomal subunit prot	21	0.86	0	194	0.8	0	412.2	0.06941

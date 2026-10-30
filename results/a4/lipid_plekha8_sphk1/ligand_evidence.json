@@ -1,0 +1,439 @@
+{
+ "case": "lipid_plekha8_sphk1",
+ "ligand_class": "lipid",
+ "side_a": {
+  "acc": "Q96JA3",
+  "site": "Q96JA3_S1",
+  "n_site_res": 43,
+  "site_residues": [
+   311,
+   312,
+   319,
+   338,
+   339,
+   342,
+   345,
+   346,
+   349,
+   353,
+   354,
+   356,
+   357,
+   360,
+   361,
+   364,
+   367,
+   407,
+   408,
+   410,
+   411,
+   412,
+   414,
+   415,
+   418,
+   419,
+   429,
+   433,
+   437,
+   441,
+   445,
+   449,
+   452,
+   453,
+   456,
+   457,
+   460,
+   461,
+   466,
+   470,
+   493,
+   497,
+   519
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 360,
+     "end": 360,
+     "ligand": "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:30206120, ECO:0007744|PDB:5KDI",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 364,
+     "end": 364,
+     "ligand": "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:30206120, ECO:0007744|PDB:5KDI",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 367,
+     "end": 367,
+     "ligand": "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:30206120, ECO:0007744|PDB:5KDI",
+     "n_in_site": 1
+    }
+   ],
+   "cofactor": null,
+   "pdb": [
+    "5KDI"
+   ]
+  },
+  "sifts_pdb": [
+   "5kdi"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "84719",
+    "ligand_name": "beta-D-glucosyl-(1<->1)-N-octadecanoylsphing-4-enine",
+    "ligand_class": "lipid",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 3,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "6S8",
+    "ligand_name": "6S8",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 2
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "5kdi",
+    "chain": "A",
+    "ccd": "6S8",
+    "resolution": 1.45
+   },
+   {
+    "pdb": "5kdi",
+    "chain": "B",
+    "ccd": "6S8",
+    "resolution": 1.45
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "5kdi",
+    "chain": "A",
+    "ccd": "6S8",
+    "ligand_class": "lipid",
+    "n_res": 11
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "5kdi",
+   "chain": "A",
+   "ccd": "6S8",
+   "resolution": 1.45,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 601,
+   "chain_to_uniprot_identity": 0.991,
+   "n_contacts": 31,
+   "frac_contacts_in_site": 0.967741935483871,
+   "frac_site_contacting": 0.6976744186046512
+  }
+ },
+ "side_b": {
+  "acc": "Q9NYA1",
+  "site": "Q9NYA1_S2",
+  "n_site_res": 44,
+  "site_residues": [
+   81,
+   113,
+   114,
+   115,
+   167,
+   168,
+   170,
+   173,
+   174,
+   177,
+   178,
+   189,
+   190,
+   192,
+   193,
+   196,
+   200,
+   258,
+   259,
+   261,
+   263,
+   268,
+   269,
+   270,
+   271,
+   272,
+   274,
+   275,
+   288,
+   289,
+   290,
+   299,
+   300,
+   302,
+   303,
+   306,
+   307,
+   311,
+   312,
+   319,
+   339,
+   340,
+   341,
+   342
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 22,
+     "end": 24,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 54,
+     "end": 58,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 79,
+     "end": 82,
+     "ligand": "substrate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 86,
+     "end": 86,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 111,
+     "end": 113,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 178,
+     "end": 178,
+     "ligand": "substrate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 185,
+     "end": 185,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 191,
+     "end": 191,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 341,
+     "end": 343,
+     "ligand": "ATP",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 2
+    },
+    {
+     "type": "ACT_SITE",
+     "start": 81,
+     "end": 81,
+     "ligand": null,
+     "note": "Proton donor/acceptor",
+     "evidence": "ECO:0000269|PubMed:23602659",
+     "n_in_site": 1
+    }
+   ],
+   "cofactor": "COFACTOR: Name=Mg(2+); Xref=ChEBI:CHEBI:18420; Evidence={ECO:0000269|PubMed:10947957};",
+   "pdb": [
+    "3VZB",
+    "3VZC",
+    "3VZD",
+    "4L02",
+    "4V24"
+   ]
+  },
+  "sifts_pdb": [
+   "3vzb",
+   "4l02",
+   "4v24",
+   "3vzc",
+   "3vzd"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "30616",
+    "ligand_name": "ATP",
+    "ligand_class": "adenine_nucleotide",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 3,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "SQS",
+    "ligand_name": "SQS",
+    "ligand_class": "lipid",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 5,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "UUL",
+    "ligand_name": "UUL",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 12,
+    "n_instances": 12
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "1V2",
+    "ligand_name": "1V2",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 14,
+    "n_instances": 2
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "3vzb",
+    "chain": "A",
+    "ccd": "SQS",
+    "resolution": 2.0
+   },
+   {
+    "pdb": "3vzb",
+    "chain": "B",
+    "ccd": "SQS",
+    "resolution": 2.0
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "3vzb",
+    "chain": "A",
+    "ccd": "SQS",
+    "ligand_class": "lipid",
+    "n_res": 5
+   },
+   {
+    "pdb": "3vzc",
+    "chain": "A",
+    "ccd": "UUL",
+    "ligand_class": "other",
+    "n_res": 11
+   },
+   {
+    "pdb": "3vzd",
+    "chain": "A",
+    "ccd": "UUL",
+    "ligand_class": "other",
+    "n_res": 10
+   },
+   {
+    "pdb": "3vzd",
+    "chain": "B",
+    "ccd": "POP",
+    "ligand_class": "other",
+    "n_res": 7
+   },
+   {
+    "pdb": "3vzd",
+    "chain": "B",
+    "ccd": "MG",
+    "ligand_class": "metal:Mg",
+    "n_res": 3
+   },
+   {
+    "pdb": "3vzd",
+    "chain": "C",
+    "ccd": "ADP",
+    "ligand_class": "adenine_nucleotide",
+    "n_res": 13
+   },
+   {
+    "pdb": "4l02",
+    "chain": "A",
+    "ccd": "1V2",
+    "ligand_class": "other",
+    "n_res": 12
+   },
+   {
+    "pdb": "4v24",
+    "chain": "A",
+    "ccd": "GYR",
+    "ligand_class": "other",
+    "n_res": 11
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "3vzb",
+   "chain": "A",
+   "ccd": "SQS",
+   "resolution": 2.0,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 401,
+   "chain_to_uniprot_identity": 0.994,
+   "n_contacts": 24,
+   "frac_contacts_in_site": 1.0,
+   "frac_site_contacting": 0.5454545454545454
+  }
+ }
+}

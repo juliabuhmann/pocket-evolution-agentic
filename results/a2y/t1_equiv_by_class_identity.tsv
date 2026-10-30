@@ -1,0 +1,25 @@
+cls	id_bin	n	nn_equiv	any_equiv	shift	median_cos
+ortholog	[0.0, 0.2)	3	0.6667	0.6667	0	0.8621
+ortholog	[0.2, 0.3)	193	0.7047	0.7409	0	0.8909
+ortholog	[0.3, 0.4)	779	0.878	0.8883	0	0.8967
+ortholog	[0.4, 0.6)	2564	0.9337	0.9415	0.00234	0.9046
+ortholog	[0.6, 0.8)	3425	0.9559	0.9591	0.00146	0.9114
+ortholog	[0.8, 1.0)	5536	0.9651	0.9677	0.0003613	0.9207
+paralog_between_species	[0.0, 0.2)	136	0.06618	0.08088	0	0.868
+paralog_between_species	[0.2, 0.3)	2736	0.4236	0.443	0.003289	0.8784
+paralog_between_species	[0.3, 0.4)	2912	0.7174	0.7404	0.001374	0.889
+paralog_between_species	[0.4, 0.6)	3831	0.8661	0.887	0.002349	0.9032
+paralog_between_species	[0.6, 0.8)	2129	0.9516	0.9577	0.001409	0.918
+paralog_between_species	[0.8, 1.0)	756	0.9709	0.9762	0.001323	0.9285
+paralog_same_species	[0.0, 0.2)	14	0.07143	0.07143	0	0.8754
+paralog_same_species	[0.2, 0.3)	382	0.4686	0.4948	0	0.8837
+paralog_same_species	[0.3, 0.4)	766	0.7872	0.8094	0.003916	0.8946
+paralog_same_species	[0.4, 0.6)	2024	0.8854	0.9056	0.003953	0.9037
+paralog_same_species	[0.6, 0.8)	2494	0.9034	0.9226	0.0008019	0.9071
+paralog_same_species	[0.8, 1.0)	6820	0.9654	0.9699	0.0008798	0.9144
+remote_homolog	[0.0, 0.2)	804	0.02985	0.03109	0	0.853
+remote_homolog	[0.2, 0.3)	8000	0.0595	0.06775	0.000625	0.856
+remote_homolog	[0.3, 0.4)	2883	0.09435	0.1061	0.002081	0.8537
+remote_homolog	[0.4, 0.6)	642	0.2445	0.2632	0	0.8602
+remote_homolog	[0.6, 0.8)	63	0.9206	0.9206	0	0.9209
+remote_homolog	[0.8, 1.0)	108	0.9074	0.9259	0	0.9132

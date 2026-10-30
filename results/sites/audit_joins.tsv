@@ -1,0 +1,17 @@
+check	ok	detail
+sites.site_id unique	True	
+every pocket row in exactly one site	True	1788750 member rows, 1788750 unique, 1788750 pockets
+rep_row is a member	True	
+member accession == site accession	True	
+n_res == len(residues)	True	
+site_domains.parquet key unique	True	
+site_domains.parquet 1:1 with sites	True	
+site_domains.parquet accession agrees	True	
+site_labels.parquet key unique	True	
+site_labels.parquet 1:1 with sites	True	
+site_labels.parquet accession agrees	True	
+site_ligands (site_id, source, ligand_key) unique	True	
+site_ligands site_id subset of sites	True	
+ligand_classes (key_type, key) unique	True	
+fragment_offsets (accession, fragment) unique	True	
+ted_consistency accession unique	True	

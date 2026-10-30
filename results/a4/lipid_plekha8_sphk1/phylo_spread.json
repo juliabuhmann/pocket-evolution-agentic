@@ -1,0 +1,81 @@
+{
+ "case": "lipid_plekha8_sphk1",
+ "n_atlas_species": 46,
+ "event_n_site_pairs": 1,
+ "event_n_proteins": 2,
+ "event_n_species": 1,
+ "side_a": {
+  "acc": "Q96JA3",
+  "site": "Q96JA3_S1",
+  "n_orthologs": 36,
+  "n_species_with_ortholog": 8,
+  "n_species_site_equivalent": 8,
+  "frac_orthologs_equivalent": 0.8888888888888888,
+  "deepest_equivalent_split": "kingdom",
+  "equivalent_by_split": {
+   "order": 2,
+   "class": 1,
+   "phylum": 1,
+   "kingdom": 4
+  },
+  "orthologs_by_split": {
+   "order": 2,
+   "class": 1,
+   "phylum": 1,
+   "kingdom": 4
+  },
+  "a3_independent_origin": {
+   "row": 1601319,
+   "n_deep_orthologs": 5,
+   "n_tried": 1,
+   "best_jaccard": 0.6888888888888889,
+   "best_partner": "A0A0R0GJN2",
+   "best_partner_split": "kingdom",
+   "equivalent_deep": true
+  }
+ },
+ "side_b": {
+  "acc": "Q9NYA1",
+  "site": "Q9NYA1_S2",
+  "n_orthologs": 41,
+  "n_species_with_ortholog": 26,
+  "n_species_site_equivalent": 22,
+  "frac_orthologs_equivalent": 0.7073170731707317,
+  "deepest_equivalent_split": "kingdom",
+  "equivalent_by_split": {
+   "order": 2,
+   "class": 1,
+   "phylum": 7,
+   "kingdom": 12
+  },
+  "orthologs_by_split": {
+   "order": 2,
+   "class": 1,
+   "phylum": 10,
+   "kingdom": 13
+  },
+  "a3_independent_origin": {
+   "row": {
+    "Q9NYA1": 1681090
+   },
+   "n_deep_orthologs": {
+    "Q9NYA1": 5
+   },
+   "n_tried": {
+    "Q9NYA1": 1
+   },
+   "best_jaccard": {
+    "Q9NYA1": 0.5
+   },
+   "best_partner": {
+    "Q9NYA1": "Q9VYY8"
+   },
+   "best_partner_split": {
+    "Q9NYA1": "phylum"
+   },
+   "equivalent_deep": {
+    "Q9NYA1": true
+   }
+  }
+ }
+}

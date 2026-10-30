@@ -1,0 +1,59 @@
+{
+ "case": "fad_ckx7_daua",
+ "n_atlas_species": 46,
+ "event_n_site_pairs": 4,
+ "event_n_proteins": 5,
+ "event_n_species": 4,
+ "side_a": {
+  "acc": "Q9FUJ1",
+  "site": "Q9FUJ1_S1",
+  "n_orthologs": 5,
+  "n_species_with_ortholog": 3,
+  "n_species_site_equivalent": 3,
+  "frac_orthologs_equivalent": 0.8,
+  "deepest_equivalent_split": "order",
+  "equivalent_by_split": {
+   "order": 3
+  },
+  "orthologs_by_split": {
+   "order": 3
+  },
+  "a3_independent_origin": {
+   "row": 1632978,
+   "n_deep_orthologs": 0,
+   "n_tried": 0,
+   "best_jaccard": 0.0,
+   "best_partner": NaN,
+   "best_partner_split": NaN,
+   "equivalent_deep": false
+  }
+ },
+ "side_b": {
+  "acc": "Q9HXE3",
+  "site": "Q9HXE3_S1",
+  "n_orthologs": 31,
+  "n_species_with_ortholog": 27,
+  "n_species_site_equivalent": 5,
+  "frac_orthologs_equivalent": 0.16129032258064516,
+  "deepest_equivalent_split": "domain",
+  "equivalent_by_split": {
+   "order": 3,
+   "kingdom": 1,
+   "domain": 1
+  },
+  "orthologs_by_split": {
+   "order": 4,
+   "kingdom": 1,
+   "domain": 22
+  },
+  "a3_independent_origin": {
+   "row": 1645749,
+   "n_deep_orthologs": 5,
+   "n_tried": 4,
+   "best_jaccard": 0.4642857142857143,
+   "best_partner": "A0A4E9FV65",
+   "best_partner_split": "domain",
+   "equivalent_deep": true
+  }
+ }
+}

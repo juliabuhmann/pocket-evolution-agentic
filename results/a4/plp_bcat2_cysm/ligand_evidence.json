@@ -1,0 +1,1255 @@
+{
+ "case": "plp_bcat2_cysm",
+ "ligand_class": "PLP",
+ "side_a": {
+  "acc": "O15382",
+  "site": "O15382_S1",
+  "n_site_res": 19,
+  "site_residues": [
+   103,
+   104,
+   105,
+   123,
+   126,
+   229,
+   234,
+   264,
+   267,
+   268,
+   269,
+   293,
+   295,
+   296,
+   297,
+   298,
+   338,
+   339,
+   340
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 126,
+     "end": 126,
+     "ligand": "L-isoleucine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:12269802",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 168,
+     "end": 168,
+     "ligand": "L-isoleucine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:12269802",
+     "n_in_site": 0
+    },
+    {
+     "type": "BINDING",
+     "start": 234,
+     "end": 234,
+     "ligand": "L-isoleucine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:12269802",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 296,
+     "end": 296,
+     "ligand": "L-isoleucine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:12269802",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 297,
+     "end": 297,
+     "ligand": "L-isoleucine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:12269802",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 340,
+     "end": 340,
+     "ligand": "L-isoleucine",
+     "note": null,
+     "evidence": "ECO:0000305|PubMed:12269802",
+     "n_in_site": 1
+    }
+   ],
+   "cofactor": "COFACTOR: Name=pyridoxal 5'-phosphate; Xref=ChEBI:CHEBI:597326; Evidence={ECO:0000269|PubMed:12269802, ECO:0000269|PubMed:16141215, ECO:0000269|PubMed:17050531};",
+   "pdb": [
+    "1EKF",
+    "1EKP",
+    "1EKV",
+    "1KT8",
+    "1KTA",
+    "2A1H",
+    "2HDK",
+    "2HG8",
+    "2HGW",
+    "2HGX",
+    "2HHF",
+    "5BWR",
+    "5BWT",
+    "5BWU",
+    "5BWV",
+    "5BWW",
+    "5BWX",
+    "5CR5",
+    "5HNE",
+    "5I5S",
+    "5I5T",
+    "5I5U",
+    "5I5V",
+    "5I5W",
+    "5I5X",
+    "5I5Y",
+    "5I60",
+    "5MPR",
+    "6PRX",
+    "9LEP"
+   ]
+  },
+  "sifts_pdb": [
+   "2a1h",
+   "9lep",
+   "5bww",
+   "5hne",
+   "2hgw",
+   "2hhf",
+   "5bwu",
+   "5cr5",
+   "5i5w",
+   "5bwx",
+   "5i60",
+   "5i5x",
+   "1ekv",
+   "5bwt",
+   "5bwv",
+   "1ekf",
+   "2hgx",
+   "1ekp",
+   "5bwr",
+   "6prx",
+   "5i5v",
+   "5i5u",
+   "1kta",
+   "2hdk",
+   "5i5s",
+   "1kt8",
+   "5mpr",
+   "5i5t",
+   "2hg8",
+   "5i5y"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "58045",
+    "ligand_name": "L-isoleucine",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "inferred",
+    "n_res_in_site": 5,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "PLP",
+    "ligand_name": "PLP",
+    "ligand_class": "PLP",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 13,
+    "n_instances": 11
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "ILP",
+    "ligand_name": "ILP",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 12,
+    "n_instances": 2
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "PMP",
+    "ligand_name": "PMP",
+    "ligand_class": "other",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 13,
+    "n_instances": 3
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "5mpr",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.6
+   },
+   {
+    "pdb": "5cr5",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.61
+   },
+   {
+    "pdb": "5cr5",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.61
+   },
+   {
+    "pdb": "5bwx",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.703
+   },
+   {
+    "pdb": "5bwx",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.703
+   },
+   {
+    "pdb": "2a1h",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2hg8",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2a1h",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2hgx",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2hgx",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2hhf",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2hhf",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "2hg8",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.8
+   },
+   {
+    "pdb": "5i5y",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.81
+   },
+   {
+    "pdb": "5i5y",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.81
+   },
+   {
+    "pdb": "5bww",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.82
+   },
+   {
+    "pdb": "5bww",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.82
+   },
+   {
+    "pdb": "5bwv",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.86
+   },
+   {
+    "pdb": "5bwv",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.86
+   },
+   {
+    "pdb": "5i5v",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.94
+   },
+   {
+    "pdb": "5i5v",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.94
+   },
+   {
+    "pdb": "1ekf",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "1ekf",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.95
+   },
+   {
+    "pdb": "2hgw",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.98
+   },
+   {
+    "pdb": "2hgw",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.98
+   },
+   {
+    "pdb": "5hne",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.04
+   },
+   {
+    "pdb": "5hne",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.04
+   },
+   {
+    "pdb": "5i5s",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.06
+   },
+   {
+    "pdb": "5i5s",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.06
+   },
+   {
+    "pdb": "5i60",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.12
+   },
+   {
+    "pdb": "5i60",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.12
+   },
+   {
+    "pdb": "5bwu",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.17
+   },
+   {
+    "pdb": "5bwu",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.17
+   },
+   {
+    "pdb": "5bwt",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "5bwt",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "5bwr",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "5bwr",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.2
+   },
+   {
+    "pdb": "1ekv",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.25
+   },
+   {
+    "pdb": "1ekv",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.25
+   },
+   {
+    "pdb": "5i5t",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.31
+   },
+   {
+    "pdb": "5i5t",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.31
+   },
+   {
+    "pdb": "5i5w",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "2hdk",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "2hdk",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "5i5w",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.4
+   },
+   {
+    "pdb": "5i5u",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.404
+   },
+   {
+    "pdb": "5i5u",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.404
+   },
+   {
+    "pdb": "1ekp",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "1ekp",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.5
+   },
+   {
+    "pdb": "6prx",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 3.25
+   },
+   {
+    "pdb": "6prx",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 3.25
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "1ekf",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1ekp",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1ekv",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1kt8",
+    "chain": "A",
+    "ccd": "ILP",
+    "ligand_class": "other",
+    "n_res": 14,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1kta",
+    "chain": "A",
+    "ccd": "PMP",
+    "ligand_class": "other",
+    "n_res": 14,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "1kta",
+    "chain": "A",
+    "ccd": "KIV",
+    "ligand_class": "lipid",
+    "n_res": 3,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2a1h",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2a1h",
+    "chain": "A",
+    "ccd": "GBN",
+    "ligand_class": "other",
+    "n_res": 5,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hdk",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hdk",
+    "chain": "B",
+    "ccd": "COI",
+    "ligand_class": "other",
+    "n_res": 3,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hg8",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hg8",
+    "chain": "A",
+    "ccd": "MLE",
+    "ligand_class": "other",
+    "n_res": 3,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hgw",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hgx",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "2hhf",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwr",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwr",
+    "chain": "A",
+    "ccd": "4VT",
+    "ligand_class": "other",
+    "n_res": 7,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwt",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwt",
+    "chain": "A",
+    "ccd": "4VS",
+    "ligand_class": "other",
+    "n_res": 5,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwu",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwu",
+    "chain": "A",
+    "ccd": "4VR",
+    "ligand_class": "other",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwv",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwv",
+    "chain": "A",
+    "ccd": "775",
+    "ligand_class": "other",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bww",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bww",
+    "chain": "A",
+    "ccd": "4W6",
+    "ligand_class": "other",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwx",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 14,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5bwx",
+    "chain": "A",
+    "ccd": "4W4",
+    "ligand_class": "other",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5cr5",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5cr5",
+    "chain": "A",
+    "ccd": "EL1",
+    "ligand_class": "other",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5hne",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5hne",
+    "chain": "A",
+    "ccd": "EL2",
+    "ligand_class": "other",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5s",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 14,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5s",
+    "chain": "A",
+    "ccd": "NVU",
+    "ligand_class": "other",
+    "n_res": 6,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5t",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 14,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5t",
+    "chain": "A",
+    "ccd": "67X",
+    "ligand_class": "other",
+    "n_res": 6,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5u",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5u",
+    "chain": "A",
+    "ccd": "67Y",
+    "ligand_class": "other",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5v",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5v",
+    "chain": "A",
+    "ccd": "68A",
+    "ligand_class": "other",
+    "n_res": 5,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i5w",
+    "chain": "A",
+    "ccd": "68B",
+    "ligand_class": "other",
+    "n_res": 3,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "5mpr",
+   "chain": "A",
+   "ccd": "PLP",
+   "resolution": 1.6,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 401,
+   "chain_to_uniprot_identity": 0.995,
+   "n_contacts": 16,
+   "frac_contacts_in_site": 0.9375,
+   "frac_site_contacting": 0.7894736842105263
+  }
+ },
+ "side_b": {
+  "acc": "P9WP53",
+  "site": "P9WP53_S1",
+  "n_site_res": 18,
+  "site_residues": [
+   51,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   109,
+   129,
+   151,
+   152,
+   184,
+   185,
+   217,
+   218,
+   219,
+   220,
+   300
+  ],
+  "uniprot": {
+   "features": [
+    {
+     "type": "BINDING",
+     "start": 81,
+     "end": 81,
+     "ligand": "pyridoxal 5'-phosphate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:18771296, ECO:0000269|PubMed:18799456, ECO:0000269|PubMed:19101553",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 184,
+     "end": 188,
+     "ligand": "pyridoxal 5'-phosphate",
+     "note": null,
+     "evidence": null,
+     "n_in_site": 2
+    },
+    {
+     "type": "BINDING",
+     "start": 220,
+     "end": 220,
+     "ligand": "substrate",
+     "note": null,
+     "evidence": "ECO:0000305",
+     "n_in_site": 1
+    },
+    {
+     "type": "BINDING",
+     "start": 265,
+     "end": 265,
+     "ligand": "pyridoxal 5'-phosphate",
+     "note": null,
+     "evidence": "ECO:0000269|PubMed:18771296, ECO:0000269|PubMed:18799456, ECO:0000269|PubMed:19101553",
+     "n_in_site": 0
+    }
+   ],
+   "cofactor": "COFACTOR: Name=pyridoxal 5'-phosphate; Xref=ChEBI:CHEBI:597326; Evidence={ECO:0000269|PubMed:18799456};",
+   "pdb": [
+    "3DKI",
+    "3DWG",
+    "3DWI",
+    "3FGP",
+    "5I6D",
+    "5I7A",
+    "5I7H",
+    "5I7O",
+    "5I7R",
+    "5IW8",
+    "5IWC"
+   ]
+  },
+  "sifts_pdb": [
+   "5i7r",
+   "5i7a",
+   "5i6d",
+   "5iwc",
+   "5i7h",
+   "3dwi",
+   "5i7o",
+   "3dki",
+   "5iw8",
+   "3dwg",
+   "3fgp"
+  ],
+  "site_ligand_labels": [
+   {
+    "source": "uniprot",
+    "ligand_key": "597326",
+    "ligand_name": "pyridoxal 5'-phosphate",
+    "ligand_class": "PLP",
+    "generic": 0,
+    "tier": "inferred",
+    "n_res_in_site": 3,
+    "n_instances": 1
+   },
+   {
+    "source": "biolip",
+    "ligand_key": "PLP",
+    "ligand_name": "PLP",
+    "ligand_class": "PLP",
+    "generic": 0,
+    "tier": "experimental",
+    "n_res_in_site": 4,
+    "n_instances": 2
+   }
+  ],
+  "biolip_own_class_entries": [
+   {
+    "pdb": "3dwg",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.53
+   },
+   {
+    "pdb": "3dwg",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.53
+   },
+   {
+    "pdb": "5i6d",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.64
+   },
+   {
+    "pdb": "5i6d",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.64
+   },
+   {
+    "pdb": "5i6d",
+    "chain": "C",
+    "ccd": "PLP",
+    "resolution": 1.64
+   },
+   {
+    "pdb": "5i6d",
+    "chain": "D",
+    "ccd": "PLP",
+    "resolution": 1.64
+   },
+   {
+    "pdb": "5i7r",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 1.73
+   },
+   {
+    "pdb": "5i7r",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 1.73
+   },
+   {
+    "pdb": "5iw8",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.04
+   },
+   {
+    "pdb": "5iw8",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.04
+   },
+   {
+    "pdb": "5i7a",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.08
+   },
+   {
+    "pdb": "5i7a",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.08
+   },
+   {
+    "pdb": "5i7a",
+    "chain": "C",
+    "ccd": "PLP",
+    "resolution": 2.08
+   },
+   {
+    "pdb": "5i7a",
+    "chain": "D",
+    "ccd": "PLP",
+    "resolution": 2.08
+   },
+   {
+    "pdb": "5i7o",
+    "chain": "C",
+    "ccd": "PLP",
+    "resolution": 2.49
+   },
+   {
+    "pdb": "5i7o",
+    "chain": "D",
+    "ccd": "PLP",
+    "resolution": 2.49
+   },
+   {
+    "pdb": "5i7o",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.49
+   },
+   {
+    "pdb": "5i7o",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.49
+   },
+   {
+    "pdb": "5i7h",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.57
+   },
+   {
+    "pdb": "5i7h",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.57
+   },
+   {
+    "pdb": "5i7h",
+    "chain": "D",
+    "ccd": "PLP",
+    "resolution": 2.57
+   },
+   {
+    "pdb": "5i7h",
+    "chain": "C",
+    "ccd": "PLP",
+    "resolution": 2.57
+   },
+   {
+    "pdb": "5iwc",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "5iwc",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.7
+   },
+   {
+    "pdb": "3dwi",
+    "chain": "B",
+    "ccd": "PLP",
+    "resolution": 2.81
+   },
+   {
+    "pdb": "3dwi",
+    "chain": "A",
+    "ccd": "PLP",
+    "resolution": 2.81
+   }
+  ],
+  "biolip_own_all_ligands": [
+   {
+    "pdb": "3dwg",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "3dwi",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i6d",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i6d",
+    "chain": "A",
+    "ccd": "AU6",
+    "ligand_class": "other",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7a",
+    "chain": "A",
+    "ccd": "68Q",
+    "ligand_class": "other",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7a",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7h",
+    "chain": "A",
+    "ccd": "68V",
+    "ligand_class": "other",
+    "n_res": 12,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7h",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7o",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 11,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7o",
+    "chain": "A",
+    "ccd": "S16",
+    "ligand_class": "other",
+    "n_res": 13,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7r",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5i7r",
+    "chain": "A",
+    "ccd": "68W",
+    "ligand_class": "other",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5iw8",
+    "chain": "A",
+    "ccd": "6EC",
+    "ligand_class": "other",
+    "n_res": 8,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5iw8",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 9,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5iwc",
+    "chain": "A",
+    "ccd": "PLP",
+    "ligand_class": "PLP",
+    "n_res": 10,
+    "n_res_in_site": null
+   },
+   {
+    "pdb": "5iwc",
+    "chain": "A",
+    "ccd": "6EQ",
+    "ligand_class": "other",
+    "n_res": 8,
+    "n_res_in_site": null
+   }
+  ],
+  "skipped_mutant_complexes": [],
+  "complex": {
+   "pdb": "3dwg",
+   "chain": "A",
+   "ccd": "PLP",
+   "resolution": 1.53,
+   "source": "own",
+   "lig_chain": "A",
+   "lig_resnum": 401,
+   "chain_to_uniprot_identity": 1.0,
+   "n_contacts": 15,
+   "frac_contacts_in_site": 0.3333333333333333,
+   "frac_site_contacting": 0.2777777777777778
+  }
+ }
+}

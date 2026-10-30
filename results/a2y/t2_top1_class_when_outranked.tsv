@@ -1,0 +1,8 @@
+top1_cls	share
+unrelated	0.4404
+ortholog	0.3175
+paralog_between_species	0.09512
+undetermined	0.08299
+remote_homolog	0.04443
+paralog_same_species	0.01236
+same_fold_unclear	0.00725

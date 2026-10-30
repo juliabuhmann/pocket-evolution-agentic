@@ -1,0 +1,60 @@
+{
+  "tau": {
+    "primary": 0.7825921432972025,
+    "sens_99": 0.6324548280239104,
+    "sens_99.99": 0.8610262499569745
+  },
+  "aaRS_classI_vs_classII": {
+    "different_aa": {
+      "n_pairs": 1122,
+      "median_cos": 0.3656161427497864,
+      "median_null_pct": 86.7276932223412,
+      "frac_ge_tau": 0.0,
+      "frac_ge_tau99": 0.029411764705882353,
+      "frac_unrelated": 0.9518716577540107,
+      "n_ligand_both": 1071
+    }
+  },
+  "LysRS_I_Mjannaschii_vs_LysRS_II": {
+    "n_pairs": 0,
+    "median_cos": null,
+    "max_cos": null,
+    "median_null_pct": null,
+    "frac_ge_tau": null,
+    "classes": {},
+    "how_classI": []
+  },
+  "LysRS_I_Mjannaschii_all_sites_vs_LysRS_II_active_sites": {
+    "n_classII_sites": 7,
+    "motif_residues_found": 0,
+    "sites": [
+      {
+        "site": "Q57959_S1",
+        "n_res": 47,
+        "motif_residues_in_site": 0,
+        "median_cos_vs_classII": 0.3018602728843689,
+        "max_cos": 0.503058910369873,
+        "median_null_pct": 79.88674493506926,
+        "frac_ge_tau": 0.0
+      },
+      {
+        "site": "Q57959_S2",
+        "n_res": 10,
+        "motif_residues_in_site": 0,
+        "median_cos_vs_classII": 0.1868831366300583,
+        "max_cos": 0.21349495649337769,
+        "median_null_pct": 63.9011333896528,
+        "frac_ge_tau": 0.0
+      },
+      {
+        "site": "Q57959_S3",
+        "n_res": 17,
+        "motif_residues_in_site": 0,
+        "median_cos_vs_classII": 0.19768422842025757,
+        "max_cos": 0.33983200788497925,
+        "median_null_pct": 65.55054921233507,
+        "frac_ge_tau": 0.0
+      }
+    ]
+  }
+}

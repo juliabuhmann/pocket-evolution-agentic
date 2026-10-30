@@ -1,0 +1,52 @@
+{
+ "case": "lipid_plekha8_sphk1",
+ "side_a": {
+  "acc": "Q96JA3",
+  "site": "Q96JA3_S1",
+  "site_chem": {
+   "hydrophobic": 0.5348837209302325,
+   "aromatic": 0.2558139534883721,
+   "polar": 0.046511627906976744,
+   "positive": 0.046511627906976744,
+   "negative": 0.023255813953488372,
+   "His": 0.023255813953488372,
+   "Gly/Pro": 0.06976744186046512
+  },
+  "site_composition": "AACDFFFFFFFFGHIKLLLLLLLLLLLMNPPRSVVVVVVVWYY",
+  "contact_chem": {
+   "hydrophobic": 0.4838709677419355,
+   "aromatic": 0.25806451612903225,
+   "polar": 0.03225806451612903,
+   "positive": 0.03225806451612903,
+   "negative": 0.06451612903225806,
+   "His": 0.03225806451612903,
+   "Gly/Pro": 0.0967741935483871
+  },
+  "n_contacts": 31
+ },
+ "side_b": {
+  "acc": "Q9NYA1",
+  "site": "Q9NYA1_S2",
+  "site_chem": {
+   "hydrophobic": 0.5454545454545454,
+   "aromatic": 0.11363636363636363,
+   "polar": 0.11363636363636363,
+   "positive": 0.0,
+   "negative": 0.13636363636363635,
+   "His": 0.022727272727272728,
+   "Gly/Pro": 0.06818181818181818
+  },
+  "site_composition": "AAAAADDDEEEFFFFGGGHILLLLLLLLLLMMMMNSSTTVVVVY",
+  "contact_chem": {
+   "hydrophobic": 0.5416666666666666,
+   "aromatic": 0.16666666666666666,
+   "polar": 0.08333333333333333,
+   "positive": 0.0,
+   "negative": 0.08333333333333333,
+   "His": 0.041666666666666664,
+   "Gly/Pro": 0.08333333333333333
+  },
+  "n_contacts": 24
+ },
+ "metal_first_shell": []
+}

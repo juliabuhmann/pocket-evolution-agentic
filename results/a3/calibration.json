@@ -1,0 +1,37 @@
+{
+  "tau": {
+    "primary": 0.7825921432972025,
+    "sens_99": 0.6324548280239104,
+    "sens_99.99": 0.8610262499569745
+  },
+  "n_families": 921,
+  "n_pairs_fit": 8584657,
+  "n_pairs_report": 8577861,
+  "any_class": {
+    "precision_at_tau_fit_half": 0.8121958202118523,
+    "precision_at_tau_report_half_observed": 0.7620689655172413,
+    "precision_at_tau_report_half_predicted": 0.8056970873645526,
+    "n_high_fit": 3493,
+    "n_high_report": 4060,
+    "base_rate_report": 0.15298965557963692,
+    "weighted_abs_calibration_error_report": 0.04975176294831739
+  },
+  "specific_class": {
+    "precision_at_tau_fit_half": 0.7371886630403665,
+    "precision_at_tau_report_half_observed": 0.720935960591133,
+    "precision_at_tau_report_half_predicted": 0.7293647345566442,
+    "n_high_fit": 3493,
+    "n_high_report": 4060,
+    "base_rate_report": 0.07162741387392497,
+    "weighted_abs_calibration_error_report": 0.004712821766589137
+  },
+  "small_molecule_class": {
+    "precision_at_tau_fit_half": 0.036644718007443455,
+    "precision_at_tau_report_half_observed": 0.07955665024630541,
+    "precision_at_tau_report_half_predicted": 0.045137476396473586,
+    "n_high_fit": 3493,
+    "n_high_report": 4060,
+    "base_rate_report": 0.03131002006211105,
+    "weighted_abs_calibration_error_report": 0.008816264878030724
+  }
+}

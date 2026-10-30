@@ -1,0 +1,47 @@
+set	group	n	hit_rate	frac_of_set
+nn	all	20000	0.3462	
+nn	has_shared_panther	817	0.9767	0.0408
+nn	only_shared_panther	13	0.8462	0.0006
+nn	has_shared_cog	394	0.9315	0.0197
+nn	only_shared_cog	0		0.0000
+nn	has_shared_pfam_clan	13594	0.4219	0.6797
+nn	only_shared_pfam_clan	1700	0.1694	0.0850
+nn	has_shared_supfam	8775	0.5325	0.4387
+nn	only_shared_supfam	135	0.1704	0.0067
+nn	has_shared_gene3d	9099	0.5552	0.4550
+nn	only_shared_gene3d	209	0.1340	0.0104
+nn	has_shared_ecod_h	14975	0.3344	0.7488
+nn	only_shared_ecod_h	4315	0.0809	0.2157
+nn	has_same_afdb_cluster	554	0.9043	0.0277
+nn	only_same_afdb_cluster	33	0.8182	0.0016
+nn	has_site_same_cath_sf	4194	0.6125	0.2097
+nn	only_site_same_cath_sf	159	0.5786	0.0080
+nn	n_layers=1	6564	0.1246	0.3282
+nn	n_layers=2	4212	0.2220	0.2106
+nn	n_layers=3	3143	0.4578	0.1572
+nn	n_layers=4+	6081	0.6136	0.3040
+nn	only_structural_sf=True	6238	0.1693	0.3119
+nn	only_structural_sf=False	13762	0.4263	0.6881
+random	all	20000	0.1244	
+random	has_shared_panther	18	0.9444	0.0009
+random	only_shared_panther	1	0.0000	0.0001
+random	has_shared_cog	21	0.6190	0.0010
+random	only_shared_cog	3	0.0000	0.0001
+random	has_shared_pfam_clan	12419	0.1648	0.6210
+random	only_shared_pfam_clan	2145	0.0639	0.1072
+random	has_shared_supfam	6881	0.2484	0.3441
+random	only_shared_supfam	158	0.1139	0.0079
+random	has_shared_gene3d	6663	0.2629	0.3332
+random	only_shared_gene3d	180	0.0333	0.0090
+random	has_shared_ecod_h	15349	0.1169	0.7674
+random	only_shared_ecod_h	6046	0.0271	0.3023
+random	has_same_afdb_cluster	109	0.7248	0.0054
+random	only_same_afdb_cluster	11	0.7273	0.0006
+random	has_site_same_cath_sf	1747	0.3606	0.0873
+random	only_site_same_cath_sf	50	0.3200	0.0025
+random	n_layers=1	8594	0.0406	0.4297
+random	n_layers=2	4656	0.0777	0.2328
+random	n_layers=3	2779	0.2130	0.1389
+random	n_layers=4+	3971	0.2984	0.1986
+random	only_structural_sf=True	7539	0.0554	0.3770
+random	only_structural_sf=False	12461	0.1661	0.6230

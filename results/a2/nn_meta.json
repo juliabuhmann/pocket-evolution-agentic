@@ -1,0 +1,16 @@
+{
+  "mode": "fallback",
+  "banner": "PREREG A.6 fallback classification (annotation layers + Foldseek-DB membership; no all-vs-all hits); hidden homology via pairwise Foldseek on the A.7 sample",
+  "n_sites": 1781400,
+  "n_with_neighbour": 1781400,
+  "n_no_neighbour": 0,
+  "tau_primary": 0.7825921432972025,
+  "n_unrelated_top1": 902626,
+  "hh_sample_n": 20000,
+  "hh_sample_unique_protein_pairs": 20000,
+  "unrelated_share_top1_raw": 0.5066947344785001,
+  "h_foldseek_E": 0.00045,
+  "unrelated_share_top1_corrected_foldseek_E": 0.5064667218479848,
+  "h_foldseek_E_or_TM": 0.0024,
+  "unrelated_share_top1_corrected_foldseek_E_or_TM": 0.5054786671157517
+}

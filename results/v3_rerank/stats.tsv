@@ -1,0 +1,18 @@
+stat	n	value	lo	hi
+P(S_sup-top1 homologous | fingerprint top-1 unrelated)	489	0.3211	0.2826	0.3552
+P(S_sup-top1 unrelated | fingerprint top-1 unrelated)	489	0.6074	0.5685	0.6479
+mean fingerprint rank of S_sup-top1	999	65.45	61.59	69.34
+median fingerprint rank of S_sup-top1	999	49		
+P(S_sup-top1 == fingerprint top-1)	999	0.1161	0.0958	0.1368
+P(S_geo-top1 homologous | fingerprint top-1 unrelated)	489	0.2004	0.1646	0.2349
+P(S_geo-top1 unrelated | fingerprint top-1 unrelated)	489	0.7198	0.682	0.7603
+mean fingerprint rank of S_geo-top1	999	76.89	73.47	80.63
+median fingerprint rank of S_geo-top1	999	66		
+P(S_geo-top1 == fingerprint top-1)	999	0.08208	0.06666	0.09694
+queries sampled	1000	1000		
+queries valid (query pocket + >=1 scored candidate)	999	999		
+median candidates per query	1000	200		
+median scored candidates per query	1000	200		
+fingerprint top-1 == A2 nn_pairs b1	1000	1		
+fingerprint top-1 class == A2 c1 (valid queries)	999	1		
+runtime_s	0	822.8		

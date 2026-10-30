@@ -1,0 +1,54 @@
+Independent verification of V1 (PREREG.md Addendum B) - 2026-10-29
+Verifier did not read scripts/v1_orthogonal/ or data/large/v1/pockets.pkl; used only the pair IDs from
+results/v1_orthogonal/pairs.tsv.gz (set, q_site, top1_site, t_site, rand_site, cluster).
+Script: scripts/verification_independent/v1_check.py (seed 1); log + per-pair scores: data/large/v1_verif/ (gitignored).
+
+METHOD
+  Sample: seed-1 random 400 of the 2,000 U (unrelated top-1 NN) queries and 200 of the 2,000 H (homolog top-1 NN) queries.
+  Eligibility (all 600, 30 U queries printed in run.log): top1 == nn_pairs.npz b1[q]; class c1 (and a fresh call of the
+  frozen fallback classifier) = unrelated for U / homolog classes for H; (q, t) is an A1 orth11 site record with
+  jac >= 0.3; ortholog rank recomputed from knn_idx.npy top-200 (same-protein dropped) != 1; random comparator in another
+  protein, same site-volume quintile as top1, classifier 'unrelated'.
+  Pocket score (own design): all heavy atoms of lining residues (sites.parquet residues, AFDB v6 model, first fragment);
+  Gaussian-overlap Tanimoto (kernel sigma 1.0 A) maximised over rigid transforms by soft all-pairs weighted-Kabsch EM
+  with sigma annealing 3->1 A from 44 starts (4 proper PCA frames + 40 seeded random rotations); no residue
+  correspondence or sequence order. Variants: elem (atoms typed C/N/O/S), geo (all heavy atoms, untyped),
+  bb (backbone N/CA/C/O + CB only, untyped: ignores residue identity except Gly). Toy checks: rotated+permuted copy
+  = 1.000; random cloud 0.15-0.21; mirror image 0.21-0.29.
+  Statistic: fraction with S_x > S_y (ties 0.5); exact Clopper-Pearson CI and query-root-family cluster bootstrap CI.
+
+ELIGIBILITY: U 400/400 pass all criteria (NN class unrelated by stored and re-run classifier, NN = kNN top-1, ortholog
+  site-equivalent with jac 0.30-1.00, ortholog rank recomputed != 1 [mostly >200], random unrelated + quintile-matched).
+  H 200/200 pass (8 without random comparator, as in the original; 33 queries have ortholog == top1, i.e. ties).
+
+RESULTS (U_unrelatedNN, n = 400)                     agent (n=2000)
+  V1a P(S_NN > S_RAND)
+    elem  0.623 [0.573, 0.670] boot [0.579, 0.668]   S_sup 0.694 [0.673, 0.714]
+    geo   0.605 [0.555, 0.653] boot [0.556, 0.655]   untyped 0.605 [0.583, 0.626]
+    bb    0.610 [0.560, 0.658] boot [0.558, 0.656]
+  V1b P(S_ORTH > S_NN)
+    elem  0.777 [0.734, 0.817] boot [0.736, 0.816]   S_sup 0.857 [0.842, 0.871]
+    geo   0.713 [0.665, 0.756] boot [0.666, 0.758]   untyped 0.669
+    bb    0.787 [0.744, 0.827] boot [0.743, 0.828]
+  median S (elem/geo/bb): NN 0.175/0.244/0.237  ORTH 0.221/0.273/0.362  RAND 0.164/0.231/0.220
+  Agent's S_sup on the same 400 queries: V1a 0.708, V1b 0.855 (so the gap is method, not sample). Per-query outcome
+  agreement with S_sup: V1a 0.73-0.78, V1b 0.77-0.83; Spearman(S, S_sup) 0.74-0.77.
+RESULTS (H_homologNN, n = 200, positive reference): V1a 0.87-0.93 (agent 0.953); V1b 0.41-0.44 with ties as 0.5
+  (agent S_sup on same queries, same tie rule: 0.427).
+
+AGREEMENT
+  V1a: confirmed in direction and significance (all variants, CI excludes 0.5), but effect smaller than S_sup (0.61-0.62
+  vs 0.69); matches the agent's own untyped value (0.605). Unrelated NN pockets are only modestly more similar than
+  volume-matched random pockets (median S difference 0.01-0.02).
+  V1b: direction robustly confirmed - the site-equivalent ortholog pocket is geometrically more similar than the
+  unrelated top-1 neighbour in 71-79 % of queries, including the residue-identity-free backbone variant (0.787) and the
+  untyped all-atom variant (0.713, vs agent 0.669). The headline 0.86 is not reproduced: all three of my variants fall
+  below 0.8, i.e. in the frozen 'mixed' range (bb CI 0.744-0.827 touches 0.8). The typed-score value 0.86 seems
+  specific to S_sup's residue-type matching.
+
+VERDICT: PARTLY
+  Key question answered yes: the conserved ortholog pocket is more similar to the query than the fingerprint's
+  unrelated top hit in a clear majority (~0.7-0.8) by an independent, sequence-free superposition, so 'ortholog
+  outranked' is mostly a fingerprint-resolution effect. But the strength is lower than the 0.86 primary, and under the
+  frozen thresholds my estimates sit in the 'mixed' band, not '>= 0.8'. V1a holds but is a weak effect (~0.61).
+  Caveats: single score family (Gaussian overlap); optimiser heuristic (44 starts); first AFDB fragment only; 400 of 2,000.

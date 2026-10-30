@@ -1,0 +1,6 @@
+metric	implied_share_all_sites	lo	hi	homologous_nn_share	frac_of_homologous_nn
+nn_equiv	0.27342	0.2665	0.27831	0.34478	0.79302
+shift_equiv	0.00046605	0.00027589	0.00066714	0.34478	0.0013517
+any_equiv	0.27673	0.27119	0.28095	0.34478	0.80261
+nn_is_best	0.27281	0.26589	0.27768	0.34478	0.79126
+equiv_or_cath	0.29092	0.28378	0.29604	0.34478	0.84378

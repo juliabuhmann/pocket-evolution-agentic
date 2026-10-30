@@ -1,0 +1,25 @@
+view	stat	n	value	lo	hi
+heavy-atom geo	change in unrelated share vs fingerprint	999	-0.07307	-0.1008	-0.04313
+heavy-atom geo	change in ALL_HOMOLOG share vs fingerprint	999	0.0961	0.07294	0.1192
+heavy-atom geo	change in HOMOLOG_incl_same_fold_unclear share vs fingerprint	999	0.0961	0.07251	0.119
+heavy-atom geo	P(top-1 == fingerprint top-1)	999	0.1191	0.09989	0.1375
+heavy-atom geo	P(top-1 homologous | fingerprint top-1 unrelated)	489	0.2556	0.2208	0.2922
+heavy-atom geo	median fingerprint rank of top-1	999	54		
+heavy-atom geo	median scored candidates	999	200		
+backbone+CB	change in unrelated share vs fingerprint	999	-0.1161	-0.145	-0.08659
+backbone+CB	change in ALL_HOMOLOG share vs fingerprint	999	0.1401	0.1132	0.1637
+backbone+CB	change in HOMOLOG_incl_same_fold_unclear share vs fingerprint	999	0.1401	0.1129	0.1638
+backbone+CB	P(top-1 == fingerprint top-1)	999	0.1151	0.0965	0.1343
+backbone+CB	P(top-1 homologous | fingerprint top-1 unrelated)	489	0.3006	0.2642	0.3412
+backbone+CB	median fingerprint rank of top-1	999	54		
+backbone+CB	median scored candidates	999	200		
+V3 S_sup	change in unrelated share vs fingerprint	999	-0.1091	-0.1388	-0.07661
+V3 S_sup	change in ALL_HOMOLOG share vs fingerprint	999	0.1502	0.1245	0.1743
+V3 S_sup	change in HOMOLOG_incl_same_fold_unclear share vs fingerprint	999	0.1522	0.1268	0.177
+V3 S_sup	P(top-1 == fingerprint top-1)	999	0.1161	0.09595	0.1366
+V3 S_sup	P(top-1 homologous | fingerprint top-1 unrelated)	489	0.3211	0.286	0.3611
+V3 S_geo	change in unrelated share vs fingerprint	999	-0.006006	-0.03627	0.027
+V3 S_geo	change in ALL_HOMOLOG share vs fingerprint	999	0.02603	-0.0009631	0.05055
+V3 S_geo	change in HOMOLOG_incl_same_fold_unclear share vs fingerprint	999	0.02903	0.001905	0.05457
+V3 S_geo	P(top-1 == fingerprint top-1)	999	0.08208	0.06779	0.09773
+V3 S_geo	P(top-1 homologous | fingerprint top-1 unrelated)	489	0.2004	0.1653	0.2398

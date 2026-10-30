@@ -1,0 +1,7 @@
+set	variant	V1a_n	V1a_P	V1a_CI_lo	V1a_CI_hi	V1b_n	V1b_frac	median_ratio_NN	median_ratio_ORTH	median_ratio_RAND
+U_unrelatedNN	S_sup all	2000	0.694	0.6733	0.7141	2000	0.8565	0.7143	0.75	0.625
+U_unrelatedNN	S_min all	2000	0.63	0.6084	0.6512	2000	0.8585	0.7143	0.75	0.625
+U_unrelatedNN	S_sup size ratio>=0.8	224	0.7411	0.6785	0.7971	342	0.9006	0.7143	0.75	0.625
+H_homologNN	S_sup all	1915	0.953	0.9425	0.962	1998	0.3073	0.8235	0.7802	0.6
+H_homologNN	S_min all	1915	0.9457	0.9346	0.9554	1998	0.3283	0.8235	0.7802	0.6
+H_homologNN	S_sup size ratio>=0.8	295	0.9797	0.9563	0.9925	672	0.2321	0.8235	0.7802	0.6
