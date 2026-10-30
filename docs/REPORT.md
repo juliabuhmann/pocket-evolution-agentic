@@ -2,6 +2,8 @@
 
 Status: version 5 (2026-10-29; v5 adds the §3.6 stress test of the crowding result and revises the title, abstract and discussion accordingly), written by an AI agent from the project's result summaries, verification reports, three round-3 reviews (reviews/R3_*.txt; responses in Appendix B) and a release audit (reviews/RELEASE_AUDIT.txt). Every number comes from a results file named in the text or in CLAIMS.md (C1–C22), or is marked as derived. Independent re-implementation by a second agent covers the A1 and A2 point estimates, the A3 headline counts and ORs, the A3 catalogue counts (including lineage-merged events), A2X (cosine and taxonomy tables), A3Y, A2Y, the catalytic-triad control, the Foldseek NN check, V2, V3b, and V1 and V3 (partly: V1 direction confirmed with method-dependent magnitude; V3 numbers reproduced, geometry-only reading not). Not independently verified: the A3X moiety check, AF3 co-folding, the per-class E3 ORs, the calibration split and the named control panels; this is noted where they appear. No human has checked the analyses or this text. Each number's status is marked: **pre-registered** (PREREG.md), **post hoc** (added after seeing results) or **exploratory** (not pre-registered).
 
+> **File locations in this repository:** the process documents named in this report (PREREG.md, DEVIATIONS.md, CLAIMS.md, DESIGN.md, RESEARCH_TREE.md, LESSONS.md, LITERATURE.md, reviews/) are in `process/`; DATA.md is in `docs/`. REPRODUCE.md at the repository root supersedes the rerun order in §5. Run logs are not included.
+
 ## Abstract
 
 We studied how ligand-binding pockets evolve across 1,781,400 pocket sites on 453,269 AlphaFold DB proteins from 46 reference proteomes. Sites come from BURROW pocket calls and are compared with learned pocketcompare fingerprints. Each pair is classed with Ancestra orthology, OMA and annotation-based homology layers, and ligands come from experimental labels.
@@ -427,8 +429,8 @@ So the A2Y statement that a conserved ortholog site is rarely the top match (9 %
   7. Verification: results/*/verification*; results/a2x, a2y, a3y/VERIFICATION.txt; results/a3/VERIFICATION_catalogue.txt; results/controls/VERIFICATION_triad.txt; results/a2/nn_foldseek_check/VERIFICATION.txt (some verifier code is not committed); results/a4/REVIEW.md. Toy tests: scripts/*/tests.
   8. Figures: `.venv/bin/python scripts/report/make_figures.py` writes figures/fig1–5 at 150 dpi from the results tables.
 - **Reproduction check** (reviews/REPRO_CHECK.txt, agent-run). All 10 toy and unit test files pass. A rerun of the A2 and A3 pipelines and the figure script reproduced 274 files byte-identically and 4 within ≤ 1e-14; Foldseek alignments were read from cache. The check lists remaining documentation gaps (e.g. BioLiP and cached-MSA licences unconfirmed).
-- **Setup.** README.md gives the entry point. requirements.lock.txt pins the Python environment.
-- **Claims.** CLAIMS.md (C1–C18) maps headline numbers to files, scripts and verifiers.
+- **Setup.** README.md and REPRODUCE.md give the entry point. requirements.lock.txt pins the Python environment.
+- **Claims.** CLAIMS.md (C1–C22) maps headline numbers to files, scripts and verifiers.
 
 ## Appendix A: supplementary details
 
