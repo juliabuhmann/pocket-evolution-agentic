@@ -149,3 +149,9 @@ The code in this repository is MIT-licensed (LICENSE). Third-party data (AlphaFo
 UniProt, BioLiP, ChEBI, OMA, TED, ECOD, Pfam, NCBI taxonomy, AF3 weights, cached MSAs) keep their own licences
 and terms; see docs/DATA.md. Restricted data (AF3 weights, BioLiP, lab-internal MSA caches) are not included and
 must not be redistributed.
+
+### Research briefing (docs/paper/)
+`uv run --no-project --with typst==0.15.0 python scripts/briefing/build_paper.py` compiles
+`docs/paper/pocket_evolution_briefing.typ` into `docs/paper/pocket_evolution_briefing.pdf`. The figures it uses come from
+`figures/` and `results/a4/pocket_chemistry.png`. Its numbers were transcribed from docs/REPORT.md, process/CLAIMS.md
+and the results files (claim IDs in brackets); the build only typesets them.
