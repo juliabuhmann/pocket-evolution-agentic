@@ -1,0 +1,60 @@
+R3 - structural-evolution review of REPORT.md v2 (+ A4 DEEP_DIVES/REVIEW, A3_summary, LITERATURE, TOOLS) | AI agent, 2026-10-29, read-only
+OVERALL: Biology is mostly interpreted with restraint. Deep-dive verdicts and the two-sided aaRS reading are sound. The
+main weakness is the ribosomal-protein (RP) signal, which carries the OR 15.5 headline as "ligand-supported analogy".
+It is better read as surface similarity among proteins that bind one shared partner (rRNA), measured on monomer
+models of proteins that fold properly only in the ribosome.
+
+[1 HIGH] RP/rRNA signal (Abstract, 3.3, 4): rename it and demote it.
+ - rRNA-contact surfaces are not ligand pockets. They are basic grooves that rRNA fills in the assembled particle,
+   and they look like cavities only in AFDB monomers. Many RP extensions are disordered off the ribosome (Klein,
+   Moore & Steitz 2004 JMB 340:141). pLDDT >= 70 removes only part of this.
+ - The shared label is near-certain: every RP pair "shares nucleic acid" because all RPs sit in ribosome entries.
+   The OR mostly measures "the fingerprint groups RP surfaces" (charge, assembly context). That is adaptation to one
+   RNA partner within one co-evolving complex, not independent convergence on a binding geometry.
+ - Weakly "unrelated" at best. RPs are LUCA-age and several share ancient folds (SH3-like/KOW, OB, RRM-like, Zn
+   ribbon); Alva et al. 2015 trace many ancient fragments to RPs; see also Petrov et al. 2014 PNAS and Melnikov et
+   al. 2012 NSMB.
+ - Edit: call it "shared-partner rRNA-surface similarity (not small-molecule pockets)". Make the no-RP and
+   small-molecule ORs the biological headline for analogy and keep 15.5 as the pre-registered number with this
+   caveat. Check that RP pairs are not the same universal RP family (uS/uL/eL naming; mito vs cytosolic) split by
+   Ancestra or the annotations.
+[2 HIGH] Analogy vs convergent evolution: mostly correct, with slips.
+ - l.378 "The convergence we detect is real..." and l.387 "convergence toward a few compact geometries": use
+   "analogy" or "independent recruitment of the same cofactor". The preceding paragraph says strict convergence is
+   not shown.
+ - "Independent-origin tier" is a misnomer. Deep conservation in each lineage shows the sites are old; independent
+   origin rests only on the unrelatedness call. Rename it, e.g. "deeply conserved on both sides", and use 1:1,
+   contamination-filtered orthologs (A4).
+ - Cite Doolittle 1994 (in LITERATURE). Add: for rigid cofactors (heme, PLP, FeS, Zn), similar pockets on unrelated
+   folds most plausibly reflect binding physics (Skolnick & Gao). This is analogy, with no evidence of selection for
+   pocket similarity.
+[3 MED] Deep dives: verdicts sound. PLP (Lys from opposite ring faces) is the clearest mechanistic analogy; cite Jansonius 1998 COSB (used in REVIEW.md, missing from the references). Carry the heme 79x family-pair inflation into the Discussion: 493/119 events are family-pair counts, not independent origins.
+[4 MED] aaRS: the two-sided reading is right, but say the failure was foreseeable. Class I/II is the textbook case
+   of reaction-level convergence on different architectures (Eriani 1990; Arnez & Moras 1997; cite both).
+   "Genuinely dissimilar" partly rests on the descriptor under test, so lean on the literature, not on the 0.17 %.
+   The panel lacks canonical geometric convergence: the Ser-His-Asp/Glu triad (chymotrypsin / subtilisin /
+   alpha-beta hydrolase; Buller & Townsend 2013 PNAS) and carbonic anhydrase alpha vs beta/gamma. Say "recall for
+   convergent catalytic geometry is untested" rather than "low", or add these as a follow-up.
+[5 MED] Descent: in line with the literature, with missing nuance.
+ - Site presence at an aligned position is a weak function proxy. Paralogs often keep the pocket and change
+   specificity (Medvedev 2019; Khersonsky & Tawfik 2010), so OR 1.26 tests pocket retention, not the functional
+   ortholog conjecture. Cite Chen & Zhang 2012 (in LITERATURE). The length confound is partly biological
+   (domain gain/loss after duplication; older duplications), not only technical.
+ - "~31 % retained between bacteria and eukaryotes": survivorship bias, since only identifiable, conserved
+   orthologs enter that bin.
+ - Ligand-site OR 2.17 agrees with Capra & Singh and Panchenko et al. 2004 (cite). Detection-ceiling differences
+   for deeper, better-scored labelled sites remain a confound; keep the existing note.
+[6 MED] Missing structure caveats (add to Limitations "Structures").
+ - AF models of orthologs are not independent: shared MSAs/templates and memorised PDB site geometry may inflate
+   pocket retention and shape similarity relative to real structures. Labelled proteins (with PDB entries) get
+   template-quality models, which confounds labelled vs unlabelled contrasts (OR 2.17, A2X, A3Y).
+ - Apo models without metals or cofactors: cofactor sites are often modelled holo-like, but cryptic and induced-fit
+   sites are missed (TOOLS: BURROW gives no gain there). Cite Saldano et al. 2022 Bioinformatics or AlphaFill.
+ - Monomer-only: active sites at homo-oligomer interfaces (PLP fold-type I/II dimers, many NAD(P)/FAD enzymes) are
+   truncated. This plausibly contributes to the PLP fold I vs IV control miss and the cysM 5/15 coverage.
+ - pocketcompare was trained with AF-dimer interface pairs (TOOLS.md). It may reward interface-like basic
+   surfaces, which bears on [1].
+[7 LOW] Adenine-nucleotide/FAD/NAD events: flag Rossmann-like vs P-loop pairs as beta-alpha-beta remote-homology
+   candidates (Laurino 2016; Longo 2020; LITERATURE 2.6), not as analogy.
+[8 LOW] "Unexplained similarity 8-9x analogy": add that much of it is expected pocket-space degeneracy (Skolnick & Gao 2013), not a third evolutionary process.
+Not needed: changes to the E1/E2/NN logic. The base-rate argument is correct and clearly presented.

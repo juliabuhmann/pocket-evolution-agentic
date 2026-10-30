@@ -1,0 +1,60 @@
+R3 external PI review of REPORT.md v2 (2026-10-29). Reviewer: agent acting as external PI (molecular evolution /
+structural bioinformatics).
+OVERALL. Unusually honest, well-controlled report. Q1 (descent) is answered directly and convincingly (controls,
+ceiling, OMA replication, length/sampler caveats on H1 surfaced rather than buried). Q2/Q3 are answered with appropriate
+hedging; "convergence real but chemically unsurprising" is the right register. Q4 is answered, but the headline is split
+across three views (NN, A3Y, E2), so a reader leaves without one sentence. Main risks: the ribosomal component is
+labelled "analogy" and drives the convergence headline; "descent" in the NN view is mostly unmapped homologous-protein
+neighbours, not site-equivalence; the 51% "unrelated" NN share is presented as a biological quantity when it is largely
+what extreme-value statistics of the null predict. Ready after the edits below; none needs new compute except E6.
+
+RANKED EDITS
+1. Do not count ribosomal rRNA surfaces as convergence (Abstract, 3.3, 4). Ribosomal proteins belong to one machine
+   that arose once and bind one RNA. Their similar rRNA-contacting surfaces co-adapted to a shared partner. They are not
+   independent origins, and some r-protein folds (OB, KH, RRM-like) may be ancient homologs that the annotation layers
+   miss. Lead the Analogy paragraph and the Q2 answer with the small-molecule OR 6.8 [3.6, 13.1] and the no-ribosome
+   A3Y 4.9 %. Present 15.5 as the pre-registered number, "84 % from ribosomal RNA-binding surfaces (not independent
+   origins)". The same applies to 4 "Q3", where 9.7 % should not be quoted before 4.9 %.
+2. Add a one-line answer to each of Q1-Q4 at the top of section 4 (or as a box after the Abstract). Suggested Q4 line:
+   "A pocket's closest match in another protein is homologous in ~35 % of cases (69-75 % for ligand-bound sites, about
+   10x random). Ligand-supported convergence accounts for ~5 % of labelled sites outside the ribosome. About half of all
+   nearest matches are unrelated pockets without ligand support, consistent with generic shape matches." Right now the
+   reader has to reconcile 35 / 44 / 69 / 3-10 % on their own.
+3. Reframe the 50.7 % "unrelated" NN share (Abstract, 3.2, 4 "How common"). Each site's top-1 is a maximum over ~1.8 M
+   candidates, 77 % of them unrelated, and τ is the 99.9th percentile, so ~1,000+ random unrelated partners per site are
+   expected above τ. Fig 5a shows that unrelated neighbours dominate every bin below 0.85. State explicitly that most of
+   this share is the expected tail of the null (fingerprint resolution), not "geometric similarity" or "convergence". Remove
+   the implication in 4 that it is mostly "unannotated shared function or deep homology".
+4. Qualify "descent" in the NN/A3Y views. Only 0.153 of the 0.693 descent share is site-equivalent. 0.53 of queries
+   are homologous neighbours that A1 does not map, though mapped pairs are almost always equivalent (non-equivalent
+   0.008). Say "homologous neighbour (site equivalence verified for x %)" wherever 35 %, 44 % or 69 % are quoted, or run E6.
+5. Replace "confirm unrelated folds" (Abstract, 3.4, 4) with "found no evidence of homology". By the report's own
+   numbers, Foldseek detects 8-36 % of annotation remote homologs and trap pairs leak 16-50 %. TM < 0.5 does not
+   confirm independent origin (heme: two all-alpha folds). C13's wording "negligible" should likewise be "below
+   detection by whole-chain Foldseek".
+6. AF3 (3.4.6). Do not leave a placeholder in a near-final report. Either report the runs against the PREREG
+   criteria (af3_results.tsv currently holds one row, a decoy that is not placed) or move the section to Limitations as
+   "not completed". Do not interpret partial runs.
+7. Prior work. The novelty claims (4, items 1-2) are plausible but should read "to our knowledge". Add the
+   binding-site-comparison benchmarks this work relies on implicitly: TOUGH-M1 (Govindaraj & Brylinski 2018) and
+   ProSPECCTs (Ehrt et al. 2018) are benchmarks of fold-unrelated pockets with similar ligands, i.e. prior evidence for
+   E3-type analogy. Add pocket-conservation work (Pocketome, Kufareva et al. 2012; ConSurf-type conservation of binding
+   sites). Note that Zillmer & Walther's sub-linear pocket/fold growth predicts the generic-match remainder (edit 3).
+   Novelty item 5 ("verified NN-level split") overstates: A3Y is exploratory and matched on volume only.
+8. Consistency. The corrected unrelated share appears as 50.5, 50.6 and 50.7 %: use one number and give its source.
+9. Clarity. Move the E2 algebra, per-class lists and A3X to a supplement; cut the Abstract's ~40 numbers to ~12.
+
+UNDERCLAIMING. Two results deserve more prominence. (a) Ligand-bound sites are retained more often in orthologs
+(OR 2.17) and have homologous nearest neighbours 69-75 % of the time, against 35 % for all sites. This is the cleanest
+evidence that functional pockets descend. (b) The aaRS analysis (class I vs II below random, 0.17 % vs 1.1 %) is
+a positive finding: textbook functional convergence without geometric convergence. Say so in the Abstract.
+
+SINGLE ADDITIONAL ANALYSIS (<= 2 h, existing data) -- E6: site equivalence of homologous nearest neighbours.
+Take a seed-0 sample of 50,000 sites whose top-1 neighbour is homologous (ortholog/paralog/remote; all sites), plus
+all 8,743 labelled sites. Align the protein pair with the A1 pipeline (parasail NW, BLOSUM62; Foldseek alignment
+for remote homologs, as in PREREG A.5) and report the site-equivalent fraction (Jaccard >= 0.3), with the shift
+control. For sites with an A1 site-equivalent 1:1 ortholog, also report the rank of that ortholog site in the
+site's top-200 kNN. Together these turn "the nearest pocket is in a homolog" into "the nearest pocket is the same site
+in a homolog", which is the claim Q1/Q4 need. They also tell whether the 51 % unrelated share reflects missing homologs
+in 46 proteomes or homologous sites being out-ranked by null-tail unrelated matches (edit 3). Everything needed exists:
+A1 code, nn_pairs.npz and the kNN. Report it as post hoc.

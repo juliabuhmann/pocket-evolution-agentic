@@ -1,0 +1,70 @@
+RELEASE AUDIT of REPORT.md (v3, commit 4996ae0), 2026-10-29. REPORT.md not edited.
+Scope: about 440 numeric values checked (abstract, methods, results, discussion, tables, captions, appendices,
+plus 12 literature numbers), 34 citations/DOIs, all cited paths, figures 1-5. Rounding allowed.
+Result: 9 mismatches (mostly minor; none changes a headline), 1 stale CLAIMS value, 8 unsourced numbers,
+and status-label inconsistencies (main one: A2Y).
+
+A. MISMATCHES
+line | number in report                         | source value                                   | file
+120  | "about a third of non-retention" is       | (1-0.642)/(1-0.375)=0.57 (ceiling 0.642);      | results/a1/A1_summary.md (derived)
+     |   from pocket calling                     |   (1-0.546)/0.625=0.73 (fragment ceiling); a   |
+     |                                           |   third is not derivable either way            |
+165  | ~1,300 unrelated partners above tau/site  | 1.2198e12 x p_u 0.00101 x 2 / 1,781,400 = 1,383 | results/a2/e1_rates.tsv, A2_summary.md s2
+191  | ~12x the homologous high pairs            | 1.23e9 / 9.67e7 = 12.7 (~13x)                  | results/a2/e1_rates.tsv
+234  | A1 confirms site equivalence for 15 %     | 0.153 is the all-site NN row; for the labelled-| results/a3y/A3Y_summary.md
+     |   of queries (labelled-only context)      |   only view it is 0.050 (0.045 no-ribosome)    |
+244  | only catalase vs peroxidases reaches tau  | cyt_b5 vs globin 0.073 >= tau (highest); also  | results/a3/A3_summary.md s4;
+     |   (2 % of pairs)                          |   catalase-cyt_b5 0.010, catalase-globin 0.002,| results/a3/controls_group_pairs.tsv
+     |                                           |   GR-acylCoA_DH 0.002, others 0.001            |
+245  | trap QC: PK vs ATP-grasp 16 %, PBP I/II   | matches A3 controls (0.164/0.500), but the     | results/orthology/trap_qc.tsv vs
+     |   50 %                                    |   pre-registered trap QC file (PREREG A.13)    |   results/a3/A3_summary.md
+     |                                           |   gives 0.252/0.848; the report doesn't say    |
+     |                                           |   which source it uses                         |
+250  | alpha/beta-hydrolase/SGNH pairs ~47th-61st| cross-fold medians 45.9-60.8; the within-fold  | results/controls/triad_control.txt
+     |   pct medians, <= 0.1 % above tau         |   ab-ab and SGNH-SGNH pairs are 64.1-68.3 pct, |
+     |                                           |   0.3-0.6 % >= tau (wording says "involving")  |
+283  | PLEKHA8 contacts in site 0.97             | reviewer gets 30/33 = 0.91 (other chain copy); | results/a4/REVIEW.md:58 vs DEEP_DIVES.md
+     |                                           |   the two sources disagree                     |
+393  | CLAIMS.md (C1-C13)                        | ledger has C1-C17 (line 3 says C1-C17)         | CLAIMS.md
+(ledger) CLAIMS C7 "50.5 corrected"          | 0.5064; REPORT 50.6 % is correct, CLAIMS stale  | results/a2/nn_foldseek_check/SUMMARY.txt
+
+B. NUMBERS NOT IN results/** OR CLAIMS.md
+- l.56  552,810 proteins; 6,546,851 ortholog pairs: only in logs/orthology_tables.log.
+- l.360 BURROW recall ~70 %; l.362 hit@100 0.078, TOUGH-M1 ROC-AUC 0.699: only in docs/TOOLS.md / DESIGN.md.
+- l.378 "~24 h": no source. l.285 "two nematode proteomes contamination-prone": no source.
+- l.228-233 356 / 848 sites and "58 %": derived (share x n), consistent with A3Y shares; not stated in a file.
+- l.33 "400-1,000 representative shapes": LITERATURE.md gives ~400-1,300; acceptable but narrower.
+
+C. STATUS-LABEL PROBLEMS
+1. A2Y verification status contradicts itself. results/a2y/VERIFICATION.txt exists (commit 0b5e24b, before REPORT
+   v3; 0.944/0.905/0.745/0.094, rank-1 0.100), CLAIMS C14/C15 cite it, line 3 and the Fig. 5 suptitle call it
+   re-implemented. But lines 160, 271 (Fig. 5e caption), 377 and 429 say "not yet verified"/"unverified", and the
+   verification lists at lines 102 and 391 omit A2Y. A2Y_summary.txt header also stale. Source labels A2Y
+   "exploratory, post hoc"; report says only "exploratory".
+2. "verified" goes beyond what was checked:
+   - l.172/175/416 A2X: VERIFICATION.txt checks only the cosine-bin and taxonomy tables, not site-property
+     strata or the per-proteome range; A2X_summary.md header still says "not independently verified".
+   - l.177/191 E1/E2: results/a2/VERIFICATION.md checks point estimates only (no CIs, size-only 1.09/~0.2 %,
+     family-weighted NN, OMA RR 39.1). The verifier gets same-fold RR 0.77 (report 0.94) and A_unclear 0.080
+     (report 0.0716; upper bound ~10.8 % vs 9.8 %); both are inside the CIs.
+   - l.212, 237, 239-245: per-class ORs, calibration and named controls (incl. aaRS, C10) are not re-implemented
+     (results/a3/VERIFICATION.md l.62-63) but carry no "unverified" label.
+3. l.237 calibration: not in PREREG.md, no pre-registered/post-hoc label.
+4. l.254 catalogue "not independently verified": VERIFICATION.md ("E3 + catalogue") hand-checks catalogue rows;
+   only the event counts and the deep-conservation tier are unverified. "Partly verified" is more accurate.
+5. l.74 H1 CIs cluster on Ancestra root family, but PREREG says CATH superfamily first; the change is admitted
+   in A1_summary but has no DEVIATIONS.md entry. l.72 pair-set caps (250,000 of 830,556) are also not in
+   DEVIATIONS.
+6. l.436 (App. B) says the A3Y_summary status line is stale; the file already says "independently
+   re-implemented", so this remark is outdated. results/a3/A3_summary.md header is stale ("not independently
+   verified").
+7. CLAIMS C16 "vs alpha/beta <= 0.03 %": source prints 0.000 (3 dp); unverifiable precision (report l.250 fine).
+8. Triad control: many cross-fold triad pairs are not classed unrelated (unrel 0.10-0.26); not mentioned.
+   All other labels (A1 and H1 pre-registered, length restriction post hoc, small-molecule E3 post hoc, triad
+   post hoc, NN view primary per A.1, E2 secondary, family weighting per A.12, A3X/AF3/Foldseek NN unverified)
+   agree with PREREG.md, DEVIATIONS.md and the VERIFICATION files.
+
+D. PATHS, FIGURES, CITATIONS
+- Every cited path exists (incl. results/a2/nn_foldseek_check/SUMMARY.txt, results/a4/af3/AF3_SUMMARY.md,
+  numbered script ranges, scripts/*/tests, results/*/verification*). figures/fig1-fig5 PNGs all exist.
+- All 34 author-year citations and DOIs appear in LITERATURE.md; intro literature numbers match it.

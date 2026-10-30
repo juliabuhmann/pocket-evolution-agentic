@@ -1,0 +1,58 @@
+REPRODUCIBILITY CHECK - 2026-10-29, agent-run (not human-verified). Base commit 4996ae0 (+1afe509 landed mid-check).
+Node: 64 CPU / 501 GB / 4x Quadro RTX 6000; used GPU 0 (pipelines) and GPU 1 (tests, figures); <= 12 Foldseek threads.
+
+1. TOY / UNIT TESTS (.venv/bin/python <file>) - all 10 exit 0, no FAIL lines
+   scripts/homology/tests_pairs.py, a1/tests/test_a1_core.py, a2/tests/test_a2lib.py, a3/tests/test_a3lib.py
+   (all_passed true), orthology/tests/test_tables.py + test_classify.py ("ALL ... PASSED"),
+   sites/tests/test_sites.py, test_ligands.py, audit_joins.py, audit_residue_letters.py: PASS.
+
+2. PIPELINE RERUN (A2_GPU=0 A3_GPU=0; scripts have no output-dir option -> ran in place after backing up
+   results/, figures/, logs/, data/large/a2, data/large/a3 and taking sha256 of 278 files before/after)
+   bash scripts/a2/run_a2.sh  exit 0, 14.6 min     bash scripts/a3/run_a3.sh  exit 0, 25.7 min
+   .venv/bin/python scripts/report/make_figures.py  exit 0
+   Result: 274 files byte-identical, 4 within tolerance, 0 differ:
+     byte-identical: tau.json, nn_meta.json, e1_e2_meta.json, e3_main.tsv, e3_summary.json, e3_per_class.tsv,
+       e3_by_relationship_class.tsv, catalogue_counts.tsv, controls_aaRS.json, calibration.json,
+       all data/large/a2|a3 npz/npy/parquet, figures/fig1-5.png
+     float noise only (max |diff| or rel diff): e1_rates.tsv 6.3e-15, e2_decomposition.tsv 2.2e-16,
+       nn_composition.tsv 8.3e-16, a3/e3_inferred_sensitivity.tsv 1e-14  (bootstrap CI last digits)  -> PASS (<=1e-9)
+   These 4 files were restored to the committed versions (git checkout); logs/a2, logs/a3 restored from backup
+   (rerun logs kept in scratch only). Working tree left as found except the new README.txt and this file.
+   Caveat: Foldseek/TM alignments were served from cache ("to align 0", "to run 0") in a2/05 and a3/02, so the
+   Foldseek computations themselves were not re-executed. Upstream steps (data fetch, sites, orthology/Ancestra,
+   kNN, A1, a2x/a2y/a3x/a3y, A4, AF3) were not rerun.
+   The 3 "new" files seen (a2/nn_foldseek_check/VERIFICATION.txt, a3/VERIFICATION_catalogue.txt,
+   controls/VERIFICATION_triad.txt) came from concurrent commit 1afe509, not from the pipelines.
+
+3. DATA.md COVERAGE (grep of scripts for data/raw, /cluster paths, URLs)
+   Checksums verified now: data/raw/sha256_static.txt (15 files OK), sha256_ligand_refs.txt (9 OK),
+   data/checksums/atlas_tier1.sha256 (324 atlas files OK).
+   MISSING rows (used by scripts, absent from DATA.md):
+   - NCBI taxdump (taxdmp_2026-10-01.zip, md5 in data/raw/ncbi_taxdump/SOURCE.tsv; fetch_taxdump.sh; fallback
+     $ATLAS_DIR/ncbi)
+   - ChEBI flat files (ftp.ebi.ac.uk/pub/databases/chebi; sites/00_fetch_ligand_refs.sh; sha256_ligand_refs.txt)
+   - BioLiP ligand_list (artifact list; same script)
+   - Local PDB mirror $PDB_MIRROR (a4/common_a4.py, a4/07_review_checks.py)
+   - PDBe graph-api ligands + entry-files downloads (af3/a4_pdb_compare.py)
+   - ColabFold MSA server api.colabfold.com -> committed data/af3_msas/*.a3m (af3/colabfold_msa.py)
+   - EBI Proteins coordinates API (probe_gene_coordinates.py; probe only)
+   - Crossref API (literature/verify_refs.py; reference checking only)
+   - Ancestra run outputs data/ancestra/ (derived; produced by run_ancestra_tier1.sh) - no row
+   INCOMPLETE rows: checksum "-" for AFDB v6 tars, AF3 CCD, AF3 cached MSAs, homology_labels.parquet, Foldseek DB;
+   licence "see repo" for burrow/pocketcompare/pocketcompare-agents/Ancestra (all MIT per LICENSE files);
+   BioLiP licence unconfirmed; AF3 cached MSAs licence UNKNOWN (lab-internal).
+   Software: .venv (Python 3.11.16, uv; torch 2.15.0+cu132, numpy 2.4.6, pandas 3.1.0, scipy 1.17.1) has NO
+   committed lockfile/requirements and is not created by install_envs.sh -> add `uv pip freeze > requirements.lock`
+   and a creation step. conda_envs/usalign and uv_python are not created by install_envs.sh either.
+
+4. GIT STATUS
+   Clean before the check; only untracked file now is README.txt (to commit as README.md) + this file.
+   Ignored-but-in-results: results/a2/nn_foldseek_check/pairs_unrelated.tsv (84 MB) and
+   results/a3/catalogue_pairs_inferred.tsv (36 MB; .gz copy is committed) - correctly ignored (size).
+   All ignored data/derived/*.parquet|tsv are regenerable by scripts; data/raw, data/large, data/foldseek,
+   data/af3_models (weights, no redistribution), repos/, conda_envs/, .venv/, logs/ correctly ignored.
+   Note: logs/ is ignored, so run logs cited in REPORT are not in the repo. Verifier code for a2x/a3y is not
+   committed (REPORT section 5 already states this). Largest tracked file 19 MB (atlas_accessions.tsv).
+
+VERDICT: A2, A3 and figures reproduce from committed code to <= 1e-14; gaps are documentation (DATA.md rows,
+.venv lockfile), not results.

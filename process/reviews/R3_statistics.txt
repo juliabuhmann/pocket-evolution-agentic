@@ -1,0 +1,60 @@
+R3 statistics review of REPORT.md v2 (2026-10-29). 
+Verdict: numbers are almost all consistent; two framing errors against the primary estimand and one per-class
+mis-categorisation need fixing before release. Edits ranked by importance.
+
+MUST FIX
+1. "Descent dominates" contradicts the primary NN estimand. Primary top-1 NN (all 1.78 M sites): homologous
+   0.345 (0.156+0.071+0.077+0.041) vs unrelated 0.507 (A2 §5). Family-weighted (pre-registered A.12 sensitivity):
+   homologous 0.069 vs unrelated 0.457. Even in exploratory A3Y labelled-only view, descent 0.438 < unrelated
+   0.097+0.433 = 0.530. Only the A3Y "NN among all sites" row (0.693, labelled sites only) supports "dominates".
+   Edit Discussion "In short: descent dominates a pocket's closest relatives" -> "homology is ~11x enriched
+   among nearest neighbours (34.5 % vs 3.2 % random) but a minority; it is the majority only for experimentally
+   labelled sites (69 %, exploratory)". Revisit the title clause "descent by orthology dominates where homology
+   exists": among homologous NNs orthologs are 15.6/34.5 = 45 %, not a majority; state what "dominates" refers to.
+2. Per-class E3 categories (§3.3) are inconsistent with e3_per_class.tsv. Listed "not enriched" but BH q < 0.05:
+   NAD(P) (q 0.0032, CI 0.37-4.87), carbohydrate (q 0.023, CI 0.47-5.15); peptide has q 0.008 with OR 0.63
+   (depletion); "other" q 0.0022, CI 0.98-2.67. So 7 of 19 testable classes have q < 0.05 with a CI covering 1.
+   Fix the lists, and add one sentence: the permutation p permutes labels among sites within strata and ignores
+   family clustering, so it is anti-conservative; base per-class inference on the cluster-bootstrap CI (or BH on
+   bootstrap p). Same logic for the headline: write "permutation p <= 1/1001 (floor; ignores clustering);
+   inference rests on the cluster-bootstrap CI", not "p = 0.001, the minimum attainable" as a strength claim.
+3. Label exploratory numbers where they carry conclusions. Discussion "In short ... Ligand-supported analogy is a
+   real but minor component (~5 % outside the ribosome)" and Abstract "Analogy" rely on A3Y (exploratory) - add
+   "(exploratory)" there and in the Q3 bullet. Abstract E2 sentence ("ancestry explains only 3-10 %") -> add
+   "(secondary pair-universe estimand)".
+
+SHOULD FIX
+4. NN-view CI method is misdescribed. §2 says A2 CIs are "two-way cluster bootstrap over CATH SF/root family";
+   A2_summary §5 says NN shares use "95 % one-sided cluster-bootstrap CIs (query-site cluster)". State that NN CIs
+   cluster on the query side only (neighbour-side dependence ignored; CIs likely too narrow). Likewise A3Y CIs
+   cluster by query root family with exp_i fixed (random-partner uncertainty and neighbour clustering ignored).
+5. E2 upper bound is mostly missing annotation: A_unclear 0.071 = undetermined term 0.0716 + same-fold -0.0004.
+   Say so; "3-10 %" should read "2.7 % (descent) up to 9.8 % if all undetermined excess is ancestral". Remote term
+   CI includes 0 [-0.0024, 0.0217].
+6. Base-rate sentence (§3.2) lists ortholog 1.3e8 and paralog 1.3e10 vs unrelated 1.22e12 (ratio ~93:1) but the
+   stated ~25:1 needs remote homologs (3.68e10): (1.33e8+9.5e8+1.22e10+3.68e10)=5.0e10 -> 24.4:1. Add remote N_c.
+   "Even a 0.1 % exceedance rate" -> "by construction p_u ~ 0.1 % (tau = 99.9th pct), giving ~1.2e9 high pairs";
+   homologous high pairs ~1e8 (my computation from N_c x p_c), ~12x fewer.
+7. Calibration (§3.3): small-molecule precision is 0.037 in the fit half vs 0.080 in the report half (A3 §2).
+   Report both; a 2x swing between family halves means precision is family-dependent, not calibrated.
+8. Effective sample size: E3 signal rests on ~43 effective families (ribosomal) and the small-molecule catalogue
+   on ~29.5; per-class ORs with CIs to 7,557 (FeS) or 129.9 (heme) show percentile-bootstrap instability with few
+   clusters. Add one sentence; "about 43 effective families" in Discussion is attached to the 374 macromolecular
+   lineage-merged events, but VERIFICATION.md computed it for the 10,378 nucleic-acid E3 pairs - reword.
+9. "About half of [9.7 %] is ribosomal": shares use different denominators (8,743 vs 7,259; "without" drops
+   queries whose NN is ribosomal, i.e. conditions on the outcome). In counts: 0.097x8743=848 vs 0.049x7259=356
+   -> ribosomal ~58 %. Give counts.
+
+MINOR / CONSISTENCY
+10. Small-molecule count-matched size-only OR: REPORT 0.94 vs A3_summary 0.93 (verifier 0.943). Pick one source.
+11. Corrected unrelated share: REPORT 50.6 % (full Foldseek) vs CLAIMS C7 "50.5" (20k, Foldseek-or-TM) - name the
+    h used. Foldseek recall of NN remote homologs: 36 % (§3.2, 500 pairs) vs 35 % (§3.5, 64,970); random remote
+    pairs: 8 % (A3, 300 pairs) vs 12.4 % (SUMMARY.txt, 20k) - use the larger samples throughout.
+12. A3Y_summary.md status line still says "not independently verified" although VERIFICATION.txt confirms it.
+13. E1 table: add CIs (OMA 39.1 [28.7, 56.6]; paralogs 6.7 [4.05, 10.4], 2.9 [1.96, 3.89]). Size-only tau99.9
+    is a tie at |dlogV| = 0 (exceedance 0.2 %, not 0.1 %); note where size-only 1.01 / 1.09 are cited.
+
+CHECKED, CORRECT: derived 58 % (9,035/15,519), 34 % (751/2,232), 84 %, ~60x, 0.58/0.18, 0.84/0.48, ~3 % random,
+8-9x, A_desc 0.027, ortholog term 0.0015, p_u 0.001, 0.506, 374 events; >=30 numbers match across REPORT/CLAIMS/
+results (A1 rates/ORs, E1 RRs, E2, NN shares, E3 counts/ORs, calibration, A2X, A3Y, Foldseek check, aaRS). Pre-reg
+vs post hoc flagging is otherwise good; AF3 correctly a placeholder.

@@ -1,0 +1,38 @@
+R4 review of the v5 stress-test revision (V1-V3). Reviewer: independent agent, 2026-10-29. Read-only except this file.
+
+(1) NUMBER MISMATCHES
+- Most numbers match. Mismatches:
+  a. REPORT 3.6 V2: "0.29-0.32 (k = 20-30)". Unconstrained source: k=20 0.3041, k=30 0.3219 -> 0.30-0.32 (0.29 is the constrained k=20 value, 0.2926).
+  b. REPORT 3.6 V2: "missing <= 0.04 %". Agent SUMMARY: max 0.0007 (0.07 %) in a constrained k=5 subset. 0.04 % is the verifier's mean.
+  c. REPORT 3.6 V1a: "verifier's all-heavy-atom score gives 0.61-0.62". The verifier range (0.605-0.623) includes bb (backbone+CB), which is not all-heavy-atom.
+  d. V2 "homologous" includes same_fold_unclear, but V3 ALL_HOMOLOG (0.363/0.514/0.389) excludes it (0.161+0.083+0.081+0.038). The difference is small (<= 0.01), but the definitions should match or be stated.
+
+(2) OVER-CLAIMS
+- "Majority (51 %)": S_sup homologous 0.514 [0.475, 0.549]. The CI includes 0.5, so this is a plurality, not a demonstrated majority. The same wording appears in the abstract, Discussion, C21, briefing and web.
+- "Ranks the conserved ortholog site first in 67-86 % of the cases the fingerprint loses" (abstract): V1b is a pairwise comparison of the ortholog vs the unrelated top-1, not a rank-1 test. Also, 0.67 is the UNTYPED score, so it cannot support "adding chemistry".
+- "Pure shape space is degenerate / shape plus chemistry recovers descent": not justified as stated.
+  (i) V1 contradicts it. Geometry-only scores prefer the ortholog over the unrelated top-1 in 0.67 (untyped S) and 0.71-0.79 (verifier; bb 0.787 has no residue identity). That is the frozen "mixed" band, not the "<= 0.5 degenerate" band.
+  (ii) V1a says the fingerprint's unrelated top-1 hits are barely closer than random (median S 0.24 vs 0.20; verifier 0.01-0.02 apart; rho 0.20). So they are mostly NOT shape look-alikes, which goes against "the fingerprint behaves like a shape descriptor" and against "most unrelated nearest matches are shape look-alikes" (Q4).
+  (iii) S_geo matches the fingerprint's composition but picks the same top-1 in only 8.2 % of queries. Similar composition is not agreement.
+  (iv) The typed term rewards equal residue types, i.e. partly sequence identity. Recovering homologs with it is close to circular, so "chemistry tells a descended pocket from a look-alike" is not an evolutionary finding.
+  (v) V3 is exploratory, not verified, re-ranks only within the fingerprint top-200, and relies on a heuristic optimiser.
+- Frozen V1b rule: reported faithfully in 3.6 and validation.typ. The abstract omits that the alternative scores fall in "mixed".
+- V2: stated plainly in 3.6, C20, validation.typ and web. NOT stated in the abstract, briefing bottom line or Discussion. "Supplies close relatives faster than null-tail look-alikes" and "specific to sparse taxon sampling" go beyond the data: the verifier calls the rise an expected consequence of ortholog availability, and unrelated is still 0.51 at k=46. Any statement about larger universes is extrapolation.
+- Briefing heading "Addenda B-C, frozen before computing" hides the fact that C was written after the V1/V2 results.
+
+(3) WORDING FIXES (old -> new)
+1. Title "...shape is crowded, ... but lining-residue chemistry favours descent" -> "...a pocket's closest fingerprint match is often in an unrelated protein; residue-typed superposition shifts it toward homologs (exploratory)".
+2. Abstract "so pure shape space really is degenerate" -> "so geometry-only re-ranking within the fingerprint top-200 does not shift the composition (exploratory)".
+3. Abstract "makes homologs the majority (51 %) and ranks the conserved ortholog site first in 67-86 % of the cases the fingerprint loses" -> "raises homologs to 51 % [48, 55] (exploratory, unverified); the conserved ortholog site scores above the unrelated top-1 in 86 % by the typed score and 67-79 % by untyped/independent scores (frozen rule: primary met >= 0.8, alternatives 'mixed')".
+4. Abstract "The homologous share also rises as proteomes are added" -> "Contrary to our post hoc prediction of a fall, the homologous share rises as proteomes are added, mainly through ortholog availability".
+5. Abstract "therefore specific to a shape descriptor and to sparse taxon sampling" -> "depends on the descriptor and on taxon sampling".
+6. 3.6 "0.29-0.32 (k = 20-30)" -> "0.30-0.32"; "missing <= 0.04 %" -> "missing <= 0.07 % in any subset".
+7. 3.6 Reading "Pocket-shape degeneracy ... is therefore not a fingerprint artefact" -> "Geometry-only re-ranking keeps ~half unrelated, but the fingerprint's own unrelated hits are barely closer than random, so part of the unrelated share is fingerprint resolution".
+8. 3.6/Discussion "It is still the property that tells a descended pocket from a look-alike" -> delete; add "so this is not independent evidence about pocket evolution".
+9. Discussion "Pure geometry is genuinely degenerate" -> "Geometry-only scores give mixed results (V1b 0.67-0.79; V3 unchanged composition)".
+10. Q4 "Most unrelated nearest matches are shape look-alikes" -> "Most unrelated nearest matches are only marginally more similar than random by superposition".
+11. "homologs become/are the majority" (Discussion, C21, validation.typ, web) -> "homologs become the largest class (51 %, CI includes 50 %)".
+12. Briefing bottom line / "What is new" / web "recover descent" -> "shift top matches toward homologs (exploratory)"; web headline "their chemistry is inherited" -> drop.
+13. Briefing heading "frozen before computing" -> "B frozen before computing; C exploratory, after V1/V2".
+14. "Adding proteomes supplies close relatives faster than null-tail look-alikes" -> "the rise reflects ortholog availability (verifier)".
+15. State one "homologous" definition for V2 and V3.
